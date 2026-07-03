@@ -451,47 +451,6 @@
       "verifiziert": true
     },
     {
-      "name": "BB-Hotel (Sozialhotel Fuggerstraße)",
-      "typ": "hotel",
-      "bezirk": "Tempelhof-Schöneberg",
-      "adresse": "Fuggerstraße 13, 10777 Berlin",
-      "lat": 52.4988119,
-      "lng": 13.3467497,
-      "konfidenz": "hoch",
-      "betreiber": "Privater Hotelbetrieb (ehemaliges BB-Hotel); presseseitig wird eine private Geschäftsführung/\"Geschäftsfrau\" als Betreiberin des Hauses genannt, der Name ist jedoch nicht öffentlich eindeutig dokumentiert. Zuständige Vermittlungsstelle für die Unterbringung war laut nd-aktuell die Soziale Wohnhilfe Tempelhof-Schöneberg.",
-      "kapazitaet": null,
-      "kostenProNacht": null,
-      "seit": "Mitte der 2010er Jahre (zunächst Flüchtlingsunterkunft, dann ASOG-Obdachlosenunterkunft); Begehungen/Beanstandungen bereits ab 2022 dokumentiert",
-      "nutzendeBezirke": [
-        "gesamtstädtisch/alle Berliner Bezirke (Belegung erfolgte berlinweit über die zentrale Vermittlung, nicht nur durch Tempelhof-Schöneberg)"
-      ],
-      "probleme": "Jahrelange Anwohnerbeschwerden über Lärm, Vermüllung und aggressive Vorfälle im Umfeld; Ermittlungen wegen mutmaßlicher Zwangsprostitution; im August 2025 Belegungsstopp wegen erheblicher Hygienemängel; laut Presseberichten tolerierte der Bezirk die Zustände über Jahre. Am 18. September 2025 vollständige Räumung/Sperrung der Einrichtung durch alle nutzenden Bezirke. Bezirksamt lehnte es ab, Details zur genauen Räumungsursache und zum Verbleib der Bewohner offenzulegen.",
-      "quellen": [
-        {
-          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1606291.php",
-          "titel": "Pressemitteilung Bezirksamt Tempelhof-Schöneberg"
-        },
-        {
-          "url": "https://www.nd-aktuell.de/artikel/1196107.obdachlosigkeit-berliner-wohnungslosenunterkunft-fuggerstrasse-geraeumt.html",
-          "titel": "nd-aktuell: Berliner Wohnungslosenunterkunft Fuggerstraße geräumt"
-        },
-        {
-          "url": "https://www.berliner-zeitung.de/mensch-metropole/freie-hand-fuer-eine-eiskalte-geschaeftsfrau-bezirk-tolerierte-zustaende-in-der-fuggerstrasse-bis-zum-aeussersten-li.10012350",
-          "titel": "Berliner Zeitung: Bezirk tolerierte Zustände in der Fuggerstraße bis zum Äußersten"
-        },
-        {
-          "url": "https://www.berliner-zeitung.de/article/sozialhotel-in-der-fuggerstrasse-keine-unterbringung-von-obdachlosen-mehr-10009320",
-          "titel": "Berliner Zeitung: Sozialhotel Fuggerstraße - keine Unterbringung von Obdachlosen mehr"
-        },
-        {
-          "url": "https://www.berliner-kurier.de/news/berlin-sperrt-obdachlosen-hotel-in-der-fuggerstrasse-li.10009321",
-          "titel": "Berliner Kurier: Berlin sperrt Obdachlosen-Hotel in der Fuggerstraße"
-        }
-      ],
-      "verifiziert": true,
-      "beschreibung": "Das ehemalige BB-Hotel in der Fuggerstraße 13 in Berlin-Schöneberg diente seit Mitte der 2010er Jahre zunächst als Flüchtlingsunterkunft und anschließend als ASOG-Obdachlosenunterkunft, vorwiegend für rumänische und bulgarische Wohnungslose. Über Jahre gab es Anwohnerbeschwerden über Lärm, Müll und aggressive Vorfälle sowie Ermittlungen wegen mutmaßlicher Zwangsprostitution. Im August 2025 wurde wegen erheblicher Hygienemängel ein Belegungsstopp verhängt, am 18. September 2025 wurde die Einrichtung von allen nutzenden Bezirken vollständig geräumt und geschlossen. Das Bezirksamt Tempelhof-Schöneberg initiierte danach mit Amaro Foro e.V. Maßnahmen für ein friedliches Miteinander im Fuggerkiez; die Einrichtung wird seither nicht mehr für ASOG-Zwecke genutzt."
-    },
-    {
       "name": "\"2A-Hostel\" am Bahnhof Neukölln",
       "typ": "hostel",
       "bezirk": "Neukölln",
@@ -975,6 +934,14 @@
         {
           "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1606291.php",
           "titel": "Maßnahmen für ein friedliches Miteinander rund um das BB-Hotel im Fuggerkiez (Bezirksamt Tempelhof-Schöneberg, Pressemitteilung 2025)"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1196107.obdachlosigkeit-berliner-wohnungslosenunterkunft-fuggerstrasse-geraeumt.html",
+          "titel": "nd-aktuell: Berliner Wohnungslosenunterkunft Fuggerstraße geräumt"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/freie-hand-fuer-eine-eiskalte-geschaeftsfrau-bezirk-tolerierte-zustaende-in-der-fuggerstrasse-bis-zum-aeussersten-li.10012350",
+          "titel": "Berliner Zeitung: Bezirk tolerierte Zustände in der Fuggerstraße bis zum Äußersten"
         }
       ],
       "verifiziert": true,
@@ -1008,6 +975,839 @@
       ],
       "verifiziert": true,
       "konfidenz": "niedrig"
+    },
+    {
+      "name": "City Hotel Berlin East (City Hotel East)",
+      "typ": "hotel",
+      "bezirk": "Lichtenberg",
+      "adresse": "Landsberger Allee 203, 13055 Berlin",
+      "lat": 52.5335235,
+      "lng": 13.478156,
+      "kapazitaet": 1200,
+      "kostenProNacht": null,
+      "betreiber": "Bis Herbst 2025 Weiterbetrieb durch den bisherigen Hotelbetreiber (Catering/Reinigung/Rezeption); ab September 2025 Uebernahme durch einen im europaweiten Vergabeverfahren ermittelten LAF-Betreiber; zusaetzlich sozialpaedagogisches Programm durch den freien Traeger blu:boks.",
+      "seit": "November 2024",
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "beschreibung": "Das ehemalige Tourismushotel (473 Zimmer in drei Hochhaeusern, ca. 25.000-27.000 qm) wurde vom Landesamt fuer Fluechtlingsangelegenheiten (LAF) fuer zehn Jahre als Gemeinschaftsunterkunft angemietet; die Belegung erfolgt somit auf LAF-Vertragsbasis. Seit dem 11. November 2024 werden hier Gefluechtete untergebracht, zunaechst mit rund 780-800 Plaetzen im laufenden Hotelbetrieb, seit Anfang 2026 mit ueber 1.000 Bewohnern; der Ausbau auf bis zu 1.200 Plaetze soll bis Ende 2025/Anfang 2026 abgeschlossen werden, verzoegerte sich jedoch mehrfach (u.a. wegen Objektfunkanlage). Die Einrichtung war zum Stichtag (Stand: Recherche Anfang 2026) weiterhin aktiv und nicht geschlossen. Die Gesamtkosten fuer Umbau und zehnjaehrigen Betrieb werden in Presseberichten mit ca. 140-143 Mio. Euro beziffert; eine offizielle Bestaetigung dieser Summe in einem LAF-/Senatsdokument konnte im Rahmen dieser Recherche nicht eingesehen werden (PDF der Schriftlichen Anfrage S19-20076 war technisch nicht auslesbar).",
+      "probleme": "Anwohnerkritik (u.a. CDU Lichtenberg) an fehlenden Kita-/Schulplaetzen, Aerztemangel und ungleicher Lastenverteilung im Bezirk; mehrfache Verzoegerung des vollstaendigen Ausbaus auf 1.200 Plaetze, u.a. durch technische Anforderungen (Installation Objektfunkanlage bis zu 12 Monate).",
+      "nutzendeBezirke": [
+        "Lichtenberg"
+      ],
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/laf/wohnen/informationen-fuer-anwohner/aktuelles/aktuelle-meldungen/anwohnerinformationen-zur-unterbringung-von-gefluechteten-im-ehemaligen-city-east-hotel-landsberger-allee-1494715.php",
+          "titel": "LAF Berlin: Anwohnerinformationen zur Unterbringung im ehemaligen City East Hotel Landsberger Allee (offizielle LAF-Seite)"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/lichtenberg-umbau-des-city-hotels-fuer-gefluechtete-verzoegert-sich/",
+          "titel": "entwicklungsstadt.de: Umbau des City Hotel East fuer Gefluechtete verzoegert sich"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1186658.berlin-lichtenberg-altes-hotel-wird-neues-asylheim.html",
+          "titel": "nd-aktuell: Berlin-Lichtenberg – Altes Hotel wird neues Asylheim"
+        },
+        {
+          "url": "https://taz.de/Fluechtlingsunterkunft-in-Lichtenberg/!6029725/",
+          "titel": "taz: Fluechtlingsunterkunft in Lichtenberg – Mieten lohnt sich nicht"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/politik-gesellschaft/lichtenberger-hotel-ab-november-als-fluechtlingsunterkunft-jetzt-sollen-die-anwohner-zu-wort-kommen-li.2265010",
+          "titel": "Berliner Zeitung: Lichtenberger Hotel ab November als Fluechtlingsunterkunft"
+        },
+        {
+          "url": "https://berlin.t-online.de/region/berlin/id_100465890/berlin-hotel-wird-zur-fluechtlingsunterkunft-politiker-kritisiert-senat.html",
+          "titel": "t-online: Berliner Hotel soll Fluechtlingsunterkunft werden"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-20076.pdf",
+          "titel": "Abgeordnetenhaus Berlin, Schriftliche Anfrage Drucksache 19/20076 (offizielles Dokument, Inhalt technisch nicht auslesbar)"
+        }
+      ]
+    },
+    {
+      "adresse": "Soorstraße 80-82, 14050 Berlin (Westend, Ortsteil Westend, Bezirk Charlottenburg-Wilmersdorf)",
+      "beschreibung": "Ehemaliges, 1988 errichtetes Bürogebäude (Hauptmietfläche ca. 25.210 qm plus 3.634 qm Keller, ca. 449 Stellplätze), das vom Landesamt für Flüchtlingsangelegenheiten und Unterbringung (LFU) als Gemeinschaftsunterkunft mit hohem Betreuungsbedarf (GU1) für ca. 950 Personen umgebaut wird; Mietvertrag über 10 Jahre mit BIM GmbH/Eigentümer, optional +5 Jahre. Laut Senatsantwort auf die Schriftliche Anfrage Nr. 19/26344 (Abgeordnetenhaus Berlin, 22.06.2026) ist die Einrichtung Stand heute NICHT in Betrieb, sondern befindet sich \"in Planung/im Bau\"; die Inbetriebnahme ist \"sofern der Senat keine andere Entscheidung trifft\" für das I. Quartal 2027 vorgesehen. Der Betrieb soll ohne Ausschreibung vom landeseigenen Landesbetrieb für Gebäudewirtschaft, Betriebsteil B (LfG-B), übernommen werden. Der Senat prüft weiterhin alternative Nutzungen (Azubi-Wohnen, studentisches Wohnen); eine endgültige Entscheidung steht laut Senat noch aus.",
+      "betreiber": "Landesbetrieb für Gebäudewirtschaft, Betriebsteil B (LfG-B) vorgesehen; Planung/Anmietung durch Landesamt für Flüchtlingsangelegenheiten und Unterbringung (LFU) und BIM GmbH (Betreibervertrag laut Senatsantwort noch nicht unterzeichnet, Einrichtung noch nicht in Betrieb)",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "kapazitaet": 950,
+      "konfidenz": "hoch",
+      "kostenProNacht": null,
+      "lat": 52.5068284,
+      "lng": 13.2782561,
+      "name": "Ehemaliges Bürogebäude Soorstraße 80-82 (geplante Großunterkunft Westend)",
+      "nutzendeBezirke": [
+        "Charlottenburg-Wilmersdorf"
+      ],
+      "probleme": "Noch nicht in Betrieb (Stand 22.06.2026 laut Senatsantwort); Eröffnung mehrfach verschoben, aktuell I. Quartal 2027 avisiert, aber unter Vorbehalt einer Senatsentscheidung zu alternativen Nutzungen (Azubi-/Studentenwohnen). Kapazität von ursprünglich 1.500 auf ca. 950 reduziert. Betreibervertrag laut Senat noch nicht unterschrieben, Anwohnerinformationsveranstaltung (zugesagt für November 2025) bisher nicht durchgeführt. Umstritten im Bezirk (u.a. Initiative Westend, politischer Druck vor Wahl). Bezirk trägt zusätzliche Kosten (60.000 Euro/Jahr) für Schulraumnutzung trotz gegenteiliger Zusage; teils erstattungsfähig über Basiskorrektur. Streit um lärmintensive Bauarbeiten über Ostern 2026 (laut Eigentümer nur Innenarbeiten ohne Genehmigungspflicht). Gebäudeteil A wird vom Eigentümer unabhängig vom Land Berlin geplant/genutzt.",
+      "quellen": [
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26344.pdf",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/26344 - Schriftliche Anfrage Flüchtlingsunterkunft Soorstraße 80-82 (VI), Antwort vom 22.06.2026"
+        },
+        {
+          "url": "https://www.berlin.de/ba-charlottenburg-wilmersdorf/verwaltung/beauftragte/integration/aktuelles/artikel.1497480.php",
+          "titel": "FAQ: Häufig gestellte Fragen zu den geplanten Unterkünften für Geflüchtete in Westend"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/soorstrasse-in-westend-senat-prueft-alternativen-zur-fluechtlingsunterkunft/",
+          "titel": "Soorstraße in Westend: Senat prüft Alternativen zur Flüchtlingsunterkunft"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/geplante-grossunterkunft-in-berlin-westend-950-gefluchtete-sollen-ab-2026-in-ehemaliges-burogebaude-an-der-soorstrasse-ziehen-13193476.html",
+          "titel": "Geplante Großunterkunft in Berlin-Westend: 950 Geflüchtete sollen ab 2026 einziehen"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/umstrittene-unterkunft-neues-fluchtlingsheim-mit-950-platzen-soll-anfang-2026-in-berlin-westend-offnen-13531162.html",
+          "titel": "Umstrittene Unterkunft: Neues Flüchtlingsheim mit 950 Plätzen soll Anfang 2026 in Berlin-Westend öffnen"
+        }
+      ],
+      "seit": "Noch nicht in Betrieb; Inbetriebnahme derzeit für I. Quartal 2027 geplant (Stand Senatsantwort 22.06.2026), vorbehaltlich Entscheidung über alternative Nutzung",
+      "typ": "gemeinschaftsunterkunft",
+      "verifiziert": true
+    },
+    {
+      "name": "Dormero Hotel Berlin Ku'damm",
+      "typ": "hotel",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "adresse": "Eislebener Straße 14, 10789 Berlin",
+      "lat": 52.5004071,
+      "lng": 13.3338832,
+      "betreiber": "Dormero Hotels (Betreiberfamilie Woehrl)",
+      "kapazitaet": 166,
+      "kostenProNacht": 57,
+      "seit": "2023 (nach vorliegenden Angaben inzwischen beendet)",
+      "nutzendeBezirke": [
+        "Charlottenburg-Wilmersdorf"
+      ],
+      "beschreibung": "Das ehemalige Luxushotel Dormero am Kurfürstendamm (Gründerzeitbau, 72 Zimmer + 8 Suiten) wurde ab November 2023 vom LAF als Vertragsunterkunft angemietet, geplant für 166 Plätze (zunächst 100 belegt) zu rund 57 Euro pro Tag und Person ohne Verpflegung. Die Belegung ist inzwischen laut Senatsverwaltung beendet: Ein Correctiv-Faktencheck vom Januar 2026 zitiert den Senatssprecher Stefan Strauß, wonach im ehemaligen Luxushotel keine Asylbewerbenden oder Geflüchteten mehr untergebracht seien, was auch der Betreiber Dormero AG bestätigte. Die Liste berlin-hilft.com führt die Adresse weiterhin als LAF-Unterkunft (Kategorie NU-AE), ist an dieser Stelle aber offenbar nicht aktuell. In der Gesamtschau ist die Einrichtung damit als ehemalige, mittlerweile beendete LAF-Unterkunft zu werten.",
+      "probleme": "Widerspruch zwischen berlin-hilft.com-Liste (führt Adresse weiterhin als aktive LAF-Unterkunft) und Senatsauskunft/Betreiberbestätigung vom Januar 2026 (keine Geflüchteten mehr untergebracht). Keine offizielle Drucksache mit exaktem Beendigungsdatum gefunden.",
+      "quellen": [
+        {
+          "url": "https://correctiv.org/faktencheck/2026/01/13/stromausfall-in-berlin-gefluechtete-wurden-nicht-in-luxushotels-untergebracht/",
+          "titel": "Correctiv-Faktencheck: Senatssprecher und Betreiber Dormero AG bestätigen Ende der Unterbringung (Stand Januar 2026)"
+        },
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "LAF-Unterkunftsliste: Dormero Hotel, Eislebener Straße 14, weiterhin als NU-AE gelistet"
+        },
+        {
+          "url": "https://www.tageskarte.io/hotellerie/detail/berlin-bringt-asylbewerber-in-ex-luxushotel-von-dormero-unter.html",
+          "titel": "Berlin bringt Asylbewerber in Ex-Luxushotel von Dormero unter"
+        },
+        {
+          "url": "https://www.berliner-kurier.de/berlin/senat-quartiert-gefluechtete-in-luxus-hotel-am-kudamm-ein-li.2158981",
+          "titel": "Senat quartiert Geflüchtete in Luxus-Hotel am Kudamm ein"
+        },
+        {
+          "url": "https://weltwoche.ch/daily/luxushotel-fuer-asylbewerber-berlin-zahlt-57-euro-pro-tag-und-person-um-syrer-afghanen-und-tuerken-in-edel-fluechtlingsheim-unterzubringen/",
+          "titel": "Weltwoche: 57 Euro pro Tag und Person"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "mittel"
+    },
+    {
+      "name": "Ibis Hotel Berlin City Nord (Alt-Reinickendorf)",
+      "typ": "hotel",
+      "bezirk": "Reinickendorf",
+      "adresse": "Alt-Reinickendorf 4-5, 13407 Berlin",
+      "lat": 52.5747268,
+      "lng": 13.3581443,
+      "betreiber": "Ibis-Hotel wird laut RAZ-Zeitung \"von einigen ehemaligen Mitarbeitern weitergeführt\" (Betreibergesellschaft im Rahmen eines mit dem LAF geschlossenen Vertrags nicht namentlich öffentlich dokumentiert)",
+      "kapazitaet": 232,
+      "kostenProNacht": null,
+      "seit": "Dezember 2024 (Bezirksamt am 1.12.2024 informiert, Umwandlung/Einzug erster Bewohner:innen ca. 10-14 Tage spaeter)",
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "nutzendeBezirke": [],
+      "beschreibung": "Das regulär betriebene Ibis-Hotel wurde Anfang Dezember 2024 kurzfristig (binnen rund zwei Wochen) im Auftrag der Senatsverwaltung fuer Arbeit und Soziales ueber das Landesamt fuer Fluechtlingsangelegenheiten (LAF) zu einer Notunterkunft fuer Gefluechtete umgewandelt, als Reaktion auf die Schliessung der Notunterkunft Tegel zum Jahresende 2024. Die Einrichtung verfuegt ueber 232 Plaetze; anfangs waren rund 50-54 Personen untergebracht, ueberwiegend ukrainische Gefluechtete. Der Hotelbetrieb wird von ehemaligem Personal fortgefuehrt; die ploetzliche Umwidmung sorgte fuer lokale Kritik (Anwohnerpetition mit 500 Unterschriften) wegen Wegfalls von Gewerbe und Arbeitsplaetzen sowie fehlender Infrastruktur. Zum Betreiberunternehmen und Tagessatz liegen keine oeffentlich dokumentierten Angaben vor; ein aktueller Schliessungshinweis (Stand Juli 2026) konnte nicht gefunden werden, die Einrichtung gilt daher als weiterhin aktiv, ohne dass eine juengere Bestaetigung vorliegt.",
+      "probleme": "Kurzfristige Umwandlung ohne vorherige Information von Bezirksamt und Personal (Bezirksamt erst am 1.12.2024 informiert); Wegfall von Gewerbe/Arbeitsplaetzen im Umfeld; Anwohnerpetition \"Oeffnet sofort das Ibis-Hotel wieder!\" mit 500 Unterschriften; von Bezirksseite (Buergermeisterin Demirbueken-Wegner, CDU) Kritik an fehlender Infrastruktur (Schulplaetze, Kultur-/Bildungs-/Sport- und Freizeitangebote). Aktueller Betriebsstatus (Juli 2026) nicht durch neuere Quelle bestaetigt.",
+      "quellen": [
+        {
+          "url": "https://taz.de/Unterbringung-von-Gefluechteten-in-Berlin/!6150460/",
+          "titel": "Hotelzimmer fuer Gefluechtete in Berlin: Das ist keine Integration - taz.de"
+        },
+        {
+          "url": "https://raz-zeitung.de/oeffnet-sofort-das-ibis-hotel-wieder/",
+          "titel": "\"Oeffnet sofort das Ibis-Hotel wieder!\" - RAZ Zeitung"
+        },
+        {
+          "url": "https://newstral.com/de/article/de/1274328635/das-ibis-hotel-in-alt-reinickendorf-soll-zur-unterkunft-f%C3%BCr-232-gefl%C3%BCchtete-werden-rund-50-bewohner-sind-dort-bereits-einquartiert-",
+          "titel": "Das Ibis-Hotel in Alt-Reinickendorf soll zur Unterkunft fuer 232 Gefluechtete werden"
+        }
+      ]
+    },
+    {
+      "name": "Plaza Inn Berlin-Charlottenburg",
+      "typ": "hotel",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "adresse": "Sömmeringstraße 24-26, 10589 Berlin",
+      "lat": 52.5235317,
+      "lng": 13.3064214,
+      "betreiber": "Plaza Inn Berlin-Charlottenburg (Hotelbetrieb, als Notunterkunft vom LAF angemietet)",
+      "kapazitaet": null,
+      "kostenProNacht": null,
+      "seit": "November 2023",
+      "beschreibung": "Das Hotel Plaza Inn auf der Mierendorff-Insel wird seit November 2023 vom Landesamt für Flüchtlingsangelegenheiten (LAF) als Notunterkunft (NU-AE) für Asylsuchende angemietet – die Belegung erfolgt somit auf Grundlage eines LAF-Vertrags, nicht durch den Bezirk nach ASOG. Die Einrichtung ist weiterhin aktiv und wird auf der offiziellen LAF-Unterkunftsliste (berlin-hilft.com) mit Adresse, PLZ und Bezirk Charlottenburg-Wilmersdorf geführt. Ein Anwohnerverein (DorfwerkStadt) kritisierte gemeinsam mit Blick auf eine zweite Grossunterkunft in der Nähe eine mögliche Überlastung bzw. \"Ghettoisierung\" des Stadtteils Mierendorff-Insel, was auch vom Bezirksamt thematisiert wurde. Kapazität und Tagessatz sind öffentlich nicht dokumentiert.",
+      "probleme": "Anwohnerkritik/Proteste (Verein DorfwerkStadt) wegen möglicher Überlastung des kleinen Stadtteils Mierendorff-Insel durch zwei grosse Unterkünfte in räumlicher Nähe; keine öffentlichen Angaben zu Kapazität oder Kosten gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/kritik-an-berliner-landesamt-verein-protestiert-gegen-zwei-grosse-unterkunfte-fur-gefluchtete-10912744.html",
+          "titel": "Tagesspiegel: Kritik an Berliner Landesamt - Verein protestiert gegen zwei grosse Unterkuenfte fuer Gefluechtete"
+        },
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "Liste Unterkuenfte LAF Berlin - Berlin hilft! (fuehrt Plaza Inn Berlin-Charlottenburg als NU-AE)"
+        },
+        {
+          "url": "https://mierendorffinsel.org/newsletters/neuigkeiten-von-der-insel-08-2024/",
+          "titel": "Neuigkeiten von der Insel - Mierendorffinsel.org Newsletter"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch",
+      "nutzendeBezirke": []
+    },
+    {
+      "name": "Mercure Hotel Berlin Mitte (Luckenwalder Straße)",
+      "typ": "hotel",
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "adresse": "Luckenwalder Straße 11, 10963 Berlin",
+      "lat": 52.5004939,
+      "lng": 13.3758636,
+      "betreiber": "Mercure Hotel Berlin Mitte (Hotelbetrieb im Auftrag des LAF); soziale Betreuung ab ca. Januar 2024 durch die Arbeiterwohlfahrt (AWO)",
+      "kapazitaet": 198,
+      "kostenProNacht": null,
+      "seit": "1. November 2023",
+      "verifiziert": true,
+      "konfidenz": "mittel",
+      "nutzendeBezirke": [
+        "Friedrichshain-Kreuzberg"
+      ],
+      "beschreibung": "Das Mercure Hotel Berlin Mitte in der Luckenwalder Straße 11 wurde vom Landesamt für Flüchtlingsangelegenheiten (LAF) als Notunterkunft/Anschlussunterbringung (NU-AE) angemietet, mit Belegung seit 1. November 2023 und einer Gesamtkapazität von rund 198 Plätzen (176 belegbar). Die Vertragslaufzeit war offiziell bis 30.06.2025 (nach einer weiteren Quelle bereits bis 30.06.2024) befristet; da das Hotel im Juli 2026 auf Buchungsportalen wieder als regulärer Hotelbetrieb ohne Hinweis auf Flüchtlingsunterbringung erscheint, ist von einer inzwischen beendeten Nutzung als LAF-Unterkunft auszugehen, was jedoch nicht mit letzter Sicherheit bestätigt werden konnte. Kurz nach Eröffnung waren 112 Geflüchtete eingezogen (davon 29 Kinder/Jugendliche); Kritik von taz und Bezirksamt richtete sich gegen die sehr kurzfristige Ankündigung (zwei Wochen Vorlauf) und die anfangs fehlende, für Minderjährige ungeeignete soziale Betreuung.",
+      "probleme": "Anfangs fehlende Sozialbetreuung, Hotelpersonal ohne Fachkompetenz für traumatisierte Gefluechtete, Hotelstruktur als ungeeignet fuer Minderjaehrige kritisiert; LAF informierte Hotelmanagement und Bezirk nur zwei Wochen vor Einzug; moeglicherweise bereits beendete Nutzung (Vertragsende 30.06.2024 bzw. 30.06.2025 je nach Quelle) unklar/nicht abschliessend verifiziert fuer Stand Juli 2026.",
+      "quellen": [
+        {
+          "url": "https://taz.de/Gefluechtetenunterbringung-in-Berlin/!5980491/",
+          "titel": "taz: Geflüchtetenunterbringung in Berlin (15.12.2023)"
+        },
+        {
+          "url": "https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/bezirksticker/2023/kreuzberger-nachbarschaft-informiert-sich-ueber-gefluechteten-unterkuenfte-1396797.php",
+          "titel": "Bezirksamt Friedrichshain-Kreuzberg: Kreuzberger Nachbarschaft informiert sich über Geflüchteten-Unterkünfte"
+        },
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "Berlin hilft! Liste Unterkünfte LAF Berlin (Stand Januar 2024)"
+        },
+        {
+          "url": "https://www.tagungshotel.com/homedrucken.php?Kundenid=1325165355&ts=1377854684&Language=DE",
+          "titel": "Tagungshotel.com Datenblatt Mercure Hotel Berlin Mitte (Flüchtlingsunterkunft bis 30.06.2024)"
+        }
+      ]
+    },
+    {
+      "name": "Alecsa Hotel am Olympiastadion",
+      "typ": "hotel",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "adresse": "Glockenturmstraße 30, 14055 Berlin (Westend)",
+      "beschreibung": "Das Hotel diente von Juni 2022 bis Dezember 2024 als Erstaufnahme- und Betreuungseinrichtung (EAHS) fuer unbegleitete minderjaehrige Fluechtlinge; Betreuungstraeger war Tamaja im Rahmen der Jugendhilfe, die Unterkunft selbst war als LAF-Vertragsunterkunft (Notunterkunft/Gemeinschaftsunterkunft, Betreiber \"Alecsa Hotel Betriebsgesellschaft mbH\") gelistet. Die berlin-hilft.com-Liste, die diesen Standort fuehrt, hat Stand Januar 2024 und faellt damit in den bestaetigten Belegungszeitraum. Seit Dezember 2024 ist die Einrichtung nach Tamaja-Angaben beendet; das Haus wird seither laut mehreren Buchungsportalen (Stand 2026) wieder als regulaeres kommerzielles Hotel gefuehrt, eine aktuelle Anschlussbelegung durch LAF/Bezirk/Jobcenter ist nicht dokumentiert. Eine ASOG-Belegung durch den Bezirk ist nicht belegt; Rechtsgrundlage war LAF/Jugendhilfe.",
+      "quellen": [
+        {
+          "url": "https://tamaja.de/themen-angebote/betreuung-beherbergung/eahs/",
+          "titel": "EAHS | Tamaja - Betreuungseinrichtung Alecsa Hotel, Juni 2022-Dezember 2024"
+        },
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "Liste Unterkuenfte LAF Berlin (Stand Januar 2024) - Eintrag Glockenturmstrasse 30, NU-GU, Betreiber Alecsa Hotel Betriebsgesellschaft mbH"
+        }
+      ],
+      "verifiziert": true,
+      "betreiber": "Alecsa Hotel Betriebsgesellschaft mbH (Hotelbetreiber); Tamaja gGmbH als sozialpaedagogischer Betreuungstraeger fuer die UMA-Einrichtung",
+      "kapazitaet": null,
+      "kostenProNacht": null,
+      "seit": "Juni 2022 bis Dezember 2024 (seither nach verfuegbaren Quellen nicht mehr als Unterkunft fuer Gefluechtete belegt)",
+      "lat": 52.5109782,
+      "lng": 13.2207572,
+      "konfidenz": "mittel",
+      "nutzendeBezirke": [],
+      "probleme": "Einrichtung nach vorliegenden Quellen seit Dezember 2024 geschlossen/beendet; keine Bestaetigung einer aktuellen (2025/2026) Belegung durch LAF, Bezirk oder Jobcenter gefunden. Die einzige Quelle mit LAF-Listeneintrag hat Stand Januar 2024 und deckt somit denselben Zeitraum wie die Tamaja-Nutzung ab, keine zwei voneinander unabhaengigen Bestaetigungen fuer eine spaetere/andere Belegung. Kapazitaet und Tagessatz oeffentlich nicht dokumentiert."
+    },
+    {
+      "name": "Generator Hostel Berlin Prenzlauer Berg (Storkower Str. 160)",
+      "typ": "hostel",
+      "bezirk": "Pankow",
+      "adresse": "Storkower Straße 160, 10407 Berlin",
+      "beschreibung": "Das Generator Hostel (ca. 900 Betten) wurde als Notunterkunft-Ankunftseinrichtung (NU-AE) durch das LAF (Landesamt für Flüchtlingsangelegenheiten) angemietet, ohne eigenen Betreiber und ohne festes Sozialarbeiter-Personal vor Ort; ein AWO-Projekt (finanziert durch SenASGIVA) betreute die Bewohner an drei Tagen pro Woche. Laut Schriftlicher Anfrage 19/18455 an das Abgeordnetenhaus Berlin war die Nutzung bis zum 31.3.2024 befristet (\"vorerst auf dieses Jahr begrenzt\", Tagesspiegel 22.2.2024); danach wurde das Gebäude wieder als reguläres Hostel betrieben. Stand 3. Juli 2026 liegen keine Belege für eine fortgesetzte oder erneute Nutzung als Flüchtlingsunterkunft nach Frühjahr 2024 vor — die Einrichtung gilt daher als geschlossen/beendet.",
+      "quellen": [
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-18455.pdf",
+          "titel": "Schriftliche Anfrage 19/18455, Abgeordnetenhaus Berlin"
+        },
+        {
+          "url": "https://leute.tagesspiegel.de/pankow/macher/2024/02/22/344734/scharfe-kritik-an-senat-gewerbegebiet-in-prenzlauer-berg-wird-zum-fluechtlings-hotspot/",
+          "titel": "Tagesspiegel Leute Pankow, 22.2.2024: Scharfe Kritik an Senat - Gewerbegebiet in Prenzlauer Berg wird zum Flüchtlings-Hotspot"
+        },
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "Liste der LAF-Unterkünfte Berlin (berlin-hilft.com), Stand Januar 2024"
+        }
+      ],
+      "verifiziert": true,
+      "betreiber": "Kein fester Betreiber (LAF-Anmietung ohne Betreibervertrag); Sozialbetreuung zeitweise durch AWO-Projekt (SenASGIVA-finanziert)",
+      "kapazitaet": 900,
+      "kostenProNacht": null,
+      "seit": "2023 (genaues Datum nicht belegt) bis 31.3.2024 (danach Betrieb als reguläres Hostel wiederaufgenommen)",
+      "lat": 52.5297653,
+      "lng": 13.4555224,
+      "konfidenz": "mittel",
+      "nutzendeBezirke": [
+        "Pankow"
+      ],
+      "probleme": "Einrichtung ist nach aktuellem Kenntnisstand (Juli 2026) NICHT mehr als Flüchtlingsunterkunft aktiv — Nutzung endete laut Drucksache 19/18455 und Tagesspiegel-Bericht zum 31.3.2024, das Hostel läuft seither wieder im regulären Tourismusbetrieb. Vor Aufnahme in den Tracker als aktive Einrichtung sollte geprüft werden, ob nur historische/beendete Belegungen erfasst werden oder ob dieser Eintrag als 'geschlossen' markiert gehört. Keine Presseberichte zur konkreten Belegung 2023 gefunden (nur Sekundärquellen zur Schließung 2024), Kostenangaben pro Nacht nicht auffindbar. Zusätzlich: Einrichtung könnte fälschlich mit ähnlich benannten Storkower-Str.-Adressen (101, 101a, 114, 133A) verwechselt werden, die in derselben Straße lagen/liegen — Adresse 160 wurde hier klar bestätigt und ist nicht identisch mit der bereits erfassten Storkower Str. 114."
+    },
+    {
+      "name": "Gemeinschaftsunterkunft Freiheit 11",
+      "typ": "wohnheim",
+      "bezirk": "Spandau",
+      "adresse": "Freiheit 11, 13597 Berlin",
+      "beschreibung": "Zum Apartment-Hostel umgebautes ehemaliges Gewerbegebäude in Spandau; das Landesamt für Flüchtlingsangelegenheiten (LAF) schloss einen Vertrag mit der Eigentümerin und Betreiberin City One (Soziale Dienstleistungen) GmbH als Vertragsunterkunft. Laut LAF-Pressemitteilung vom 9. November 2022 startete der Betrieb mit bis zu 330 barrierearmen Plätzen überwiegend in Doppelzimmern für Geflüchtete aus der Ukraine; nach Betreiberangaben (cityone11.com) umfasst das Gebäude inzwischen 442 abgeschlossene, möblierte Apartments mit eigener Pantry-Küche und Bad/WC (Selbstversorgung). Presseberichte (u.a. Berliner Kurier) nennen eine gestiegene Kapazität von bis zu ca. 1.073 Plätzen (Stand Anfang 2026, u.a. durch Übernahmen aus dem AKUZ Tegel), was jedoch nicht durch ein offizielles Dokument mit diesem Stand bestätigt ist. Die Einrichtung war zuletzt (Stand berlin-hilft.com-Liste, Januar 2024) als aktiv gelistet; es gibt keine Hinweise auf eine Schließung.",
+      "betreiber": "City One (Soziale Dienstleistungen) GmbH",
+      "kapazitaet": 442,
+      "kostenProNacht": null,
+      "seit": "2022-11",
+      "lat": 52.5317549,
+      "lng": 13.2159001,
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "nutzendeBezirke": [
+        "Spandau"
+      ],
+      "probleme": "Kapazitätsangabe uneinheitlich: LAF nennt 2022 bis zu 330 Plätze, Betreiber-Website nennt 442 Apartments, Presseberichte (Berliner Kurier, Stand Jan. 2026) sprechen von bis zu ca. 1.073 Plätzen (teils Übernahmen aus AKUZ Tegel) — letzteres nicht offiziell mit aktuellem Stand bestätigt.",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/laf/ueber-uns/pressemitteilungen/2022/pressemitteilung.1263235.php",
+          "titel": "LAF Berlin: Neue Unterkunft für Geflüchtete in Spandau geht an den Start (09.11.2022)"
+        },
+        {
+          "url": "https://www.berlin.de/ba-spandau/aktuelles/pressemitteilungen/2022/pressemitteilung.1266240.php",
+          "titel": "Bezirksamt Spandau: Bezirksbürgermeisterin besucht neue Gemeinschaftsunterkunft „Freiheit 11“"
+        },
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "Liste Unterkünfte LAF Berlin - Berlin hilft!"
+        },
+        {
+          "url": "https://www.cityone11.com/",
+          "titel": "Willkommen in der Gemeinschaftsunterkunft Freiheit 11 (Betreiber-Website)"
+        },
+        {
+          "url": "https://www.berliner-kurier.de/berlin/hier-werden-in-berlin-ueberall-fluechtlinge-untergebracht-li.10015239",
+          "titel": "Berliner Kurier: Hier werden die Flüchtlinge aus Tegel untergebracht"
+        }
+      ]
+    },
+    {
+      "name": "Ehemaliges Hostel Warschauer Platz",
+      "typ": "hostel",
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "adresse": "Warschauer Platz 6, 10245 Berlin",
+      "lat": 52.5036094,
+      "lng": 13.4487996,
+      "betreiber": "Landesamt für Flüchtlingsangelegenheiten (LAF) – Anmietung eines ehemaligen Hostel-Gebäudes als Vertragsunterkunft; Gebäudeeigentümer/Betreiberfirma des Hostelbetriebs nicht öffentlich benannt",
+      "kapazitaet": 580,
+      "kostenProNacht": null,
+      "seit": "1.9.2023 bis 30.4.2026 (geschlossen)",
+      "nutzendeBezirke": [
+        "Friedrichshain-Kreuzberg"
+      ],
+      "beschreibung": "Ehemaliges Hostel-Gebäude am Warschauer Platz 6, das vom Landesamt für Flüchtlingsangelegenheiten (LAF) als Vertragsunterkunft für Geflüchtete angemietet wurde und vom 1.9.2023 bis 30.4.2026 mit 580 Plätzen in Betrieb war. Die Einrichtung wurde laut offizieller Pressemitteilung des LAF wegen schwieriger baulicher Gegebenheiten und damit verbundener hoher Sanierungskosten zum 30.4.2026 geschlossen; bei Schließung lebten dort noch rund 239 Personen, über die Hälfte aus der Ukraine. Das LAF organisierte die Anschlussunterbringung der verbleibenden Bewohner in anderen Unterkünften. Die Einrichtung ist aktuell NICHT mehr in Betrieb.",
+      "probleme": "Bauliche Mängel und hohe Sanierungskosten führten zur Schließung zum 30.4.2026; das Gebäude soll künftig zu Büroflächen umgebaut werden (Fertigstellung geplant Mitte 2027).",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/lfu/ueber-uns/pressemitteilungen/2026/pressemitteilung.1654919.php",
+          "titel": "Offizielle Pressemitteilung LAF/Berlin.de zur Schließung der Unterkunft Warschauer Platz"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/warschauer-platz-bauliche-probleme-fuehren-zur-schliessung-der-gefluechtetenunterkunft/",
+          "titel": "Warschauer Platz: Bauliche Probleme führen zur Schließung der Geflüchtetenunterkunft"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/article/erst-hostel-dann-unterkunft-fuer-fluechtlinge-und-kuenftig-viele-bueros-10035859",
+          "titel": "Erst Hostel, dann Unterkunft für Flüchtlinge und künftig viele Büros"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Tempohome Alte Jakobstraße / Franz-Künstler-Straße (Containerdorf)",
+      "typ": "gemeinschaftsunterkunft",
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "adresse": "Alte Jakobstraße 4 / Franz-Künstler-Straße 10, 10969 Berlin",
+      "beschreibung": "Wohncontainer-Anlage (Tempohome) für Geflüchtete mit rund 160 Plätzen, seit 2018 in Betrieb; die Einrichtung ist eine Vertragsunterkunft des Landesamts für Flüchtlingsangelegenheiten (LAF) in Zusammenarbeit mit dem Bezirksamt Friedrichshain-Kreuzberg, betrieben von Albatros gGmbH. Laut Presseberichten (Stand 2026) wird das Tempohome wegen auslaufender Verträge schrittweise geräumt bzw. geschlossen, da die Gewobag auf dem Areal rund 500 Neubau-Mietwohnungen (davon ca. 20% für Geflüchtete) errichten will; Baubeginn und BVV-Beschluss werden für 2026 erwartet, Fertigstellung bis Ende 2028. Der genaue Schließungszeitpunkt der Unterkunft selbst war zum Stand 3. Juli 2026 nicht abschließend dokumentiert.",
+      "betreiber": "Albatros gGmbH",
+      "kapazitaet": 160,
+      "kostenProNacht": null,
+      "seit": "2018",
+      "lat": 52.5088285,
+      "lng": 13.406107,
+      "konfidenz": "mittel",
+      "nutzendeBezirke": [
+        "Friedrichshain-Kreuzberg"
+      ],
+      "probleme": "Presse berichtet über schrittweise Schließung/Leerzug der Unterkunft ab ca. 2025/2026 wegen auslaufender Betreiberverträge; Areal soll für Gewobag-Neubauprojekt (ca. 500 Wohnungen) geräumt werden. Genauer Schließungstermin der GU nicht offiziell dokumentiert gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/bezirksticker/artikel.667870.php",
+          "titel": "Tempohome für Geflüchtete - Tag der offenen Tür (Bezirksamt Friedrichshain-Kreuzberg)"
+        },
+        {
+          "url": "https://kleineanfragen.de/berlin/18/15465-aktueller-stand-areal-franz-kuenstler-strasse-ecke-alte-jakobstrasse.txt",
+          "titel": "Kleine Anfrage: Aktueller Stand Areal Franz-Künstler-Straße Ecke Alte Jakobstraße"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/weniger-gefluechtete-volle-unterkuenfte-berlin-passt-standorte-an/",
+          "titel": "Weniger Geflüchtete, volle Unterkünfte: Berlin passt Standorte an"
+        },
+        {
+          "url": "https://berliner-woche.de/kreuzberg/c-bauen/gewobag-baut-wohnungen-auf-tempohome-areal_a352121",
+          "titel": "Gewobag baut Wohnungen auf Tempohome-Areal"
+        },
+        {
+          "url": "https://berlin-hilft.com/2017/08/16/friedrichshain-kreuzberg-gu-alte-jakobstr-franz-kuenstler-str/",
+          "titel": "Friedrichshain-Kreuzberg: GU Alte-Jakobstr. / Franz-Künstler-Str"
+        }
+      ],
+      "verifiziert": true
+    },
+    {
+      "adresse": "Finckensteinallee 41, 12205 Berlin (Steglitz-Zehlendorf, Ortsteil Lichterfelde, nahe Bundesarchiv-Gelände)",
+      "beschreibung": "Das Tempohome Finckensteinallee ist ein LAF-Containerdorf (Vertragsunterkunft des Landesamts für Flüchtlingsangelegenheiten) mit rund 245 Plätzen im Ortsteil Lichterfelde, Bezirk Steglitz-Zehlendorf. Die offizielle Übersicht der Geflüchtetenunterkünfte des Bezirksamts Steglitz-Zehlendorf führt die Einrichtung als LAF-Standort, verzeichnet den Status jedoch als \"aktuell nicht in Betrieb\". Laut Presseberichten von Anfang 2026 befand sich die Unterkunft zu diesem Zeitpunkt in umfassender Sanierung und sollte im Laufe des Jahres 2026 wiedereröffnet werden; ein aktuell bestätigtes Wiedereröffnungsdatum liegt nicht vor. Historisch wurde die Unterkunft ab 2017 zunächst vom DRK, ab Januar 2019 vom EJF (Evangelisches Jugend- und Fürsorgewerk) betrieben.",
+      "betreiber": "EJF (Evangelisches Jugend- und Fürsorgewerk); zuvor DRK Berlin-Südwest (bis Jan. 2019). Aktueller Betreiber während/nach der Sanierung 2026 nicht dokumentiert.",
+      "bezirk": "Steglitz-Zehlendorf",
+      "kapazitaet": 245,
+      "konfidenz": "niedrig",
+      "kostenProNacht": null,
+      "lat": 52.4323333,
+      "lng": 13.3052819,
+      "name": "Tempohome Finckensteinallee (Containerdorf)",
+      "nutzendeBezirke": [
+        "Steglitz-Zehlendorf"
+      ],
+      "probleme": "Zum Zeitpunkt der Recherche (Stand Presse Anfang 2026 sowie Bezirksübersicht) nicht in Betrieb / in Sanierung. Exakte Hausnummer nicht zweifelsfrei georeferenzierbar (Nominatim liefert nur strassenbezogene Naeherungswerte ohne hausnummerngenauen Treffer); Koordinaten daher mit niedriger Konfidenz. Aktueller Betreiber nach Sanierung nicht bestaetigt.",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/beauftragte/integration/artikel.1068066.php",
+          "titel": "Übersicht Geflüchtetenunterkünfte in Steglitz-Zehlendorf (Bezirksamt, offiziell) – listet Finckensteinallee 41 als LAF-Unterkunft, Status: aktuell nicht in Betrieb"
+        },
+        {
+          "url": "https://www.migazin.de/2026/01/19/berlin-weniger-gefluechtete-trotzdem-volle-unterkuenfte/",
+          "titel": "Berlin: Weniger Geflüchtete, trotzdem volle Unterkünfte (Migazin, Jan. 2026) – 245 Plätze, Sanierung, geplante Wiedereröffnung 2026"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/weniger-gefluechtete-volle-unterkuenfte-berlin-passt-standorte-an/",
+          "titel": "Weniger Geflüchtete, volle Unterkünfte: Berlin passt Standorte an"
+        },
+        {
+          "url": "https://www.hilfelotse-berlin.de/detail/gemeinschaftsunterkunft-finckensteinallee",
+          "titel": "Gemeinschaftsunterkunft Finckensteinallee – Hilfelotse Berlin (Adresse, Kontaktdaten)"
+        }
+      ],
+      "seit": "2017 (urspr. Eröffnung); Wiedereröffnung nach Sanierung für 2026 angekündigt, Datum nicht bestätigt",
+      "typ": "gemeinschaftsunterkunft",
+      "verifiziert": true
+    },
+    {
+      "adresse": "Brabanter Straße 11-12, 10713 Berlin",
+      "beschreibung": "Landeseigene Gemeinschaftsunterkunft (GU Typ 3, Modulbauweise) für Geflüchtete, betrieben vom Landesbetrieb für Gebäudebewirtschaftung Berlin, Betriebsteil B (LfG-B), im Auftrag des Landesamts für Flüchtlingsangelegenheiten (LAF) als landeseigene LAF-Unterkunft. Baubeginn war Sommer 2020, Eröffnung am 18. Februar 2022 mit Beteiligung des LAF-Präsidenten und der Staatssekretärin für Integration und Soziales; Kapazität rund 194 Plätze laut Bezirks-Pressemitteilung zur Eröffnung (frühere Angaben nannten ca. 100 Plätze). Die Einrichtung ist laut aktueller LfG-B-Betreiberseite (Stand Juli 2026) weiterhin aktiv, Hinweise auf eine Schließung liegen nicht vor.",
+      "betreiber": "Landesbetrieb für Gebäudebewirtschaftung Berlin, Betriebsteil B (LfG-B), im Auftrag des LAF",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "kapazitaet": 194,
+      "konfidenz": "hoch",
+      "kostenProNacht": null,
+      "lat": 52.4802519,
+      "lng": 13.3151847,
+      "name": "MUF Brabanter Straße 11-12",
+      "nutzendeBezirke": [
+        "Charlottenburg-Wilmersdorf"
+      ],
+      "probleme": null,
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/lfg-b/unterkuenfte/bbs-1550364.php",
+          "titel": "LfG-B Betreiberseite GU3 Brabanter Straße 11-12 (offiziell, Stand Juli 2026 aktiv)"
+        },
+        {
+          "url": "https://www.berlin.de/ba-charlottenburg-wilmersdorf/aktuelles/pressemitteilungen/2022/pressemitteilung.1173287.php",
+          "titel": "Bezirksamt Charlottenburg-Wilmersdorf: Pressemitteilung Tag der offenen Tür MUF Brabanter Straße, 18.2.2022"
+        },
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "Berlin hilft! Liste der LAF-Unterkünfte (LfG-B Betriebsteil B gelistet)"
+        },
+        {
+          "url": "https://berlin-hilft.com/2022/02/11/charlottenburg-wilmersdorf-muf-brabanter-strasse/",
+          "titel": "Berlin hilft! Standortprofil MUF Brabanter Straße"
+        }
+      ],
+      "seit": "18.02.2022",
+      "typ": "wohnheim",
+      "verifiziert": true
+    },
+    {
+      "name": "MUF Fritz-Wildung-Straße 21",
+      "typ": "wohnheim",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "adresse": "Fritz-Wildung-Straße 21, 14199 Berlin",
+      "beschreibung": "Modulare Unterkunft für Geflüchtete (MUF), eröffnet Mitte Februar 2022 mit rund 160 Plätzen, als \"GU1 Fritz-Wildung-Straße 21\" auf der offiziellen Betreiberliste des Landesbetriebs für Gebäudebewirtschaftung Berlin (LGB, vormals LfG-B) geführt – eine Landesunterbringung des LAF-Systems (Vertragsunterkunft/Landesbetrieb, kein ASOG-Bezirksverfahren). Das Bezirksamt Charlottenburg-Wilmersdorf hat die Einrichtung offiziell mitbegleitet (Tag der offenen Tür Februar 2022 gemeinsam mit dem benachbarten Standort Fritz-Wildung-Straße 20A-20B). Zum Stand Juli 2026 liegen keine Hinweise auf eine Schließung vor; die Betreiberseite listet weiterhin aktive Kontaktdaten, die Einrichtung gilt als in Betrieb.",
+      "betreiber": "Landesbetrieb für Gebäudebewirtschaftung Berlin, Betriebsteil B (LGB/LfG-B)",
+      "kapazitaet": 160,
+      "kostenProNacht": null,
+      "seit": "Februar 2022",
+      "nutzendeBezirke": [
+        "Charlottenburg-Wilmersdorf"
+      ],
+      "lat": 52.4836294,
+      "lng": 13.2971843,
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "probleme": "Keine Angaben zu Tagessatz/Kosten öffentlich auffindbar. Berliner-Zeitung-Artikel teils hinter Paywall, konnte nur teilweise ausgewertet werden.",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/lfg-b/unterkuenfte/fws-1550754.php",
+          "titel": "Offizielle LAF/LGB-Betreiberseite: Fritz-Wildung-Straße 21 (GU1)"
+        },
+        {
+          "url": "https://www.berlin.de/ba-charlottenburg-wilmersdorf/aktuelles/pressemitteilungen/2022/pressemitteilung.1173287.php",
+          "titel": "Pressemitteilung Bezirksamt Charlottenburg-Wilmersdorf: Tag der offenen Tür MUF Fritz-Wildung- und Brabanter Straße"
+        },
+        {
+          "url": "https://berlin-hilft.com/2022/02/11/charlottenburg-wilmersdorf-muf-fritz-wildung-strasse/",
+          "titel": "Berlin hilft!: Charlottenburg-Wilmersdorf MUF Fritz-Wildung-Straße"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/die-lage-ist-nicht-entspannt-neue-fluechtlingsunterkunft-in-berlin-ist-fertig-li.211491",
+          "titel": "Berliner Zeitung: Neue Flüchtlingsunterkunft in Berlin ist fertig"
+        }
+      ]
+    },
+    {
+      "name": "Notunterkunft/AKUZ Tegel Terminal C (ehemaliger Flughafen Tegel)",
+      "typ": "gemeinschaftsunterkunft",
+      "bezirk": "Reinickendorf",
+      "adresse": "Flughafen Tegel 1 (Terminal C), 13405 Berlin",
+      "beschreibung": "Landeseigene Notunterkunft/Ankunftszentrum (AKUZ) des Landesamts für Flüchtlingsangelegenheiten und Unterbringung (LAF/LFU) im ehemaligen Terminal C des Flughafens Tegel, seit Anfang 2026 als kleinere Übergangsunterkunft (nach Schließung der 2025 aufgelösten Großnotunterkunft am selben Standort) wiedereröffnet. Betrieben wird die Einrichtung durch die Tamaja Betreuungs- und Beherbergungs gGmbH mit rund 500 Plätzen bei geplanter Erweiterung; der Senat hat für 2026 ein Budget von ca. 3,27 Mio. Euro (Betrieb) plus ca. 1,88 Mio. Euro (Verpflegung bei Vollbelegung) vorgesehen. Diese Einrichtung ist Teil des im Senatsbeschluss vom Mai 2025 festgelegten künftigen Ankunftszentrums Tegel (AkuZ TXL, Gesamtkapazität perspektivisch 2.600 Plätze) und diente u.a. beim Stromausfall im Januar 2026 als kurzfristige Ausweichunterkunft für 250 Geflüchtete aus drei betroffenen Einrichtungen. Die Belegung erfolgt nicht durch den Bezirk (ASOG), sondern als Landeseinrichtung über das LAF.",
+      "betreiber": "Tamaja Betreuungs- und Beherbergungs gGmbH",
+      "kapazitaet": 500,
+      "kostenProNacht": null,
+      "seit": "Januar 2026",
+      "lat": 52.5497556,
+      "lng": 13.2981119,
+      "konfidenz": "hoch",
+      "nutzendeBezirke": [],
+      "probleme": "Keine exakte Straßenadresse für Terminal C spezifisch verfügbar (nur allgemeine Flughafenadresse \"Flughafen Tegel 1\"); Koordinaten daher für den Gesamtstandort, nicht exakt auf Terminal C. Kosten pro Nacht/Tagessatz nicht öffentlich beziffert, nur Jahresbudget bekannt. Zu unterscheiden von der 2025 geschlossenen Großnotunterkunft am selben Standort (andere/vorherige Belegungsphase).",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2025/pressemitteilung.1564212.php",
+          "titel": "Senat verlängert Unterbringung in Tegel und beschließt Umbau zum Ankunftszentrum (Senatspressemitteilung)"
+        },
+        {
+          "url": "https://www.entwicklungsstadt.de/notunterbringung-in-tegel-aktueller-stand-zur-unterkunft-im-terminal-c/",
+          "titel": "Aktueller Stand zur Notunterbringung in Tegel - Terminal C"
+        },
+        {
+          "url": "https://correctiv.org/faktencheck/2026/01/13/stromausfall-in-berlin-gefluechtete-wurden-nicht-in-luxushotels-untergebracht/",
+          "titel": "Faktencheck Stromausfall Berlin - Correctiv"
+        },
+        {
+          "url": "https://service.berlin.de/standort/330887/",
+          "titel": "Verwaltungsstandort Tegel (ANo TXL) - Service-Portal Berlin"
+        },
+        {
+          "url": "https://www.berliner-kurier.de/berlin/hier-werden-in-berlin-ueberall-fluechtlinge-untergebracht-li.10015239",
+          "titel": "Hier werden in Berlin überall Flüchtlinge untergebracht - Berliner Kurier"
+        }
+      ],
+      "verifiziert": true
+    },
+    {
+      "adresse": "Provinzstraße 35, 13409 Berlin",
+      "beschreibung": "Privates Obdachlosenwohnheim der HKS Wohnheime GmbH mit ca. 50 Plätzen im Reinickendorfer Ortsteil Reinickendorf-Ost. Die Belegung erfolgt durch das Bezirksamt Reinickendorf im Rahmen der ordnungsrechtlichen Unterbringung Wohnungsloser nach dem Allgemeinen Sicherheits- und Ordnungsgesetz (ASOG Bln); dies ist durch die Schriftliche Anfrage Drucksache 18/13635 des Abgeordnetenhauses von Berlin (2018) amtlich dokumentiert, die Provinzstraße/Reinickendorf mit Betreiber HKS Wohnheime GmbH und ca. 50 Plätzen als ASOG-Unterkunft auflistet. Aktuelle Branchenbuch- und Bewertungseinträge (u. a. Yelp, Stand März 2026) deuten auf fortlaufenden Betrieb hin; ein Schließungsdatum ist nicht dokumentiert. HKS Wohnheime GmbH betreibt insgesamt fünf Häuser in Berlin mit über 400 Plätzen; zu einzelnen Bewohnern liegen keine verifizierbaren Angaben vor.",
+      "betreiber": "HKS Wohnheime GmbH",
+      "bezirk": "Reinickendorf",
+      "kapazitaet": 50,
+      "konfidenz": "mittel",
+      "kostenProNacht": null,
+      "lat": 52.5662442,
+      "lng": 13.3792837,
+      "name": "HKS Wohnheime GmbH, Haus Provinzstraße",
+      "nutzendeBezirke": [
+        "Reinickendorf"
+      ],
+      "probleme": "Kritische Bewohnerbewertungen bezüglich Zustand der Unterkunft und Umgang der Betreiber mit Bewohnern (Yelp, unilocal). Keine dokumentierten Schließungs- oder Insolvenzhinweise gefunden (Stand Recherche Juli 2026).",
+      "quellen": [
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-13635.pdf",
+          "titel": "Drucksache 18/13635 - Schriftliche Anfrage Marcel Luthe (FDP), Obdachlosenunterkünfte, Abgeordnetenhaus von Berlin (2018) - listet Provinzstraße/Reinickendorf, HKS Wohnheime GmbH, ca. 50 Plätze als ASOG-Unterkunft"
+        },
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Kleine Anfragen - Volltext Drucksache 18/13635"
+        },
+        {
+          "url": "http://hks-wohnheime.de/unsere-haeuser/",
+          "titel": "HKS Wohnheime GmbH - Unsere Häuser (Betreiberangabe)"
+        },
+        {
+          "url": "https://www.yelp.de/biz/hks-wohnheime-haus-provinzstr-berlin",
+          "titel": "HKS Wohnheime Haus Provinzstr. - Yelp (Stand März 2026, Indiz für laufenden Betrieb)"
+        }
+      ],
+      "seit": "mind. 2018 (dokumentiert in Drs. 18/13635)",
+      "typ": "wohnheim",
+      "verifiziert": true
+    },
+    {
+      "adresse": "Wittenauer Straße 102+106, 13435 Berlin",
+      "beschreibung": "Obdachlosenwohnheim in Reinickendorf (Ortsteil Wittenau), seit 1992 betrieben von SIGAMA Beherbergung. Die Einrichtung wird laut Schriftlicher Anfrage (Drucksache 18/13635, Berliner Abgeordnetenhaus) mit rund 49 Plätzen als ASOG-Unterkunft des Bezirksamts Reinickendorf gefuehrt (ordnungsrechtliche Unterbringung Wohnungsloser nach ASOG Bln); die Tagessaetze in Reinickendorf lagen laut derselben Quelle 2018 zwischen 14,57 und 39,00 EUR pro Person (Durchschnitt 25,84 EUR). Der Standort ist laut aktueller SIGAMA-Betreiberwebsite (Stand 2026) sowie einem im Oktober 2025 aktualisierten Yelp-Eintrag weiterhin aktiv in Betrieb.",
+      "betreiber": "SIGAMA Beherbergung",
+      "bezirk": "Reinickendorf",
+      "kapazitaet": 49,
+      "konfidenz": "hoch",
+      "kostenProNacht": 25.84,
+      "lat": 52.606053,
+      "lng": 13.3399025,
+      "name": "SIGAMA Beherbergung, Wohnheim Wittenauer Straße",
+      "nutzendeBezirke": [
+        "Reinickendorf"
+      ],
+      "probleme": "Keine oeffentlich dokumentierten Probleme gefunden. Betreiber-Unterseite zur Einrichtung (sigama.de/wittenauer-strasse.html) liefert aktuell HTTP 404; die Standortangabe erscheint aber weiterhin auf der SIGAMA-Hauptseite als aktiver Standort.",
+      "quellen": [
+        {
+          "titel": "Drucksache 18/13635 - Schriftliche Anfrage Obdachlosenunterkuenfte (Berliner Abgeordnetenhaus)",
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt"
+        },
+        {
+          "titel": "SIGAMA Beherbergung - Standorte (Betreiberwebsite, Stand 2026)",
+          "url": "https://www.sigama.de/"
+        },
+        {
+          "titel": "SIGAMA - Yelp Eintrag, aktualisiert Oktober 2025",
+          "url": "https://www.yelp.com/biz/sigama-berlin"
+        },
+        {
+          "titel": "Nominatim Geocoding Wittenauer Straße 102, Berlin",
+          "url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&q=Wittenauer+Stra%C3%9Fe+102,+Berlin"
+        }
+      ],
+      "seit": "1992",
+      "typ": "wohnheim",
+      "verifiziert": true
+    },
+    {
+      "name": "Wohnheim Auguste-Viktoria-Allee",
+      "typ": "wohnheim",
+      "bezirk": "Reinickendorf (Reinickendorf-Ost/Tegel)",
+      "adresse": "Auguste-Viktoria-Allee 1-2, 13405 Berlin",
+      "beschreibung": "ASOG-Obdachlosenwohnheim in Reinickendorf mit 52 Plätzen, belegt durch das Bezirksamt Reinickendorf im Rahmen der ordnungsrechtlichen Unterbringung von Wohnungslosen nach ASOG Bln (Nr. 19 Zuständigkeitskatalog ASOG: Bezirksämter zuständig für Ordnungsaufgaben bei Obdachlosigkeit). Laut Senatsantwort auf die Schriftliche Anfrage Drs. 18/13635 (Stand 13.03.2018) war Betreiberin Julia Fraiman; der Tagessatz lag im Bezirk Reinickendorf 2018 im Schnitt bei 25,84 EUR (Spanne 14,57-39,00 EUR, nicht objektspezifisch ausgewiesen). Nicht zu verwechseln mit der bereits 2015/2016 geschlossenen Notunterkunft Auguste-Viktoria-Allee 95 (Turnhalle Mark-Twain-Grundschule, Betreiber SOS Assistance GmbH) - beide Adressen sind eindeutig unterschiedliche Objekte. Ein späterer Hinweis (2022) nennt \"Daniel Rose\" im Zusammenhang mit der Straße, was auf einen moeglichen Betreiberwechsel hindeuten koennte, was aber aus den verfuegbaren Quellen nicht zweifelsfrei nachvollziehbar war; der Berliner-Woche-Artikel zum Wohnheim ist inzwischen als Weblink tot (Redirect zur Startseite) und konnte inhaltlich nicht mehr geprueft werden.",
+      "betreiber": "Fraiman, Julia (Stand Drs. 18/13635, 2018; moeglicherweise seither gewechselt)",
+      "kapazitaet": 52,
+      "kostenProNacht": 25.84,
+      "seit": "spaetestens 2018 (Drs. 18/13635)",
+      "lat": 52.5720964,
+      "lng": 13.3080747,
+      "konfidenz": "mittel",
+      "nutzendeBezirke": [
+        "Reinickendorf"
+      ],
+      "probleme": "Betreiberangabe veraltet (2018), moeglicher Wechsel nicht sicher verifizierbar; Tagessatz nur als Bezirksdurchschnitt, nicht objektspezifisch belegt; Praesseartikel-Quelle (Berliner Woche) inzwischen tot/redirected; genaue Hausnummer 1-2 nicht einzeln geokodiert, nur Strassenmittelpunkt verwendet; PLZ-Diskrepanz (Kandidat 13405 vs. Nominatim/OSM 13403)",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Drucksache 18/13635 - Schriftliche Anfrage 'Obdachlosenunterkuenfte', Antwort des Senats vom 13.03.2018 (Tabelle Reinickendorf: Auguste-Viktoria-Allee, Wohnheim, Fraiman Julia, 52 Plaetze; ASOG als Rechtsgrundlage explizit genannt)"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-11122.pdf",
+          "titel": "Schriftliche Anfrage 19/11122 (Originaldokument, Text per Tool nicht zuverlaessig extrahierbar, daher nicht als eigenstaendiger Beleg gewertet)"
+        },
+        {
+          "url": "https://berlin-hilft.com/2015/12/18/reinickendorf-notunterkunft-auguste-viktoria-allee/",
+          "titel": "Berlin hilft! - Bestaetigt, dass Auguste-Viktoria-Allee 95 (Turnhalle Mark-Twain-Grundschule, SOS Assistance GmbH) eine andere, geschlossene Einrichtung ist - nicht identisch mit Nr. 1-2"
+        }
+      ]
+    },
+    {
+      "adresse": "Am Bärensprung 52-56 (Diakoniezentrum Heiligensee), 13503 Berlin",
+      "beschreibung": "Notübernachtung für wohnungslose Familien mit Kindern und obdachlose Schwangere im Diakoniezentrum Heiligensee, seit Mai 2019 betrieben vom Evangelischen Jugend- und Fürsorgewerk (EJF gAG) mit 24-Stunden-Betreuung. Die Belegung erfolgt ordnungsrechtlich nach ASOG Bln über das Bezirksamt Reinickendorf; die Einrichtung ist offiziell in der Liste der Berliner Unterbringungsleitstelle (BUL) unter der Adresse „Am Bärensprung 54\" mit dem Betreiber „EJF gAG\" gelistet (Stand 13.12.2021, Anlage zu Abgeordnetenhaus-Drucksache 19/11374). Die separat in derselben BUL-Liste geführten Einträge des privaten Anbieters „Maiwald, Arno\" (Veitstr. 26 und Medebacher Weg 2A) betreffen andere Adressen in Reinickendorf und sind nicht mit dieser Einrichtung identisch – die ursprüngliche Vermutung eines Zusammenhangs ließ sich nicht bestätigen. Die Einrichtung war zum Zeitpunkt der Prüfung (Pressemitteilung EJF, Stand aktuell) weiterhin aktiv mit 44 Notschlafplätzen.",
+      "betreiber": "EJF gAG (Evangelisches Jugend- und Fürsorgewerk gemeinnützige Aktiengesellschaft)",
+      "bezirk": "Reinickendorf (Ortsteil Heiligensee, PLZ 13503)",
+      "kapazitaet": 44,
+      "konfidenz": "hoch",
+      "kostenProNacht": null,
+      "lat": 52.6085975,
+      "lng": 13.2435715,
+      "name": "Notübernachtung für wohnungslose Familien Am Bärensprung",
+      "nutzendeBezirke": [
+        "Reinickendorf"
+      ],
+      "probleme": "Kein offiziell dokumentierter Tagessatz für diese konkrete Einrichtung gefunden (senatsweiter Durchschnitt laut Drucksache 19/11374: 27,25 EUR, Spanne 6-70 EUR). BUL-Liste (Stand Dez. 2021) weist nur 20 Plätze aus, während EJF selbst 44 Notschlafplätze angibt – möglicherweise Teilbelegung über BUL vs. Gesamtkapazität, oder Kapazitätserweiterung nach 2021. In der Kandidaten-Hinweisnotiz vermutete Verbindung zum privaten ASOG-Anbieter \"Maiwald, Arno\" konnte nicht bestätigt werden; dessen BUL-Einträge betreffen andere Adressen (Veitstr. 26, Medebacher Weg 2A) in Reinickendorf.",
+      "quellen": [
+        {
+          "titel": "EJF: Notübernachtung für wohnungslose Familien Am Bärensprung",
+          "url": "https://www.ejf.de/einrichtungen/fluechtlings-und-wohnungslosenhilfe/notuebernachtung-fuer-wohnungslose-familien-am-baerensprung"
+        },
+        {
+          "titel": "Senatsverwaltung für Integration, Arbeit und Soziales - Pressemitteilung zur Eröffnung Am Bärensprung",
+          "url": "https://www.berlin.de/sen/asgiva/presse/pressemitteilungen/2020/pressemitteilung.885003.php"
+        },
+        {
+          "titel": "Abgeordnetenhaus Berlin Drucksache 19/11374 - Schriftliche Anfrage 'Kapazitäten und Qualitätsstandards der sogenannten ASOG-Unterkünfte', Anlage: BUL-Liste der Wohnheime (Stand 13.12.2021), Eintrag 'Am Bärensprung 54, 13503 Reinickendorf, 20 Plätze, EJF gAG'",
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-11374.pdf"
+        }
+      ],
+      "seit": "Mai 2019",
+      "typ": "wohnheim",
+      "verifiziert": true
+    },
+    {
+      "name": "Gemeinschaftsunterkunft Eichborndamm 124 (AWO Refugium Marie-Schlei-Haus)",
+      "typ": "wohnheim",
+      "bezirk": "Reinickendorf (Wittenau/Borsigwalde, PLZ 13403)",
+      "adresse": "Eichborndamm 124, 13403 Berlin",
+      "lat": 52.5800953,
+      "lng": 13.3183758,
+      "betreiber": "AWO Kreisverband Berlin-Mitte e.V.",
+      "kapazitaet": 190,
+      "kostenProNacht": null,
+      "seit": "April 2013",
+      "nutzendeBezirke": [],
+      "beschreibung": "Gemeinschaftsunterkunft (GU) des Landesamts fuer Fluechtlingsangelegenheiten (LAF) fuer besonders schutzbeduerftige Gefluechtete (u.a. Menschen mit Behinderung, Schwangere, Alleinerziehende, Minderjaehrige, Traumatisierte) gemaess EU-Aufnahmerichtlinie 2013/33/EU. Die Belegung als LAF-Vertragsunterkunft ist durch die offizielle LAF-Unterkunftsliste dokumentiert (Eichborndamm 124 als \"GU 1\", Betreiber AWO Mitte, Stand Januar 2024), zusaetzlich bestaetigt durch die Betreiberseite des AWO Kreisverbands Berlin-Mitte. Eroeffnet im April 2013 mit rund 190 Plaetzen in einem ehemaligen AWO-Pflegeheim; die Einrichtung war Gegenstand fruehrerer Anwohnerproteste (\"Pro Marie Schlei Haus\") gegen die Umnutzung. Betrieb ist nach aktuellem Kenntnisstand (2024/2026) fortlaufend aktiv.",
+      "probleme": "Historische Anwohnerproteste gegen die Umnutzung des Pflegeheims (Buergerinitiative \"Pro Marie Schlei Haus\", ab 2013); aktuell keine dokumentierten laufenden Konflikte bekannt.",
+      "konfidenz": "mittel",
+      "verifiziert": true,
+      "quellen": [
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "Liste Unterkuenfte LAF Berlin - Berlin hilft! (fuehrt Eichborndamm 124 als GU 1, Betreiber AWO Mitte, Stand Jan. 2024)"
+        },
+        {
+          "url": "https://www.awoberlin.de/service/awo-refugium-fuer-besonders-schutzbeduerftige-fluechtlinge-marie-schlei-haus-2/",
+          "titel": "AWO Refugium fuer besonders schutzbeduerftige Fluechtlinge Marie-Schlei-Haus - AWO Landesverband Berlin e.V."
+        },
+        {
+          "url": "https://berlin-hilft.com/2016/10/16/reinickendorf-gu-eichborndamm/",
+          "titel": "Reinickendorf: GU Eichborndamm - Berlin hilft!"
+        },
+        {
+          "url": "https://awo-mitte.de/gefluechtete-asyl-2/refugium-marie-schlei-haus/",
+          "titel": "Refugium Marie-Schlei-Haus - AWO Berlin-Mitte (Kapazitaet 190 Plaetze, seit April 2013)"
+        }
+      ]
+    },
+    {
+      "adresse": "Senftenberger Ring 37/39, 13435 Berlin (Märkisches Viertel, Reinickendorf)",
+      "beschreibung": "Neubau-Gemeinschaftsunterkunft (GU 2) für Geflüchtete im Märkischen Viertel, errichtet 2017/2018 von der landeseigenen GESOBAU AG und seit Frühjahr/Winter 2018 in Betrieb. Das Landesamt für Flüchtlingsangelegenheiten (LAF) ist Mieter der Gebäude und weist die Bewohner:innen zu (LAF-Vertragsunterkunft); Betrieb erfolgt durch die Albatros gGmbH. Die Einrichtung war laut Betreiberangaben und LAF-Bezugsliste (Stand Anfang 2024) weiterhin aktiv und vollständig belegt; Kapazitätsangaben schwanken je nach Quelle zwischen rund 390 und 435 Plätzen (109 Wohnungen).",
+      "betreiber": "Albatros gGmbH (gemeinnützige Gesellschaft für soziale und gesundheitliche Dienstleistungen mbH); Gebäudeeigentümerin/Bauherrin: GESOBAU AG; Mieter/zuweisende Stelle: Landesamt für Flüchtlingsangelegenheiten (LAF)",
+      "bezirk": "Reinickendorf (Märkisches Viertel, PLZ 13435)",
+      "kapazitaet": 435,
+      "konfidenz": "hoch",
+      "kostenProNacht": null,
+      "lat": 52.6044046,
+      "lng": 13.3604577,
+      "name": "Gemeinschaftsunterkunft Senftenberger Ring (Märkisches Viertel)",
+      "nutzendeBezirke": [],
+      "probleme": null,
+      "quellen": [
+        {
+          "url": "https://albatros.social/angebote/standorte/gemeinschaftsunterkunft-senftenberger-ring/",
+          "titel": "Albatros gGmbH – Standort Gemeinschaftsunterkunft Senftenberger Ring"
+        },
+        {
+          "url": "https://www.gesobau.de/wohnungsbau/wohnhaeuser-fuer-gefluechtete-in-der-uebersicht/senftenberger-ring-maerkisches-viertel/",
+          "titel": "GESOBAU AG – Wohnhäuser für Geflüchtete: Senftenberger Ring"
+        },
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "Berlin hilft! – Liste der LAF-Unterkünfte Berlin"
+        }
+      ],
+      "seit": "Winter 2018/2019 (Frühjahr 2018 laut GESOBAU)",
+      "typ": "wohnheim",
+      "verifiziert": true
+    },
+    {
+      "name": "Erstaufnahmeeinrichtung / AE Kurt-Schumacher-Damm",
+      "typ": "gemeinschaftsunterkunft",
+      "bezirk": "Reinickendorf",
+      "adresse": "Kurt-Schumacher-Damm 202, 13405 Berlin",
+      "beschreibung": "Aufnahmeeinrichtung (AE) fuer Asylbegehrende, betrieben von European Homecare GmbH (EHC, Tochterunternehmen der Serco Group plc) im Auftrag des Landesamts fuer Fluechtlingsangelegenheiten (LAF); die Liegenschaft wurde vom LAF von der Bundesanstalt fuer Immobilienaufgaben (BImA) angemietet. Rechtsgrundlage der Belegung ist somit ein LAF-Betreibervertrag mit EHC (Auftragsbeginn 01.03.2023, laut Senatsantwort befristet bis 31.12.2025 mit vorgesehener Neuausschreibung vor Vertragsende). Laut Senatsantwort vom 10.04.2024 waren zum Stichtag 04.04.2024 355 Asylbegehrende in der AE untergebracht; die Liste \"Unterkuenfte LAF Berlin\" von berlin-hilft.com fuehrt die Einrichtung unverandert mit Betreiber EHC und Typ \"GU 2\"/AE. Keine Hinweise auf eine zwischenzeitliche Schliessung gefunden; die Einrichtung gilt nach verfuegbaren Quellen (Stand Recherche Juli 2026) als weiterhin aktiv.",
+      "betreiber": "European Homecare GmbH (EHC), Tochterunternehmen der Serco Group plc",
+      "kapazitaet": 355,
+      "kostenProNacht": null,
+      "seit": "01.03.2023",
+      "lat": 52.5518413,
+      "lng": 13.3021385,
+      "konfidenz": "hoch",
+      "verifiziert": true,
+      "probleme": "Presseberichte (nd-aktuell, Tagesspiegel) thematisieren die Uebernahme des Betreibers EHC durch den Ruestungskonzern Serco Group plc (Dez. 2023) sowie Kritik internationaler NGOs (Amnesty International, Human Rights Watch u.a., Feb. 2024) an der Betriebsweise von Serco-Unterkuenften allgemein; laut Senatsantwort sind der EHC-Betreibung in Berlin selbst jedoch keine Verstoesse gegen LAF-Qualitaetsanforderungen bekannt geworden. Die Lage wird als abgelegen (verkehrsreiche Strasse, ca. 10 Gehminuten zum OePNV, ca. 2 km/30 Gehminuten zum naechsten Supermarkt) beschrieben.",
+      "nutzendeBezirke": [],
+      "quellen": [
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-18696.pdf",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/18696 - Schriftliche Anfrage 'Warum laesst Berlin Gefluechtetenunterkuenfte von einem Ruestungskonzern betreiben?', Antwort des Senats vom 10.04.2024 (offizielles Dokument mit Standort-Tabelle: Kurt-Schumacher-Damm, Reinickendorf, AE, Betreiber EHC, Auftragsbeginn 01.03.2023, Belegung 355 Personen zum 04.04.2024)"
+        },
+        {
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/",
+          "titel": "Liste Unterkuenfte LAF Berlin - Berlin hilft! (fuehrt Kurt-Schumacher-Damm 202, 13405 Reinickendorf, Betreiber European Homecare GmbH)"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1181591.asylpolitik-ruestungskonzern-profitiert-von-gefluechtetenunterkuenften-in-berlin.html",
+          "titel": "nd-aktuell: Asylpolitik - Ruestungskonzern profitiert von Gefluechtetenunterkuenften in Berlin"
+        },
+        {
+          "url": "https://www.instagram.com/european_homecare_ksd/",
+          "titel": "Instagram-Kanal EA Kurt-Schumacher-Damm (Betreiber-Kommunikation vor Ort)"
+        }
+      ]
+    },
+    {
+      "adresse": "Friederikestraße 34-35, 13505 Berlin",
+      "beschreibung": "Notunterkunft (NU) des Landesamts für Flüchtlingsangelegenheiten (LAF/LFU) mit 112 Plätzen, betrieben als betreibergeführte Unterkunft (\"Hotelbetrieb\") durch Soziales Berlin (DBWS Betriebs GmbH & Co. KG bzw. SB Soziales Berlin Jugendhilfe gGmbH) im Auftrag des Landes Berlin. Die offizielle Senatsantwort auf die Schriftliche Anfrage 19/21327 (Stand 02.01.2025) weist die Einrichtung mit Nutzungsbeginn 15.02.2023 und geplantem Nutzungsende 30.06.2025 aus; die BVV-Drucksache Reinickendorf 2540/XXI-01 vom 17.06.2025 bestätigt die Einrichtung jedoch weiterhin ausdrücklich als bestehende LAF-Notunterkunft im Bezirk, und der Betreiber führt sie auf seiner Website (Stand Juli 2026) weiterhin als aktiven Standort \"Haus Friederike\". Das offizielle Nutzungsende scheint daher verlängert worden zu sein; ein genaues aktuelles Enddatum ist öffentlich nicht dokumentiert. Zum Stichtag Januar 2025 war die Einrichtung laut LAF-Liste voll belegt.",
+      "betreiber": "Soziales Berlin (DBWS Betriebs GmbH & Co. KG / SB Soziales Berlin Jugendhilfe gGmbH), betreibergeführte NU im LAF-Auftrag",
+      "bezirk": "Reinickendorf (Konradshöhe/Tegel, PLZ 13505)",
+      "kapazitaet": 112,
+      "konfidenz": "mittel",
+      "kostenProNacht": null,
+      "lat": 52.5746486,
+      "lng": 13.2290539,
+      "name": "Regelunterkunft Friederikestraße (Haus Friederike)",
+      "nutzendeBezirke": [
+        "Reinickendorf"
+      ],
+      "probleme": "Laut LAF-Liste (Stand Jan. 2025) voll belegt, keine freien Plätze. Offizielles Nutzungsende laut Senatsantwort war 30.06.2025 - Fortbestand danach nicht durch aktuelles offizielles Dokument mit neuem Enddatum belegt, nur indirekt durch spätere BVV-Drucksache und weiterhin aktive Betreiber-Website.",
+      "quellen": [
+        {
+          "titel": "Schriftliche Anfrage 19/21327 'Unterbringung Geflüchteter in Berlin', Antwort der Senatsverwaltung für Arbeit, Soziales, Gleichstellung, Integration, Vielfalt und Antidiskriminierung vom 30.01.2025, Anlage 1 (Tabelle Reinickendorf, Zeile 'NU Friederikestraße')",
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-21327.pdf"
+        },
+        {
+          "titel": "BVV Reinickendorf, Kleine Anfrage - Antwort, Drucksache 2540/XXI-01 vom 17.06.2025, 'Unterbringung von Familien und Einelternfamilien mit Kindern und Säuglingen in ASOG-Unterkünften in Reinickendorf', Antwort zu Frage 1 (nennt 'die Notunterkunft in der Friederikestraße' als LAF-Einrichtung)",
+          "url": "https://www.berlin.de/ba-reinickendorf/politik-und-verwaltung/bezirksverordnetenversammlung/"
+        },
+        {
+          "titel": "Liste Unterkünfte LAF Berlin - Berlin hilft!",
+          "url": "https://berlin-hilft.com/liste-unterkuenfte-laf-berlin/"
+        },
+        {
+          "titel": "Haus Friederike - Soziales Berlin (Betreiber-Website)",
+          "url": "https://soziales-berlin.com/standorte/haus-friederike/"
+        }
+      ],
+      "seit": "15.02.2023",
+      "typ": "wohnheim",
+      "verifiziert": true
     }
   ],
   "aussortiert": [
