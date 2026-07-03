@@ -1,0 +1,27 @@
+{
+  "short_name": "ASOG-Tracker",
+  "name": "ASOG-Unterbringungs-Tracker Berlin",
+  "description": "Hotels und Wohnheime der Berliner Bezirke für die ordnungsrechtliche Unterbringung wohnungsloser Menschen im Überblick.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0E2A32",
+  "background_color": "#ffffff",
+  "lang": "de"
+}

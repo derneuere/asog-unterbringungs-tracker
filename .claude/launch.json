@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "fnm", "exec", "--using", "v22.22.3", "npm", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}

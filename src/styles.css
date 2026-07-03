@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --color-deep: #0E2A32;
+  --color-petrol: #177E89;
+  --color-night: #123B46;
+  --color-sand: #EAE6DC;
+  --color-amber: #D9A441;
+  --color-bg: #F4F5F3;
+  --color-surface: #FFFFFF;
+  --color-text: #1C2528;
+  --color-text-muted: #5C6B6E;
+  --color-border: #E0E0DC;
+  --color-border-strong: #C9C9C2;
+
+  --color-typ-hotel: #C2703D;
+  --color-typ-hostel: #D9A441;
+  --color-typ-pension: #A8836B;
+  --color-typ-wohnheim: #177E89;
+  --color-typ-gu: #4E8098;
+  --color-typ-sonstiges: #8A9598;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app { min-height: 100vh; }
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Leaflet overrides */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-sans) !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 4px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15) !important;
+}
+
+.leaflet-popup-content {
+  margin: 12px 16px !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+/* Leaflet focus/click overrides */
+.leaflet-interactive:focus {
+  outline: none !important;
+}
+
+.leaflet-container a:focus {
+  outline: none !important;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12) !important;
+}
+
+/* Bezirk tooltips */
+.bezirk-tooltip {
+  background: white !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: 4px !important;
+  padding: 6px 10px !important;
+  font-size: 13px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12) !important;
+  color: var(--color-text) !important;
+}
+
+.bezirk-tooltip::before {
+  border-top-color: var(--color-border) !important;
+}

@@ -1,0 +1,1449 @@
+{
+  "einrichtungen": [
+    {
+      "name": "Wohnheim Am Sandhaus 31 (ASOG-Einrichtung Am Sandhaus)",
+      "typ": "wohnheim",
+      "bezirk": "Pankow (Berlin-Buch)",
+      "adresse": "Am Sandhaus 31, 13125 Berlin",
+      "lat": 52.6369266,
+      "lng": 13.4805804,
+      "betreiber": "Wohnheim Am Sandhaus 31 GmbH (Geschaeftsfuehrer laut Handelsregister: Martin Dahms); Sicherheitsdienst durch externe Sicherheitsfirma, Sozialberatung durch die HELP-Stiftung",
+      "kapazitaet": 251,
+      "kostenProNacht": 34,
+      "seit": "Nicht praezise dokumentiert; die Einrichtung war bereits Gegenstand einer Schriftlichen Anfrage im Jahr 2025 (Vorlaeuferanfrage 19/11374 laesst auf laengeren Bestand schliessen); genaues Eroeffnungsdatum aus verfuegbaren Quellen nicht ermittelbar",
+      "nutzendeBezirke": [
+        "Pankow"
+      ],
+      "probleme": "Laut Senatsantwort auf Drs. 19/22532 (Mai 2025) betraegt der Anteil der Bewohner mit Sucht- oder psychischen Erkrankungen rund 90 Prozent. Die Auslastung lag bei 99 Prozent (Stand Mai 2025). In den letzten 12 Monaten (Stand Anfrage Juni 2025) konnte kein Bewohner in dauerhaften Wohnraum vermittelt werden. Offiziell registrierte Beschwerden liegen laut Bezirksamt Pankow nicht vor (Drs. 19/23032, Juli 2025); Angaben zu Polizeieinsaetzen und Straftaten wurden unter Verweis auf informationelle Selbstbestimmung nicht veroeffentlicht, sondern nur als Verschlusssache uebermittelt.",
+      "beschreibung": "Das Wohnheim Am Sandhaus 31 in Berlin-Buch (Pankow) ist eine ordnungsrechtliche Unterkunft (ASOG) mit einer Platzkapazitaet von 251 fuer wohnungslose Maenner, betrieben von der Wohnheim Am Sandhaus 31 GmbH; substanzbezogene Suchterkrankungen sind kein Ausschlussgrund, in begrenzter Zahl werden auch Plaetze fuer Bewohner mit Haustieren vorgehalten. Die Kosten werden als Tagessatz pro Person abgerechnet: 38 Euro im Einzelzimmer, 36 Euro im Doppelzimmer, 34 Euro im Mehrbettzimmer. Vor Ort sind eine Heimleitung, fuenf Verwaltungsmitarbeitende, zwei Hausmeister und zwei Reinigungskraefte beschaeftigt, Sicherheitsdienste werden extern erbracht; die HELP-Stiftung bietet woechentlich (meist mittwochs) Sozialberatung an. Laut Senatsantworten auf zwei Schriftliche Anfragen (Drs. 19/22532 vom Mai 2025 und Drs. 19/23032 vom Juli 2025) lag die Auslastung bei 99 Prozent, der Anteil von Bewohnern mit Sucht- oder psychischen Erkrankungen bei rund 90 Prozent, und in den vorangegangenen zwoelf Monaten wurde niemand in dauerhaften Wohnraum vermittelt.",
+      "quellen": [
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-22532.pdf",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/22532 - Schriftliche Anfrage Johannes Kraft (CDU): ASOG-Einrichtung in der Strasse Am Sandhaus in Berlin-Buch, Antwort vom 23. Mai 2025"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-23032.pdf",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/23032 - Schriftliche Anfrage Johannes Kraft (CDU): ASOG-Einrichtung in der Strasse Am Sandhaus in Berlin-Buch II, Antwort vom 4. Juli 2025"
+        },
+        {
+          "url": "https://firmeneintrag.creditreform.de/13125/2013135561/WOHNHEIM_AM_SANDHAUS_31_GMBH",
+          "titel": "Wohnheim Am Sandhaus 31 GmbH, Berlin - Firmenauskunft Creditreform"
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&q=Am+Sandhaus+31,+13125+Berlin",
+          "titel": "Nominatim OpenStreetMap Geokodierung Am Sandhaus 31, 13125 Berlin"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "adresse": "Rudolstädter Straße 42, 10713 Berlin",
+      "beschreibung": "Das enjoy hotel Berlin City Messe (Betreiber: Hotel Berlin City Messe) an der Rudolstädter Straße 42 in Berlin-Wilmersdorf wird laut einer Schriftlichen Anfrage im Berliner Abgeordnetenhaus (Drucksache 18/13635, Antwort der Senatsverwaltung für Integration, Arbeit und Soziales vom 13.03.2018) als \"Kontingenthostel\" für die ordnungsrechtliche Unterbringung wohnungsloser Menschen genutzt. Zum Stand der Anfrage standen dort 100 der insgesamt 301 ASOG-Unterbringungsplätze im Bezirk Charlottenburg-Wilmersdorf zur Verfügung. Aktuellere (2023-2026) unabhängige Bestätigungen einer fortgesetzten Nutzung konnten in der Recherche nicht gefunden werden; das Hotel wird kommerziell weiterhin als reguläres Touristenhotel beworben, was auf eine gemischte oder inzwischen möglicherweise veränderte Nutzung hindeuten könnte.",
+      "betreiber": "Hotel Berlin City Messe",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "kapazitaet": 100,
+      "konfidenz": "hoch",
+      "kostenProNacht": null,
+      "lat": 52.48442,
+      "lng": 13.3081676,
+      "name": "enjoy hotel Berlin City Messe (Kontingenthostel Rudolstädter Straße)",
+      "nutzendeBezirke": [
+        "Charlottenburg-Wilmersdorf"
+      ],
+      "probleme": "Keine spezifisch dokumentierten Mängel oder Beschwerden zu dieser Einrichtung gefunden. Allgemein wird für Charlottenburg-Wilmersdorf in Senatsantworten aus 2017/2018 ein Tagessatz-Spanne von ca. 18,50 bis 36,70 Euro für nicht-vertragsgebundene Unterkünfte im Bezirk genannt (nicht einrichtungsspezifisch belegt).",
+      "quellen": [
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Schriftliche Anfrage 18/13635 – Obdachlosenunterkünfte, Antwort SenIAS 13.03.2018 (Volltext)"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-13635.pdf",
+          "titel": "Drucksache 18/13635, Schriftliche Anfrage Marcel Luthe (FDP), Original-PDF Abgeordnetenhaus Berlin"
+        },
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte",
+          "titel": "kleineanfragen.de – Übersichtsseite zu Drucksache 18/13635"
+        }
+      ],
+      "seit": "Mindestens seit vor März 2018 (Stand der Schriftlichen Anfrage 18/13635); Enddatum bzw. aktuelle Fortführung nicht verifiziert",
+      "typ": "hotel",
+      "verifiziert": true
+    },
+    {
+      "name": "Hotel Windenweg (cnConcepts GmbH)",
+      "typ": "hotel",
+      "bezirk": "Neukölln",
+      "adresse": "Windenweg 37, 12357 Berlin (Rudow)",
+      "lat": 52.429788,
+      "lng": 13.4821938,
+      "betreiber": "cnConcepts GmbH (Geschäftsführung laut Handelsregister: Beate Giehl, Claus Görigk; im Handelsregister Berlin-Charlottenburg unter HRB 130451 B seit 2010 eingetragen, Tätigkeitsschwerpunkt Betrieb von Einrichtungen der Sozial- und Jugendhilfe)",
+      "kapazitaet": 52,
+      "kostenProNacht": null,
+      "seit": "Spätestens seit März 2018 belegt (Stand der Erhebung der Berliner Unterbringungsleitstelle/BUL, zugrunde liegend für Drucksache 18/13635); genauer Beginn nicht dokumentiert",
+      "nutzendeBezirke": [
+        "Neukölln"
+      ],
+      "probleme": "Keine spezifisch auf diese Einrichtung bezogenen dokumentierten Missstände oder Beschwerden auffindbar. Allgemein verweist die zugrunde liegende Schriftliche Anfrage 18/13635 auf eine unzureichende Datenlage der Berliner Unterbringungsleitstelle (BUL) und darauf, dass 2018 nicht alle Bezirke vollständige Daten lieferten. Für Neukölln wurden in dem Dokument Tagessätze von bis zu 30 Euro (Mehrbettzimmer) bzw. 35 Euro (Einzelzimmer) für Obdachlosenunterkünfte insgesamt genannt, eine objektspezifische Zuordnung zum Hotel Windenweg ist daraus nicht ersichtlich.",
+      "beschreibung": "Das Hotel Windenweg in Berlin-Rudow (Bezirk Neukölln) wird von der cnConcepts GmbH als Unterkunft im Rahmen der ordnungsrechtlichen Unterbringung (ASOG) betrieben und verfügt über 52 Plätze, die laut Senatsantwort auf die Schriftliche Anfrage 18/13635 unter anderem für Frauen und Frauen mit Kindern vorgesehen sind. Die Einrichtung ist Teil der insgesamt 1.018 ASOG-Unterbringungsplätze, die der Bezirk Neukölln laut dieser Drucksache vorhält. Zu Tagessätzen speziell für dieses Objekt, zum genauen Startzeitpunkt der Nutzung sowie zu etwaigen dokumentierten Problemen liegen keine belastbaren öffentlichen Angaben vor.",
+      "quellen": [
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-13635.pdf",
+          "titel": "Schriftliche Anfrage 18/13635 (Abgeordnetenhaus Berlin, offizielle Senatsantwort) – listet 'Windenweg Hotel cnConcepts GmbH 52' unter Neukölln"
+        },
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Textversion derselben Drucksache 18/13635 (kleineanfragen.de)"
+        },
+        {
+          "url": "https://onlinestreet.de/poi/c2RLaWtoUXIrMk91bmJVWkk0Nnl6dz09",
+          "titel": "onlinestreet.de – Adress- und Betreiberbestätigung cnConcepts GmbH / Hotel Windenweg"
+        },
+        {
+          "url": "https://implisense.com/en/companies/cnconcepts-gmbh-berlin-DEEU8GZ8NT04",
+          "titel": "Implisense – Handelsregisterdaten cnConcepts GmbH (Geschäftsführung, Tätigkeitsfeld)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Frauenobdach PLUS (KommRum e.V.)",
+      "typ": "wohnheim",
+      "bezirk": "Tempelhof-Schöneberg",
+      "adresse": "Czeminskistraße 8, 10829 Berlin (Schöneberg)",
+      "lat": 52.487827,
+      "lng": 13.3637156,
+      "betreiber": "KommRum e.V.",
+      "kapazitaet": 27,
+      "kostenProNacht": 30,
+      "seit": "null (nicht dokumentiert; laut Kleiner Anfrage seit Jahren als bezirkseigene/vertragsgebundene Einrichtung etabliert, genaues Startdatum nicht genannt)",
+      "nutzendeBezirke": [
+        "Tempelhof-Schöneberg"
+      ],
+      "probleme": "Laut Kleiner Anfrage der Linksfraktion fehlt bezirksweit eine datenbankgestützte IT-Lösung zur systematischen statistischen Erfassung von Belegung, Kosten und Verläufen in ASOG-Einrichtungen. Für diese konkrete Einrichtung selbst sind keine spezifischen dokumentierten Missstände oder Beschwerden auffindbar; die KommRum-eigene Darstellung betont ausdrücklich, dass es sich nicht um eine klassische Notübernachtung, sondern um ein spezialisiertes Betreuungsangebot handle.",
+      "beschreibung": "Das Frauenobdach PLUS in der Czeminskistraße 8 (10829 Berlin-Schöneberg) ist eine bezirkseigene, vertragsgebundene Einrichtung für wohnungslose Frauen mit besonderem Unterstützungsbedarf, etwa bei psychischen Krisen oder Suchtproblematik, mit 27 Plätzen. Betrieben wird sie von KommRum e.V., das im Bezirk Tempelhof-Schöneberg zwei entsprechende Einrichtungen (u.a. auch das Männerobdach PLUS) im Auftrag des Bezirksamts führt. Die ordnungsrechtliche/ASOG-Zuordnung ist durch eine Kleine Anfrage der Linksfraktion Tempelhof-Schöneberg (\"ASOG-Unterkünfte im Bezirk\") an das Bezirksamt belegt, die die Einrichtung explizit als vertragsgebundene Unterkunft mit Tagessätzen im Bereich von rund 30 Euro pro Person (Durchschnittswert für Mehrbettzimmer in vertragsgebundenen Einrichtungen) auflistet. Aufgenommen werden ausschließlich Frauen ohne Kinder aus dem Bezirk Tempelhof-Schöneberg.",
+      "quellen": [
+        {
+          "url": "https://www.linksfraktion-tempelhof-schoeneberg.de/initiativen/kleine-anfragen/detail/asog-unterkuenfte-im-bezirk/",
+          "titel": "ASOG-Unterkünfte im Bezirk - Kleine Anfrage, DIE LINKE. Fraktion Tempelhof-Schöneberg (BVV-Dokument)"
+        },
+        {
+          "url": "https://kommrum.de/de/wohnungshilfe/frauenobdach-plus/",
+          "titel": "Frauenobdach PLUS - KommRum e.V. (Betreiber-Website)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Männerobdach PLUS (KommRum e.V.)",
+      "typ": "wohnheim",
+      "bezirk": "Tempelhof-Schöneberg",
+      "adresse": "Rembrandtstraße 7, 12157 Berlin",
+      "lat": 52.467666,
+      "lng": 13.3392185,
+      "betreiber": "KommRum e.V.",
+      "kapazitaet": 25,
+      "kostenProNacht": 30,
+      "seit": "unbekannt (Bestandseinrichtung, in Kleiner Anfrage 2024/2025 der Linksfraktion als bezirkseigene ASOG-Unterkunft genannt)",
+      "nutzendeBezirke": [
+        "Tempelhof-Schöneberg"
+      ],
+      "probleme": "Laut Kleiner Anfrage der Linksfraktion Tempelhof-Schöneberg zu \"ASOG-Unterkünfte im Bezirk\" sind die Handlungsmöglichkeiten des Bezirks bei der ASOG-Unterbringung stark eingeschränkt; es besteht ein anhaltender Mangel an qualitativ geeigneten Unterbringungsplätzen für wohnungslose Menschen im Bezirk. Spezifische Beschwerden zu dieser Einrichtung selbst sind nicht dokumentiert.",
+      "beschreibung": "Das Männerobdach PLUS in der Rembrandtstraße 7 in Berlin-Schöneberg ist eine bezirkseigene, vertragsgebundene Wohnheim-Einrichtung mit rund 25 Plätzen, betrieben von KommRum e.V. Aufgenommen werden wohnungslose Männer mit besonderem Hilfebedarf, insbesondere bei psychischen Erkrankungen und Abhängigkeitsproblematiken, aus dem Zuständigkeitsbereich des Bezirksamts Tempelhof-Schöneberg; Männer mit Kindern werden nicht aufgenommen. Die Aufnahme erfolgt über die soziale Wohnhilfe des Bezirksamts, die Kosten trägt bei fehlendem Einkommen das Bezirksamt bzw. Jobcenter (bezirksweit übliche Tagessätze liegen laut Kleiner Anfrage bei ca. 30 Euro pro Person). Die Einrichtung wird in einer offiziellen Kleinen Anfrage der Linksfraktion Tempelhof-Schöneberg zu \"ASOG-Unterkünfte im Bezirk\" als bezirkseigene Unterbringungseinrichtung genannt.",
+      "quellen": [
+        {
+          "url": "https://www.linksfraktion-tempelhof-schoeneberg.de/initiativen/kleine-anfragen/detail/asog-unterkuenfte-im-bezirk/",
+          "titel": "ASOG-Unterkünfte im Bezirk (Kleine Anfrage, DIE LINKE Fraktion Tempelhof-Schöneberg)"
+        },
+        {
+          "url": "https://kommrum.de/de/wohnungshilfe/maennerobdach-plus/",
+          "titel": "Männerobdach PLUS - KommRum e.V."
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Haus am Alboinplatz (Internationaler Bund)",
+      "typ": "wohnheim",
+      "bezirk": "Tempelhof-Schöneberg",
+      "adresse": "Alboinplatz 17-18, 12105 Berlin",
+      "lat": 52.4598598,
+      "lng": 13.36775,
+      "betreiber": "Internationaler Bund (IB) – Verbund Wohn- und Eingliederungshilfen Berlin, IB Berlin-Brandenburg gGmbH",
+      "kapazitaet": 34,
+      "kostenProNacht": null,
+      "seit": "Nicht dokumentiert (Bestandseinrichtung, laengerfristig etabliert)",
+      "nutzendeBezirke": [
+        "Tempelhof-Schöneberg"
+      ],
+      "probleme": "Keine oeffentlich dokumentierten Missstaende oder Kostenkritik zu dieser konkreten Einrichtung gefunden. Allgemein wird fuer ASOG-Unterkuenfte in Tempelhof-Schoeneberg ein durchschnittlicher Tagessatz von rund 30 Euro pro Person bei Mehrbettbelegung genannt (nicht einrichtungsspezifisch).",
+      "beschreibung": "Das Haus am Alboinplatz ist eine bezirkseigene, vertraglich an den Internationaler Bund (IB) gebundene ASOG-Einrichtung des Bezirks Tempelhof-Schöneberg mit 34 Einzimmerappartements (Bad oder Küche, gemeinschaftliche Sanitär-/Kochbereiche). Sie richtet sich schwerpunktmäßig an langzeitwohnungslose Frauen und Männer ab etwa 50 Jahren mit Beeinträchtigungen bei der Alltagsbewältigung und bietet neben Unterbringung sozialpädagogische Betreuung, Beratung (Recht, Schulden, Sucht) sowie Beschäftigungsangebote. Die Zuweisung erfolgt ausschließlich über die Soziale Wohnhilfe des Bezirks. Die Nutzung als ASOG-Unterkunft ist in einer Kleinen Anfrage der Linksfraktion Tempelhof-Schöneberg dokumentiert; Adresse, Kapazität und Trägerschaft werden durch die IB-eigene Standortseite und den Hilfelotse Berlin bestätigt.",
+      "quellen": [
+        {
+          "url": "https://www.linksfraktion-tempelhof-schoeneberg.de/initiativen/kleine-anfragen/detail/asog-unterkuenfte-im-bezirk/",
+          "titel": "ASOG-Unterkünfte im Bezirk: DIE LINKE. Fraktion Tempelhof-Schöneberg (Kleine Anfrage)"
+        },
+        {
+          "url": "https://ib-berlin.de/standort/207205",
+          "titel": "IB Standort | Haus am Alboinplatz"
+        },
+        {
+          "url": "https://www.hilfelotse-berlin.de/detail/haus-am-alboinplatz-unterkunft-fuer-wohnungslose-menschen-schoeneberg",
+          "titel": "Haus am Alboinplatz – Unterkunft für wohnungslose Menschen in Schöneberg | Hilfelotse Berlin"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Wohnheim Storkower Straße (ABAS Soziales Wohnen und Verwaltungs GmbH)",
+      "typ": "wohnheim",
+      "bezirk": "Pankow",
+      "adresse": "Storkower Straße 114, 10407 Berlin",
+      "lat": 52.5358227,
+      "lng": 13.4504554,
+      "betreiber": "ABAS Soziales Wohnen und Verwaltungs GmbH",
+      "kapazitaet": 200,
+      "kostenProNacht": 25,
+      "seit": "Spätestens seit 2017 dokumentiert (Presseberichte), laut Senatsantwort Drs. 18/13635 weiterhin in Betrieb (Stand der Anfrage)",
+      "nutzendeBezirke": [
+        "Pankow"
+      ],
+      "probleme": "Presseberichte (loky.news, 2017) dokumentieren minimale Vor-Ort-Betreuung ohne Sozialarbeiter, ungeklärte Konflikte unter Bewohnern, willkürliche Zimmerwechsel ohne Vorwarnung sowie fehlende unangekündigte Kontrollen durch den Bezirk. Der Betrieb wird als profitorientiert ohne angemessene Aufsicht kritisiert.",
+      "beschreibung": "Das Wohnheim in der Storkower Straße 114 (Prenzlauer Berg/Pankow) ist laut Senatsantwort Drs. 18/13635 mit 200 Plätzen die größte ASOG-Einzeleinrichtung im Bezirk Pankow und wird vom privaten Betreiber ABAS Soziales Wohnen und Verwaltungs GmbH geführt. Die Unterbringung erfolgt ordnungsrechtlich (ASOG) zur Vermeidung von Obdachlosigkeit; ein Tagessatz von rund 13,20 bis 25 Euro pro Person im Doppelzimmer wird vom Bezirk an den Betreiber gezahlt. Presseberichte aus dem Jahr 2017 dokumentierten Missstände wie fehlende Vor-Ort-Betreuung und mangelnde Kontrolle durch den Bezirk.",
+      "quellen": [
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Kleine Anfrage Drs. 18/13635 - Obdachlosenunterkünfte Berlin"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-13635.pdf",
+          "titel": "Schriftliche Anfrage Drs. 18/13635 (Original-PDF)"
+        },
+        {
+          "url": "https://www.loky.news/obdachlose-bezirk-hat-keine-kontrolle/",
+          "titel": "Obdachlose: Bezirk hat keine Kontrolle - loky.news"
+        },
+        {
+          "url": "https://www.pankow-hilft.de/index.php/wer-wir-sind/unterstuetzungskreise/gu-10-storkower-strasse",
+          "titel": "UK 10 Storkower Straße - Pankow hilft"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Wohnheim Waldemarstraße (SIEFOS GmbH)",
+      "typ": "wohnheim",
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "adresse": "Waldemarstraße 12, 10999 Berlin",
+      "lat": 52.5043306,
+      "lng": 13.4161203,
+      "betreiber": "SIEFOS Wohn- und Sozialprojekt gemeinnützige GmbH (Geschäftsführerin laut Presseberichten: Cornelia Leibholz)",
+      "kapazitaet": 149,
+      "kostenProNacht": null,
+      "seit": "Laut Presseberichten (Tagesspiegel, Juli 2003) Eröffnung im Herbst 2003; das Gebäude war laut demselben Bericht bereits bis 1995 als Obdachlosenheim genutzt worden.",
+      "nutzendeBezirke": [
+        "Friedrichshain-Kreuzberg"
+      ],
+      "probleme": "Bei Eröffnung 2003 Anwohnerprotest (rund 100 Unterschriften gegen das Projekt, Sorge vor Kriminalität und fehlender Einbindung der Nachbarschaft laut Tagesspiegel). Die Drucksache 18/13635 (2018) weist die Einrichtung als groesste Einzelunterkunft des Bezirks aus; laut einer spaeteren Anfrage der Gruenen Xhain zur Kaeltehilfe (DS/1037/VI) gilt das Angebot fuer Menschen mit Mobilitaetseinschraenkungen im Bezirk insgesamt als ausbaufaehig, ohne dass sich daraus spezifische Maengel an dieser Adresse ableiten lassen. Konkrete Tagessaetze fuer diese Einrichtung sind in den verfuegbaren Quellen nicht ausgewiesen.",
+      "beschreibung": "Das Wohnheim in der Waldemarstraße 12 (Ecke Legiendamm) im Bezirk Friedrichshain-Kreuzberg wird von der SIEFOS Wohn- und Sozialprojekt gemeinnützige GmbH betrieben und dient laut Drucksache 18/13635 der ordnungsrechtlichen Unterbringung wohnungsloser Menschen nach ASOG, mit 130 regulären sowie 19 zusätzlichen (behindertengerechten) Plätzen an derselben Adresse. Presseberichten zufolge eröffnete die Einrichtung im Herbst 2003 als Ersatzstandort für ein zuvor von SIEFOS betriebenes Haus in der Mühlenstraße, dessen Grundstück verkauft wurde; das Gebäude in der Waldemarstraße war zuvor bereits bis 1995 als Obdachlosenheim genutzt worden. Mit insgesamt 149 Plätzen ist es laut der genannten Senatsantwort die größte Einzeleinrichtung dieser Art im Bezirk (Bezirk gesamt 634 Plätze).",
+      "quellen": [
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Drucksache 18/13635 - Schriftliche Anfrage, Obdachlosenunterkuenfte Berlin (Senatsantwort)"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-13635.pdf",
+          "titel": "Drucksache 18 / 13 635, Schriftliche Anfrage, Original-PDF Parlamentsdokumentation Berlin"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/anwohner-am-engelbecken-kampfen-gegen-obdachlosenheim-1023343.html",
+          "titel": "Anwohner am Engelbecken kaempfen gegen Obdachlosenheim - Tagesspiegel"
+        },
+        {
+          "url": "https://gruene-xhain.de/kaeltehilfe-fuer-wohnungslose-menschen-mit-behinderung-muendlichen-anfrage-drs-ds-1037-vi/",
+          "titel": "Kaeltehilfe fuer wohnungslose Menschen mit Behinderung - Muendliche Anfrage DS/1037/VI - Gruene Xhain"
+        },
+        {
+          "url": "https://www.webvalid.de/company/SIEFOS+Wohn-+und+Sozialprojekt+gemeinn%C3%BCtzige+GmbH,+Berlin/HRB+211157",
+          "titel": "SIEFOS Wohn- und Sozialprojekt gemeinnuetzige GmbH, Handelsregistereintrag HRB 211157"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Wohnheim Lahnstraße, Neukölln (ehem. Berlin Castle GmbH, seit 2017 Internationaler Bund)",
+      "typ": "wohnheim",
+      "bezirk": "Neukölln",
+      "adresse": "Lahnstraße, Berlin-Neukölln",
+      "lat": 52.4691295,
+      "lng": 13.4549928,
+      "betreiber": "Berlin Castle GmbH (historisch, bis ca. April/Mai 2017) — AKTUELL: Internationaler Bund (IB) Berlin-Brandenburg, seit 1. Mai 2017 / offizielle Wiedereröffnung nach Sanierung am 24.09.2018",
+      "kapazitaet": 180,
+      "kostenProNacht": 35,
+      "seit": "Laut Drs. 18/13635 (Antwort 13.03.2018) Berlin Castle GmbH mit 180 Plätzen; recherchierte Presse-/IB-Quellen zeigen jedoch, dass Berlin Castle (vormals Pewobe) den Standort nur bis April 2017 betrieb (dort ca. 130-170 Plätze) und die Immobilie danach an den Eigentümer zurückgeben musste. Seit 1. Mai 2017 führt der Internationale Bund (IB) die Einrichtung, nach Sanierung seit 24.09.2018 mit 400 Plätzen (69 Einzel-, 109 Doppelzimmer, 22 Familienwohnungen).",
+      "nutzendeBezirke": [],
+      "probleme": "Keine spezifischen dokumentierten Mängel für den Standort Lahnstraße unter Berlin Castle GmbH gefunden. Der Betreiber \"Berlin Castle Betreuung und Begleitung GmbH\" (vormals Pewobe) war jedoch berlinweit hoch umstritten: Vertragskündigungen durch den Senat im Herbst 2016 wegen struktureller Baumängel, unzureichendem/unqualifiziertem Personal, rassistischer Äußerungen von Führungskräften in internen E-Mails sowie Ermittlungen wegen mutmaßlichen Abrechnungsbetrugs in Millionenhöhe (Quelle: taz.de). Trotz Kündigung betrieb die umbenannte Firma laut taz 2017 noch mind. drei andere Standorte weiter. Der Mietvertrag für die Lahnstraße wurde im April 2017 vom Gebäudeeigentümer beendet, ca. 170 Bewohner mussten kurzfristig umziehen; die Schließung konnte durch Übernahme des IB in letzter Minute abgewendet werden.",
+      "beschreibung": "Die Kleine Anfrage Drs. 18/13635 (Antwort vom 13.03.2018) nennt \"Berlin Castle GmbH\" als Betreiber einer 180-Platz-Einrichtung in der Lahnstraße, Neukölln — dies ist jedoch ein veralteter Datenstand. Presseberichte und die IB-eigene Standortseite belegen übereinstimmend, dass Berlin Castle (vormals der wegen Rassismus- und Betrugsvorwürfen bekannte Betreiber \"Pewobe\") die Einrichtung nur bis April/Mai 2017 führte, bevor der Mietvertrag vom Eigentümer gekündigt und die Unterkunft zum 1. Mai 2017 an den Internationalen Bund (IB) übergeben wurde. Nach Sanierung eröffnete der IB die Einrichtung am 24.09.2018 offiziell neu mit nun 400 Plätzen. Für den aktuellen Stand (Juli 2026) ist Berlin Castle GmbH somit nicht mehr als Betreiber zu führen; eine ASOG-Nutzung durch Berlin Castle GmbH an diesem Standort ist historisch (bis 2017) durch die offizielle Senatsantwort belegt, aber nicht aktuell.",
+      "quellen": [
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Drucksache 18/13635 - Schriftliche Anfrage Obdachlosenunterkünfte (Antwort 13.03.2018): Tabelleneintrag Neukölln, Lahnstraße, Berlin Castle GmbH, 180 Plätze"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-13635.pdf",
+          "titel": "Original-PDF Drs. 18/13635 (Parlamentsdokumentation Berlin)"
+        },
+        {
+          "url": "https://taz.de/Geschaefte-mit-Fluechtlingsunterbringung/!5402086/",
+          "titel": "taz: Geschäfte mit Flüchtlingsunterbringung - Kündigung Berlin Castle/Pewobe durch Senat 2016, Vorwürfe Rassismus und Abrechnungsbetrug"
+        },
+        {
+          "url": "https://www.internationaler-bund.de/standort/211384",
+          "titel": "IB Standort Aufnahmewohnheim Lahnstraße - Übernahme seit Mitte 2017, 400 Plätze"
+        },
+        {
+          "url": "https://www.gruene-neukoelln.de/aktuellemeldungen/einzelansicht/news/obdachlose-koennen-bleiben-schliessung-der-unterkunft-in-letzter-minute-verhindert",
+          "titel": "Grüne Neukölln: Schließung der Unterkunft Lahnstraße in letzter Minute verhindert (April/Mai 2017, Übergang Berlin Castle zu IB)"
+        },
+        {
+          "url": "https://facettenneukoelln.wordpress.com/2018/09/26/unterkunft-wohnungslose-lahnstrasse-neukoelln/",
+          "titel": "FACETTEN-Magazin Neukölln: Ehemaliges Bürogebäude zur Unterkunft für 400 Wohnungslose umgebaut (IB, 2018)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "mittel"
+    },
+    {
+      "name": "Wohnheim Otto-Rosenberg-Straße (Neustart GmbH)",
+      "typ": "wohnheim",
+      "bezirk": "Marzahn-Hellersdorf",
+      "adresse": "Otto-Rosenberg-Straße 8, 12681 Berlin",
+      "lat": 52.5514775,
+      "lng": 13.545497,
+      "betreiber": "Neustart GmbH (270 Plätze); zusätzlich Neustart Berlin GmbH (7 Plätze) am selben Standort. Neustart Berlin GmbH betreibt dort zudem separat eine saisonale Kältehilfe-Notübernachtung (ca. 8-10 Plätze, 1. Nov.-31. März).",
+      "kapazitaet": 277,
+      "kostenProNacht": 25,
+      "seit": "Unbekannt (Standort war laut Presseberichten bereits 2017 als Notübernachtung/Wohnheim aktiv; genaues Datum des Beginns der ASOG-Nutzung nicht dokumentiert)",
+      "nutzendeBezirke": [
+        "Marzahn-Hellersdorf"
+      ],
+      "probleme": "Keine spezifisch dokumentierten Mängel oder Beschwerden zu diesem Standort gefunden. Allgemein wird in Presseberichten (Berliner Woche, Die Hellersdorfer) die steigende Zahl Obdachloser im Bezirk und die Auslastung der vorhandenen vier Hauptunterkünfte thematisiert, jedoch ohne konkrete Kritik an dieser Einrichtung.",
+      "beschreibung": "Die Einrichtung in der Otto-Rosenberg-Straße in Marzahn-Hellersdorf ist laut Senatsantwort auf die Schriftliche Anfrage Drs. 18/13635 mit insgesamt 277 Plätzen (270 über Neustart GmbH, 7 über Neustart Berlin GmbH) die größte Einzelunterkunft für ordnungsrechtlich untergebrachte Wohnungslose im Bezirk. Die Tagessätze im Bezirk lagen laut Senatsangaben (Stand März 2018) zwischen 16 Euro im Mehrbettzimmer und 25 Euro im Einzelzimmer. Am selben Standort betreibt Neustart Berlin GmbH zusätzlich eine saisonale Kältehilfe-Notübernachtung mit rund 8-10 Plätzen (1. November bis 31. März), die jedoch ein separates, nicht ordnungsrechtliches Angebot darstellt. Zu dokumentierten Mängeln oder Beschwerden zu dieser spezifischen Einrichtung liegen keine belastbaren Quellen vor.",
+      "quellen": [
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Schriftliche Anfrage Drs. 18/13635 - Obdachlosenunterkünfte (Textversion)"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-13635.pdf",
+          "titel": "Schriftliche Anfrage Drs. 18/13635 (Original-PDF, Senat von Berlin)"
+        },
+        {
+          "url": "https://berlin-hilft.com/2017/02/02/kaeltehilfe-marzahn-hellersdorf-notuebernachtung-neustart-otto-rosenberg-strasse-4/",
+          "titel": "Kältehilfe Marzahn-Hellersdorf: Notübernachtung Neustart Otto-Rosenberg-Straße"
+        },
+        {
+          "url": "https://berlin.kauperts.de/eintrag/Notuebernachtung-Neustart-Berlin-GmbH-Otto-Rosenberg-Strasse-4-10-12681-Berlin",
+          "titel": "Notübernachtung Neustart Berlin GmbH - KAUPERTS"
+        },
+        {
+          "url": "https://www.die-hellersdorfer.berlin/2020/12/14/obdachlose-wie-ist-die-situation-im-bezirk/",
+          "titel": "Obdachlose: Wie ist die Situation im Bezirk? - Die Hellersdorfer"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "mittel"
+    },
+    {
+      "name": "Wohnheim Paul-Gesche-Straße 9 (BWF Berliner-Wohnforum GmbH)",
+      "typ": "wohnheim",
+      "bezirk": "Lichtenberg",
+      "adresse": "Paul-Gesche-Straße 9, 10315 Berlin",
+      "lat": 52.5092463,
+      "lng": 13.5085111,
+      "betreiber": "BWF Berliner-Wohnforum GmbH",
+      "kapazitaet": 212,
+      "kostenProNacht": 27.5,
+      "seit": "2016/2017 (ehemaliges DDR-Kinderheim, seither durch BWF als Wohnungslosenunterkunft betrieben)",
+      "nutzendeBezirke": [
+        "Lichtenberg"
+      ],
+      "probleme": "Laut Senatsantwort (Drs. 18/13635, Stand ca. 2018) keine relevanten Verstöße gegen Mindestanforderungen bei Kontrollen in Lichtenberg. Betreiber-Mitarbeiterinnen berichten in einem Interview (oskar.berlin) von strukturellen Problemen: fehlende Wohnraumhilfe für EU-Bürger ohne Jobcenter-Anspruch, mangelnde altersgerechte Angebote (z.B. für aeltere Bewohner mit Alkoholkonsum) sowie Stigmatisierung der Bewohner im Kiez. Keine dokumentierten individuellen Missstaende auffindbar.",
+      "beschreibung": "Das Haus Paul-Gesche-Straße 9 in Berlin-Lichtenberg ist mit 212 Plätzen laut Senatsantwort auf die Kleine Anfrage 18/13635 die größte Einzeleinrichtung für Wohnungslose im Bezirk (Bezirk gesamt 747 Plätze). Betrieben wird es von der BWF Berliner-Wohnforum GmbH; die Unterbringung erfolgt gemäß Betreiberangabe durch die Soziale Wohnhilfe der Berliner Bezirke auf Grundlage des ASOG. Die Tagessätze lagen laut der Senatsantwort (Stand ca. 2018) je nach Zimmerkategorie zwischen 14,50 und 30,00 Euro pro Person. Das Gebäude, ein ehemaliges DDR-Kinderheim, wird seit rund 2016/2017 als Wohnungslosenunterkunft genutzt und wurde von der landeseigenen BIM Berliner Immobilienmanagement GmbH energetisch saniert.",
+      "quellen": [
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Kleine Anfrage 18/13635 - Obdachlosenunterkünfte Berlin (Senatsantwort)"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-13635.pdf",
+          "titel": "Schriftliche Anfrage Drs. 18/13635 (Originaldokument Parlament Berlin)"
+        },
+        {
+          "url": "https://www.berliner-wohnforum.de/wohnungslose",
+          "titel": "Berliner Wohnforum - Wohnungslose (Platzvergabe nach ASOG durch Soziale Wohnhilfe)"
+        },
+        {
+          "url": "https://oskar.berlin/oskarredetmit-grazyna-gierasimczuk-und-claudia-tothfalussy-wohnungslosenunterkunft-paulgesche9/",
+          "titel": "oskar.berlin - Interview mit Mitarbeiterinnen der Unterkunft Paul-Gesche 9"
+        },
+        {
+          "url": "https://www.bim-berlin.de/news/newsdetail/eine-herzensangelegenheit-die-sanierung-des-wohnungslosenwohnhauses-in-der-paul-gesche-strasse-in-lichtenberg",
+          "titel": "BIM Berlin - Sanierung des Wohnungslosenwohnhauses Paul-Gesche-Straße"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "adresse": "Adlergestell 552, 552a, 12527 Berlin-Grünau",
+      "beschreibung": "Auf dem Grundstück Adlergestell 552/552a in Berlin-Grünau wurden ueber Jahre rund 35 Container und Wohnwagen ohne Baugenehmigung zu Wohnzwecken vermietet (Kaltmieten ca. 350-560 Euro/Monat), teils mit Unterstuetzung durch das Jobcenter Treptow-Koepenick. Das Bezirksamt Treptow-Koepenick untersagte die Wohnnutzung per Allgemeinverfuegung vom 16.11.2023 wegen gravierender Brandschutz-, Bau- und Hygienemaengel (u.a. manipulierte Stromzaehler, fehlende Sanitaeranlagen); die Nutzung musste spaetestens zum 28.11.2023 enden, 45 Betroffene wurden am Raeumungstag umgesiedelt. Es handelt sich somit nicht um ein reguläres ASOG-Wohnheim, sondern um einen dokumentierten Missstandsfall informeller, kommerzieller Vermietung an Leistungsbeziehende, den das Bezirksamt ordnungsrechtlich beendete und fuer den es Ersatzunterkuenfte anbot.",
+      "betreiber": "Grundstueckseigentuemer Ulrich Ziegler; Vermietung ueber weitere Firmen/Plattformen (laut taz u.a. Oliver Seelig als Betreiber des Vermietungsgeschaefts auf Teilflaechen)",
+      "bezirk": "Treptow-Köpenick",
+      "kapazitaet": 300,
+      "konfidenz": "hoch",
+      "kostenProNacht": null,
+      "lat": 52.4127126,
+      "lng": 13.5744784,
+      "name": "Container-/Wohnwagensiedlung Adlergestell 552/552a (Grünau)",
+      "nutzendeBezirke": [
+        "Treptow-Köpenick"
+      ],
+      "probleme": "Fehlende Baugenehmigung fuer Wohnnutzung; Brandschutzmaengel und manipulierte/illegale Stromanlage mit akuter Brandgefahr; fehlende sanitaere Einrichtungen; mangelnder Laerm- und Schallschutz; Rattenbefall (laut Mieterecho); Vorwurf der finanziellen Ausnutzung der Notlage der Bewohner durch ueberhoehte Mieten (350-560 Euro/Monat fuer Container/Wohnwagen); Jobcenter stellte Mietzahlungen zeitweise ein, ohne dass Vermieter Bewohner zum Auszug zwangen. Nutzungsuntersagung durch Bezirksamt Treptow-Koepenick per Allgemeinverfuegung vom 16.11.2023, wirksam spaetestens ab 28.11.2023; vorausgegangen war ein gerichtlich bestaetigtes Verbot fuer die vergleichbare, benachbarte Siedlung Moosstrasse 56/58 (VG Berlin, Beschluss vom 17.02.2023, Az. 13 L 325/22).",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2023/pressemitteilung.1385833.php",
+          "titel": "Allgemeinverfuegung zur Untersagung der Wohnnutzung auf dem Grundstueck Adlergestell 552, 552a (Bezirksamt Treptow-Koepenick, 16.11.2023)"
+        },
+        {
+          "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/artikel.1383707.php",
+          "titel": "Aktuelle Situation Adlergestell 552, 552a (Berlin.de)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/gefahr-fur-leib-und-leben-trailerpark-in-berlin-grunau-geraumt-10791232.html",
+          "titel": "Gefahr fuer Leib und Leben: Trailerpark in Berlin-Gruenau geraeumt (Tagesspiegel)"
+        },
+        {
+          "url": "https://taz.de/Wohnungsnot-in-Berlin/!5927286/",
+          "titel": "Wohnungsnot in Berlin: Letzte Zuflucht Trailerpark (taz)"
+        },
+        {
+          "url": "https://www.berliner-woche.de/gruenau/c-politik/bezirk-moechte-mehrere-grundstuecke-eines-privateigentuemers-raeumen_a372167",
+          "titel": "Illegale Wohnprojekte machen Probleme: Bezirk moechte mehrere Grundstuecke eines Privateigentuemers raeumen (Berliner Woche)"
+        },
+        {
+          "url": "https://www.bmgev.de/mieterecho/artikel/ein-lukratives-geschaeftsmodell",
+          "titel": "Ein lukratives Geschaeftsmodell (Mieterecho/Berliner MieterGemeinschaft e.V.)"
+        },
+        {
+          "url": "https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2023/pressemitteilung.1297347.php",
+          "titel": "Keine Containerparks in Treptow-Koepenick (VG Berlin, betrifft Nachbargrundstueck Moosstrasse 56/58 als Praezedenzfall)"
+        }
+      ],
+      "seit": "Mehrjaehrige informelle Nutzung vor 2023 dokumentiert (mindestens seit ca. 2018-2020 laut AfD-Fraktionsanfrage 2020); Nutzungsende ordnungsrechtlich zum 28.11.2023 verfuegt",
+      "typ": "gemeinschaftsunterkunft",
+      "verifiziert": true
+    },
+    {
+      "name": "BB-Hotel (Sozialhotel Fuggerstraße)",
+      "typ": "hotel",
+      "bezirk": "Tempelhof-Schöneberg",
+      "adresse": "Fuggerstraße 13, 10777 Berlin",
+      "lat": 52.4988119,
+      "lng": 13.3467497,
+      "konfidenz": "hoch",
+      "betreiber": "Privater Hotelbetrieb (ehemaliges BB-Hotel); presseseitig wird eine private Geschäftsführung/\"Geschäftsfrau\" als Betreiberin des Hauses genannt, der Name ist jedoch nicht öffentlich eindeutig dokumentiert. Zuständige Vermittlungsstelle für die Unterbringung war laut nd-aktuell die Soziale Wohnhilfe Tempelhof-Schöneberg.",
+      "kapazitaet": null,
+      "kostenProNacht": null,
+      "seit": "Mitte der 2010er Jahre (zunächst Flüchtlingsunterkunft, dann ASOG-Obdachlosenunterkunft); Begehungen/Beanstandungen bereits ab 2022 dokumentiert",
+      "nutzendeBezirke": [
+        "gesamtstädtisch/alle Berliner Bezirke (Belegung erfolgte berlinweit über die zentrale Vermittlung, nicht nur durch Tempelhof-Schöneberg)"
+      ],
+      "probleme": "Jahrelange Anwohnerbeschwerden über Lärm, Vermüllung und aggressive Vorfälle im Umfeld; Ermittlungen wegen mutmaßlicher Zwangsprostitution; im August 2025 Belegungsstopp wegen erheblicher Hygienemängel; laut Presseberichten tolerierte der Bezirk die Zustände über Jahre. Am 18. September 2025 vollständige Räumung/Sperrung der Einrichtung durch alle nutzenden Bezirke. Bezirksamt lehnte es ab, Details zur genauen Räumungsursache und zum Verbleib der Bewohner offenzulegen.",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1606291.php",
+          "titel": "Pressemitteilung Bezirksamt Tempelhof-Schöneberg"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1196107.obdachlosigkeit-berliner-wohnungslosenunterkunft-fuggerstrasse-geraeumt.html",
+          "titel": "nd-aktuell: Berliner Wohnungslosenunterkunft Fuggerstraße geräumt"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/freie-hand-fuer-eine-eiskalte-geschaeftsfrau-bezirk-tolerierte-zustaende-in-der-fuggerstrasse-bis-zum-aeussersten-li.10012350",
+          "titel": "Berliner Zeitung: Bezirk tolerierte Zustände in der Fuggerstraße bis zum Äußersten"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/article/sozialhotel-in-der-fuggerstrasse-keine-unterbringung-von-obdachlosen-mehr-10009320",
+          "titel": "Berliner Zeitung: Sozialhotel Fuggerstraße - keine Unterbringung von Obdachlosen mehr"
+        },
+        {
+          "url": "https://www.berliner-kurier.de/news/berlin-sperrt-obdachlosen-hotel-in-der-fuggerstrasse-li.10009321",
+          "titel": "Berliner Kurier: Berlin sperrt Obdachlosen-Hotel in der Fuggerstraße"
+        }
+      ],
+      "verifiziert": true,
+      "beschreibung": "Das ehemalige BB-Hotel in der Fuggerstraße 13 in Berlin-Schöneberg diente seit Mitte der 2010er Jahre zunächst als Flüchtlingsunterkunft und anschließend als ASOG-Obdachlosenunterkunft, vorwiegend für rumänische und bulgarische Wohnungslose. Über Jahre gab es Anwohnerbeschwerden über Lärm, Müll und aggressive Vorfälle sowie Ermittlungen wegen mutmaßlicher Zwangsprostitution. Im August 2025 wurde wegen erheblicher Hygienemängel ein Belegungsstopp verhängt, am 18. September 2025 wurde die Einrichtung von allen nutzenden Bezirken vollständig geräumt und geschlossen. Das Bezirksamt Tempelhof-Schöneberg initiierte danach mit Amaro Foro e.V. Maßnahmen für ein friedliches Miteinander im Fuggerkiez; die Einrichtung wird seither nicht mehr für ASOG-Zwecke genutzt."
+    },
+    {
+      "name": "\"2A-Hostel\" am Bahnhof Neukölln",
+      "typ": "hostel",
+      "bezirk": "Neukölln",
+      "adresse": "Saalestraße 76, 12055 Berlin-Neukölln",
+      "lat": 52.4698639,
+      "lng": 13.4439542,
+      "betreiber": "null (privater Hostel-Eigentümer/-Betreiber, öffentlich nicht namentlich dokumentiert)",
+      "kapazitaet": 100,
+      "kostenProNacht": null,
+      "seit": "Ende 2020",
+      "nutzendeBezirke": [
+        "Neukölln",
+        "weitere Berliner Bezirke (laut Berliner Zeitung war Neukölln nur für 16 von 97 dort untergebrachten Personen zuständig)"
+      ],
+      "probleme": "Ab 2024 drohte die vollständige Räumung: Der private Hostel-Eigentümer erwirkte einen Gerichtsbeschluss zur vollständigen Räumung bis Ende April, da er das Haus wieder touristisch nutzen wollte. Rund 100 wohnungslose Bewohner:innen (laut Berliner Zeitung: 97) waren von der Räumung betroffen und mussten in andere Notunterkünfte umziehen; das Bezirksamt Neukölln erklärte, niemand werde dadurch \"plötzlich obdachlos\", räumte aber ein, dass bei Nichtannahme eines Ersatzangebots im Extremfall eine polizeiliche Zwangsräumung drohe.",
+      "beschreibung": "Das ursprünglich touristisch genutzte \"2A-Hostel\" in der Saalestraße 76, unmittelbar am Bahnhof Berlin-Neukölln gelegen, wurde ab Ende 2020 pandemiebedingt als Notunterkunft für rund 100 wohnungslose Menschen genutzt, da Touristenbuchungen ausblieben. Die Unterbringung erfolgte im Rahmen der ordnungsrechtlichen Obdachlosenunterbringung; laut Berliner Zeitung war der Bezirk Neukölln dabei nur für einen Teil (16 von 97) der Bewohner:innen zuständig, was auf eine Mitnutzung durch weitere Bezirke hindeutet. 2024 kündigte der private Eigentümer die Rückkehr zum Tourismusbetrieb an und erwirkte gerichtlich eine vollständige Räumung; das Bezirksamt Neukölln versicherte, alle Betroffenen würden anderweitig untergebracht. Zu Betreiber, genauer Kostenstruktur und aktuellem Nutzungsstatus (Stand Juli 2026) liegen keine öffentlich dokumentierten Angaben vor.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/2a-hostel-am-bahnhof-neukolln-bisherige-notunterkunft-soll-wieder-fur-touristen-genutzt-werden-11434556.html",
+          "titel": "„2A-Hostel“ am Bahnhof Neukölln: Bisherige Notunterkunft soll wieder für Touristen genutzt werden (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/neukoelln-notunterkunft-im-2a-hostel-vor-raeumung-100-beduerftige-fuerchten-raeumung-li.2197857",
+          "titel": "Neukölln: Notunterkunft im 2A-Hostel vor Schließung - 100 Bedürftige fürchten Räumung (Berliner Zeitung)"
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&q=Saalestra%C3%9Fe+76,+Berlin",
+          "titel": "Nominatim Geokodierung Saalestraße 76, Berlin"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Wohnheim in der Bürgerstraße",
+      "typ": "wohnheim",
+      "bezirk": "Neukölln",
+      "adresse": "Bürgerstraße, Berlin-Neukölln",
+      "lat": 52.4613557,
+      "lng": 13.4353873,
+      "betreiber": null,
+      "kapazitaet": 61,
+      "kostenProNacht": null,
+      "seit": null,
+      "nutzendeBezirke": [
+        "Neukölln"
+      ],
+      "probleme": "Bei einer Tür-zu-Tür-Kontrolle durch Bezirksamt Neukölln und Jobcenter (nach einer ersten Kontrolle im März) waren von 61 gemeldeten, aus öffentlichen Mitteln finanzierten Bewohnern nur 34 (56%) tatsächlich anwesend; fehlende Personen wurden als „im Urlaub\" erklärt. Der abgerechnete Sicherheitsdienst war bei der Kontrolle nicht vor Ort. Teile des Gebäudes waren wegen laufender Renovierungsarbeiten nicht bewohnbar, sodass die gemeldete Belegungszahl baulich fraglich erscheint. Der Fall steht laut Berichterstattung im Zusammenhang mit einem größeren Ermittlungsmuster zu mutmaßlich betrügerischen Abrechnungen bei privat betriebenen Wohnungslosenunterkünften in Berlin.",
+      "beschreibung": "Das mehrstöckige Gebäude in der Bürgerstraße in Berlin-Neukölln wird als privat betriebene Gemeinschaftsunterkunft zur ordnungsrechtlichen Unterbringung wohnungsloser Leistungsempfänger genutzt, deren Aufenthalt aus öffentlichen Mitteln (Jobcenter) finanziert wird. Eine gemeinsame Tür-zu-Tür-Kontrolle von Bezirksamt Neukölln und Jobcenter deckte auf, dass nur gut die Hälfte der 61 gemeldeten Bewohner tatsächlich anwesend war und ein abgerechneter Sicherheitsdienst fehlte. Der Fall wurde von mehreren Berliner Medien als Beispiel für mutmaßlichen Abrechnungsbetrug in der Wohnungslosenunterbringung eingeordnet. Genauer Betreiber, exakte Platzkapazität, Tagessatz und Nutzungsbeginn sind öffentlich nicht dokumentiert.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/kontrolle-in-neukollner-wohnungslosenunterkunft-fast-jeder-zweite-leistungsempfanger-war-nicht-da-15781424.html",
+          "titel": "Kontrolle in Neuköllner Wohnungslosenunterkunft: Fast jeder zweite Leistungsempfänger war nicht da (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.berliner-kurier.de/berlin/wohnheim-berlin-steuern-li.10156071",
+          "titel": "Beamte staunen bei Wohnheim-Kontrolle: Hier wird unser Steuergeld verschwendet! (Berliner Kurier)"
+        },
+        {
+          "url": "https://www.mein-berlin.net/berlin/neukoelln/im-schatten-der-hilfe-wenn-wohnheime-zur-fata-morgana-werden",
+          "titel": "Im Schatten der Hilfe: Wenn Wohnheime zur Fata Morgana werden (mein-berlin.net)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "niedrig"
+    },
+    {
+      "adresse": null,
+      "beschreibung": "Eine nicht namentlich genannte Pension in Charlottenburg wurde ueber laengere Zeit von Berliner Jobcentern fuer die Unterbringung wohnungsloser Bedarfsgemeinschaften genutzt und abgerechnet. Bei zwei Vor-Ort-Kontrollen (April 2025: 14 von 22 Bedarfsgemeinschaften/74 Personen nicht anwesend; September 2025: 15 von 21 Bedarfsgemeinschaften nicht angetroffen) stellte sich heraus, dass ein Grossteil der gemeldeten Personen dort offenbar nicht wohnte. Der geschaetzte Gesamtschaden liegt bei rund einer Million Euro, davon etwa 600.000 bis 660.000 Euro direkte Unterkunftskosten an die Pension; die Polizei ermittelt gegen die langjaehrige Betreiberin wegen des Verdachts auf Sozialbetrug. Nach einer Warnung stellten Jobcenter im April 2026 die weitere Kostenuebernahme fuer die Einrichtung ein, nachdem einzelne Bezirke trotz bekannter Auffaelligkeiten weiter Personen dorthin vermittelt hatten.",
+      "betreiber": null,
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "kapazitaet": null,
+      "konfidenz": "niedrig",
+      "kostenProNacht": null,
+      "lat": 52.515747,
+      "lng": 13.3096834,
+      "name": "Pension in Charlottenburg-Wilmersdorf (nicht namentlich genannt)",
+      "nutzendeBezirke": [],
+      "probleme": "Bei Kontrollen im April 2025 und September 2025 fehlte jeweils ein Grossteil der gemeldeten Bewohner (14 von 22 bzw. 15 von 21 Bedarfsgemeinschaften). Internes Dokument der Bundesagentur fuer Arbeit geht davon aus, dass eine tatsaechliche Unterbringung in vielen Faellen nie stattfand. Geschaetzter Gesamtschaden rund 1 Million Euro (ca. 600.000-660.000 Euro direkte Unterkunftskosten). Trotz Warnung der Jobcenter vermittelten einzelne Bezirke bis Mitte April 2026 weiter Personen an die Pension, bevor die Bundesagentur fuer Arbeit eingriff. Zimmer waren laut Tagesspiegel weiterhin auf Hotelbuchungsportalen buchbar. Polizeiliche Ermittlungen wegen Verdachts auf Sozialbetrug laufen; die Betreiberin aeusserte sich gegenueber dem Tagesspiegel nicht.",
+      "quellen": [
+        {
+          "url": "https://www.berliner-kurier.de/berlin/leeres-hostel-volle-kasse-jobcenter-zahlte-monatelang-fuer-unterkuenfte-ohne-bewohner-li.10033325",
+          "titel": "Leeres Hostel, volle Kasse: Jobcenter zahlte monatelang fuer Unterkuenfte ohne Bewohner - Berliner Kurier"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/das-geschaft-mit-der-wohnungslosigkeit-berliner-jobcenter-decken-millionen-betrug-auf-15527632.html",
+          "titel": "Das Geschaeft mit der Wohnungslosigkeit: Berliner Jobcenter decken Millionen-Betrug auf - Tagesspiegel"
+        },
+        {
+          "url": "https://www.mein-berlin.net/berlin/friedrichshain-kreuzberg/pension-im-verdacht-dreiste-abzocke-von-wohnungslosen-in-charlottenburg",
+          "titel": "Pension im Verdacht: Dreiste Abzocke von Wohnungslosen in Charlottenburg - mein-berlin.net"
+        }
+      ],
+      "seit": null,
+      "typ": "pension",
+      "verifiziert": true
+    },
+    {
+      "name": "Unterkunft der Stiftung zur Förderung sozialer Dienste – Übergangswohnen Steglitz (Wupperstraße)",
+      "typ": "wohnheim",
+      "bezirk": "Steglitz-Zehlendorf",
+      "adresse": "Wupperstraße 17-21, 14167 Berlin (Lichterfelde)",
+      "lat": 52.4107804,
+      "lng": 13.2736703,
+      "betreiber": "FSD-Stiftung (Stiftung zur Förderung sozialer Dienste Berlin), Einrichtung \"Übergangswohnen Steglitz\", Leitung Michael Welzhofer",
+      "kapazitaet": 80,
+      "kostenProNacht": null,
+      "seit": "Mindestens seit 2018 dokumentiert (Senatsantwort Drucksache 18/13635); laut nd-aktuell leben einzelne Bewohner seit rund sieben Jahren dort, deutlich länger als ursprünglich als Übergangslösung vorgesehen.",
+      "nutzendeBezirke": [
+        "Steglitz-Zehlendorf"
+      ],
+      "probleme": "Laut nd-aktuell (Interview mit Einrichtungsleiter Michael Welzhofer) bleiben Rechnungen von Bezirken, Jobcentern und Bewohnern häufig unbezahlt bzw. werden verspätet beglichen; zudem verweilen manche Bewohner statt der eigentlich vorgesehenen kurzfristigen Unterbringung bereits seit rund sieben Jahren in der Einrichtung, was auf fehlenden bezahlbaren Wohnraum als Ausweichoption zurückgeführt wird.",
+      "beschreibung": "Die Einrichtung \"Übergangswohnen Steglitz\" der FSD-Stiftung (Stiftung zur Förderung sozialer Dienste Berlin) in der Wupperstraße 17-21 in Lichterfelde (Steglitz-Zehlendorf) ist als Wohnheim mit 80 Plätzen in der Senats-Drucksache 18/13635 (Schriftliche Anfrage zu Obdachlosenunterkünften, 2018) als ASOG-Einrichtung des Bezirks Steglitz-Zehlendorf gelistet. Laut einem nd-aktuell-Bericht beklagt der Einrichtungsleiter Michael Welzhofer offene Kostenübernahmen durch Bezirke, Jobcenter und Bewohner sowie ungewöhnlich lange Verweildauern von bis zu sieben Jahren statt der eigentlich vorgesehenen kurzfristigen Unterbringung. Eine genaue Hausnummer innerhalb des Adressbereichs 17-21 sowie aktuelle Tagessätze konnten nicht zweifelsfrei ermittelt werden.",
+      "quellen": [
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1179154.wohnungsnot-notunterkuenfte-in-berlin-endstation-asog.html",
+          "titel": "Wohnungsnot – Notunterkünfte in Berlin: Endstation Asog (nd-aktuell)"
+        },
+        {
+          "url": "https://kleineanfragen.de/berlin/18/13635-obdachlosenunterkuenfte.txt",
+          "titel": "Drucksache 18/13635 – Schriftliche Anfrage Obdachlosenunterkünfte (Abgeordnetenhaus Berlin)"
+        },
+        {
+          "url": "https://einrichtungsdatenbank.awo.org/organisations/public-search-detail/9061",
+          "titel": "Übergangswohnen Steglitz FSD-Stiftung Berlin (AWO Einrichtungsdatenbank)"
+        },
+        {
+          "url": "https://www.fsd-stiftung.de/wir-ueber-uns/alle-kontakte/",
+          "titel": "FSD-Stiftung – Alle Kontakte"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "mittel"
+    },
+    {
+      "name": "Gästehaus Moabit (historisch, Berlichingenstraße 12)",
+      "typ": "gemeinschaftsunterkunft",
+      "bezirk": "Mitte",
+      "adresse": "Berlichingenstraße 12, 10555 Berlin-Moabit",
+      "lat": 52.5297927,
+      "lng": 13.3250888,
+      "betreiber": "Bis Ende 2015 langjähriger, in Presseberichten nicht namentlich genannter Betreiber; danach sollte die Firma Gikon (Hostel-/Wohnheimbetrieb, u.a. für Geflüchtete) übernehmen. Gikon zog sich nach öffentlichem Protest vor der geplanten Übernahme zurück; anschließend blieb das Haus ohne Betreiber, der Bezirk stellte die Mietzahlungen ein.",
+      "kapazitaet": 32,
+      "kostenProNacht": 22.5,
+      "seit": "Mind. seit den frühen 2010er-Jahren bis zur Kündigung Ende 2015/Anfang 2016; danach keine belegte ASOG-Nutzung mehr",
+      "nutzendeBezirke": [
+        "Mitte"
+      ],
+      "probleme": "Gebäude in schlechtem baulichem Zustand (u.a. unzureichende Heizung/Wasserversorgung während des Räumungsstreits); Eigentümer kündigte langjährigen Bewohnern (teils mit Alkoholproblematik) zugunsten eines profitableren Betriebs mit höheren Tagessätzen für Geflüchtete (bis zu 50 Euro/Tag gegenüber 22,50 Euro für Wohnungslose). Nach Rückzug von Gikon stellte der Bezirk die Zahlungen ein, die verbliebenen Bewohner wurden am 6. September 2017 zwangsweise geräumt (einer der Bewohner war kurz zuvor gestorben). Das leerstehende Haus wurde im Oktober 2018 kurzzeitig besetzt und noch am selben Tag von der Polizei geräumt.",
+      "beschreibung": "Das \"Gästehaus Moabit\" in der Berlichingenstraße 12 diente über Jahre als ordnungsrechtliche Gemeinschaftsunterkunft des Bezirks Mitte für 32 wohnungslose, teils langjährige und teils alkoholkranke Männer. Ende 2015 kündigte der private Eigentümer dem bisherigen Betreiber und vermietete das Haus zu etwa dreifachem Preis neu an die Firma Gikon, die dort Geflüchtete statt Wohnungsloser unterbringen wollte; nach öffentlichem Protest zog sich Gikon vor der Übernahme zurück. Der Bezirk stellte daraufhin die Mietzahlungen ein, die verbliebenen Bewohner wurden 2017 zwangsgeräumt, das Haus stand danach leer und wurde 2018 kurzzeitig besetzt. Eine aktuelle (2025/2026) ASOG-Nutzung dieses Standorts ist nicht belegt; der Fall dient hier als historischer Beleg für die langjährige Praxis ordnungsrechtlicher Unterbringung im Bezirk Mitte.",
+      "quellen": [
+        {
+          "url": "https://www.tagesspiegel.de/berlin/wohnungslose-mussen-raus-fluchtlinge-sollen-rein-5205745.html",
+          "titel": "Betreiber des \"Gästehaus Moabit\" gekündigt: Wohnungslose müssen raus, Flüchtlinge sollen rein - Tagesspiegel"
+        },
+        {
+          "url": "https://taz.de/Wohnungslose-in-Berlin-Moabit/!5361131/",
+          "titel": "Wohnungslose in Berlin-Moabit: Schikanen im Gästehaus - taz"
+        },
+        {
+          "url": "https://wem-gehoert-moabit.de/2017/07-berlichingenstrasse-12-bewohner-zur-raeumung-verurteilt/",
+          "titel": "Berlichingenstraße 12 – Bewohner zur Räumung verurteilt – Wem gehört Moabit?"
+        },
+        {
+          "url": "https://www.berliner-zeitung.de/mensch-metropole/statt-fluechtlingen-wohnen-weiter-obdachlose-im-gaestehaus-moabit-li.26341",
+          "titel": "Statt Flüchtlingen wohnen weiter Obdachlose im Gästehaus Moabit - Berliner Zeitung"
+        },
+        {
+          "url": "https://www.berliner-woche.de/moabit/c-blaulicht/linksautonome-besetzen-ehemaliges-maennerwohnheim_a183956",
+          "titel": "Polizei räumt Berlichingenstraße 12: Linksautonome besetzen ehemaliges Männerwohnheim - Berliner Woche"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "mittel"
+    },
+    {
+      "name": "Erstaufnahmeheim Forckenbeck",
+      "typ": "wohnheim",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "adresse": "Forckenbeckstraße 16-17, 14199 Berlin",
+      "lat": 52.4807256,
+      "lng": 13.3014654,
+      "betreiber": "GEBEWO -Soziale Dienste- Berlin gGmbH",
+      "kapazitaet": 108,
+      "kostenProNacht": null,
+      "seit": "Februar 2011 (Kooperationsvereinbarung mit dem Bezirksamt Charlottenburg-Wilmersdorf nach § 55 SGB X)",
+      "nutzendeBezirke": [
+        "alle Berliner Bezirke (Belegung ueber bezirkliche Sozialaemter/Wohnungslosenhilfe und die Berliner Unterbringungsleitstelle BUL)"
+      ],
+      "probleme": "Keine dokumentierten Missstaende oder Beschwerden in den geprueften Quellen auffindbar.",
+      "beschreibung": "Das Erstaufnahmeheim Forckenbeck (EAF) in der Forckenbeckstraße 16-17, 14199 Berlin (Ortsteil Wilmersdorf, Bezirk Charlottenburg-Wilmersdorf), wird vom Träger GEBEWO -Soziale Dienste- Berlin gGmbH betrieben und bietet in zwei Gebäuden rund 108 einfach ausgestattete Plätze für alleinstehende Männer sowie in einem separaten Bereich für Frauen, Paare, Alleinerziehende und Familien. Seit Februar 2011 besteht eine Kooperationsvereinbarung mit dem Bezirksamt Charlottenburg-Wilmersdorf (§ 55 SGB X); die Einrichtung dient als niedrigschwellige Gemeinschaftsunterkunft für wohnungslose Menschen im Rahmen der ordnungsrechtlichen (ASOG-)Unterbringung. Die Belegung erfolgt ueber die Sozialaemter aller Berliner Bezirke sowie die Berliner Unterbringungsleitstelle (BUL). Kosten pro Nacht bzw. Tagessatz sowie dokumentierte Missstaende konnten in den verfuegbaren Quellen nicht ermittelt werden.",
+      "quellen": [
+        {
+          "url": "https://wohnung-weg.de/service/erstaufnahmeheim-forckenbeck-gebewo/",
+          "titel": "Erstaufnahmeheim Forckenbeck – GEBEWO – Wohnung Weg"
+        },
+        {
+          "url": "https://hilfe.diakonie.de/hilfe-vor-ort/einrichtung/gebewo-soziale-dienste-berlin-ggmbh-erstaufnahmeheim-forckenbeck-14199-berlin",
+          "titel": "GEBEWO Erstaufnahmeheim Forckenbeck - Hilfe vor Ort - Diakonie Deutschland"
+        },
+        {
+          "url": "https://gebewo.berlin/en/erstaufnahmeheim-forckenbeck",
+          "titel": "Initial reception center 'Forckenbeck' - residence for singles and families (GEBEWO, offizielle Traegerseite)"
+        },
+        {
+          "url": "https://gebewo.berlin/alle-standorte",
+          "titel": "GEBEWO Alle Standorte"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "mittel"
+    },
+    {
+      "name": "Erstaufnahmeheim \"Die Teupe\"",
+      "typ": "wohnheim",
+      "bezirk": "Neukölln",
+      "adresse": "Teupitzer Straße 35, 12059 Berlin",
+      "lat": 52.4797944,
+      "lng": 13.4559604,
+      "betreiber": "GEBEWO -Soziale Dienste- Berlin gGmbH",
+      "kapazitaet": 150,
+      "kostenProNacht": null,
+      "seit": "2002",
+      "nutzendeBezirke": [
+        "Neukölln"
+      ],
+      "probleme": "Der Mietvertrag der Einrichtung lief Ende Mai 2024 aus; laut Tagesspiegel-Bericht (Stand 2024) war zwischenzeitlich unklar, ob er verlängert wird, was der Neuköllner Sozialstadtrat als Bedrohung für die Unterbringungskapazität im Bezirk kritisierte. Der aktuelle Betriebsstatus zum Stichtag 3. Juli 2026 konnte nicht verifiziert werden.",
+      "beschreibung": "\"Die Teupe\" ist ein Erstaufnahme- und Clearingwohnheim für wohnungslose Alleinstehende und Familien in der Teupitzer Straße 35 in Neukölln mit rund 150 Plätzen. Die Einrichtung wird seit 2002 von der GEBEWO -Soziale Dienste- Berlin gGmbH in Kooperation mit dem Bezirksamt Neukölln betrieben und dient laut Betreiberangabe ausdrücklich der ordnungsrechtlichen Unterbringung nach ASOG; die Zuweisung erfolgt über die Soziale Wohnhilfe des Bezirksamts. Einzelpersonen werden rund um die Uhr aufgenommen, Familien zu eingeschränkten Öffnungszeiten in einem separaten Gebäude mit pädagogischer Betreuung. 2024 war der Fortbestand der Einrichtung wegen eines auslaufenden Mietvertrags zeitweise gefährdet.",
+      "quellen": [
+        {
+          "url": "https://gebewo.berlin/en/erstaufnahmeheim-die-teupe",
+          "titel": "Erstaufnahmeheim \"Die Teupe\" – GEBEWO Soziale Dienste Berlin"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/bezirke/obdachlosenhilfe-in-berlin-neukolln-wohnungslosenunterkunft-teupe-droht-das-aus-10064518.html",
+          "titel": "Obdachlosenhilfe in Berlin-Neukölln: Wohnungslosenunterkunft „Teupe“ droht das Aus"
+        },
+        {
+          "url": "https://www.hilfelotse-berlin.de/detail/die-teupe-erstaufnahmewohnheim",
+          "titel": "\"Die Teupe\" - Erstaufnahmewohnheim | Hilfelotse Berlin"
+        },
+        {
+          "url": "https://gebewo.berlin/alle-standorte",
+          "titel": "Alle Standorte – GEBEWO"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Wohnheim Kopenhagener Straße",
+      "typ": "wohnheim",
+      "bezirk": "Reinickendorf",
+      "adresse": "Kopenhagener Straße 29, 13407 Berlin",
+      "lat": 52.5762282,
+      "lng": 13.3600219,
+      "betreiber": "Berliner Stadtmission (im Auftrag des Bezirksamts Reinickendorf)",
+      "kapazitaet": 115,
+      "kostenProNacht": null,
+      "seit": "1992 (Übernahme des Betriebs durch die Berliner Stadtmission 2014; separate ASOG-Plus-Wohngruppe mit 10 barrierefreien Zimmern seit Oktober 2022)",
+      "nutzendeBezirke": [
+        "Reinickendorf"
+      ],
+      "probleme": "Keine spezifisch dokumentierten Mängel oder Beschwerden zu dieser Einrichtung gefunden. Allgemein gilt laut Senatsantwort (Drucksache 19/11374), dass ASOG-Unterkünfte berlinweit jährlichen Begehungen unterliegen und bei Verstößen Auflagen bis zum Belegungsstopp erteilt werden koennen; unterkunftsspezifische negative Feststellungen werden jedoch nicht zentral erfasst.",
+      "beschreibung": "Das Wohnheim Kopenhagener Straße 29 in Berlin-Reinickendorf (Ortsteil Tegel) wird seit 1992 vom Bezirksamt Reinickendorf zur ordnungsrechtlichen Unterbringung wohnungsloser Menschen nach ASOG genutzt; seit Anfang 2014 wird der Betrieb von der Berliner Stadtmission gefuehrt. Die Einrichtung verfuegt laut Traeger ueber 115 Wohnplaetze fuer alleinstehende wohnungslose Menschen, seit Oktober 2022 ergaenzt um eine barrierefreie ASOG-Plus-Wohngruppe mit 10 Einzelzimmern fuer Menschen mit koerperlichen Einschraenkungen, beginnender Demenz oder anderen gesundheitlichen Problemen. Eine Pressemitteilung des Bezirksamts Reinickendorf vom Dezember 2024 bezeichnet die Einrichtung explizit als \"ASOG-Wohnheim\" und nennt zu diesem Zeitpunkt 123 untergebrachte Personen; die offizielle Liste der Berliner Unterbringungsleitstelle (Anlage zur Senats-Drucksache 19/11374) fuehrt die Adresse ebenfalls unter dem Betreiber Berliner Stadtmission. Konkrete Tagessatz- bzw. Kostenangaben fuer diesen Standort liegen nicht vor; senatsweit betrug der durchschnittliche ASOG-Tagessatz laut derselben Drucksache 27,25 Euro (Spanne 6 bis 70 Euro).",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2024/pressemitteilung.1513919.php",
+          "titel": "Zeichen der Solidaritaet: Weihnachtsgaben fuer Wohnungslose - Bezirksamt Reinickendorf (Pressemitteilung, offizielles Dokument, nennt Einrichtung explizit als ASOG-Wohnheim mit 123 Bewohnern)"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-11374.pdf",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/11374 - Schriftliche Anfrage 'Kapazitaeten und Qualitaetsstandards der sogenannten ASOG-Unterkuenfte' inkl. BUL-Liste, listet Kopenhagener Str. 29 mit Betreiber Berliner Stadtmission"
+        },
+        {
+          "url": "https://www.berliner-stadtmission.de/wohnheim-kopenhagener-strasse",
+          "titel": "Wohnheim Kopenhagener Strasse - Berliner Stadtmission (Trägerangabe, 115 Plaetze, 10 barrierefreie Zimmer)"
+        },
+        {
+          "url": "https://www.old.berliner-stadtmission.de/wohnheim-kopenhagener-strasse",
+          "titel": "Wohnheim Kopenhagener Strasse - Berliner Stadtmission (Archivversion mit Details zu Geschichte seit 1992 und Uebernahme 2014)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Ehemaliges Hotel \"Rheinsberg am See\" (Märkisches Viertel)",
+      "typ": "hotel",
+      "bezirk": "Reinickendorf",
+      "adresse": "Finsterwalder Straße 64, 13435 Berlin-Reinickendorf (Märkisches Viertel)",
+      "lat": 52.6024491,
+      "lng": 13.3486784,
+      "betreiber": "HOME & CARE Reinickendorf GmbH",
+      "kapazitaet": 200,
+      "kostenProNacht": null,
+      "seit": "Anfang 2022 (Genehmigung der Nutzungsänderung durch Senatsverwaltung 2021, Bezug der ersten Bewohner Ende Februar/Anfang März 2022)",
+      "nutzendeBezirke": [
+        "Reinickendorf"
+      ],
+      "probleme": "Keine dokumentierten Beschwerden zum laufenden Betrieb gefunden. Vor der Umnutzung gab es 2020 Kontroversen um den Genehmigungsprozess: Der Bezirk lehnte die Nutzungsänderung zunächst ab, dies wurde vom Verwaltungsgericht bestätigt, jedoch von der Senatsverwaltung für Stadtentwicklung im Widerspruchsverfahren aufgehoben, was den Weg für den Bauantrag freimachte. Anwohner äußerten zudem Bedauern über den Verlust eines beliebten Ausflugslokals am Wasser (Seggeluchbecken).",
+      "beschreibung": "Das ehemalige Hotel \"Rheinsberg am See\" in der Finsterwalder Straße 64 im Märkischen Viertel (Reinickendorf) wurde nach Genehmigung der Senatsverwaltung für Stadtentwicklung 2021 zu einer Gemeinschaftsunterkunft für wohnungslose und wohnungssuchende Menschen umgebaut und Anfang 2022 in Betrieb genommen. Betreiber ist die HOME & CARE Reinickendorf GmbH, die Heimleitung, Sozialarbeit und Wachschutz vor Ort stellt. Die Einrichtung bietet Platz für über 200 Personen und dient laut Bezirksamt der \"kurzfristigen Beseitigung von Obdachlosigkeit\" als öffentlich-rechtliche Ordnungsaufgabe (ASOG-Kontext), nicht als dauerhafte Wohnlösung. Vor der Genehmigung gab es 2020 einen Rechtsstreit um die Nutzungsänderung, den die Senatsverwaltung zugunsten des Betreibers entschied.",
+      "quellen": [
+        {
+          "url": "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2022/pressemitteilung.1181048.php",
+          "titel": "Ehemaliges Hotel im Märkischen Viertel wird zur Unterkunft für wohnungslose Menschen (Bezirksamt Reinickendorf, Pressemitteilung, 28.02.2022)"
+        },
+        {
+          "url": "https://die-dorfzeitung.de/ehemaliges-hotel-im-maerkischen-viertel-wird-zur-unterkunft-fuer-wohnungslose-menschen/",
+          "titel": "Ehemaliges Hotel im Märkischen Viertel wird zur Unterkunft für wohnungslose Menschen (Die Dorfzeitung, 05.03.2022)"
+        },
+        {
+          "url": "https://xn--mrkischesviertel-vnb.de/hotel-rheinsberg-am-see-neue-nutzung/",
+          "titel": "Hotel Rheinsberg am See – Neue Nutzung"
+        },
+        {
+          "url": "https://raz-zeitung.de/ehemaliges-hotel-als-unterkunft-fuer-wohnungslose-in-betrieb/",
+          "titel": "Ehemaliges Hotel als Unterkunft für Wohnungslose in Betrieb (RAZ Zeitung, 01.03.2022)"
+        },
+        {
+          "url": "https://leute.tagesspiegel.de/reinickendorf/macher/2020/12/09/151677/das-raetsel-ums-hotel-rheinsberg-am-see-im-mv/",
+          "titel": "Das Rätsel ums Hotel \"Rheinsberg am See\" (im MV) (Tagesspiegel Leute Reinickendorf, 09.12.2020)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Panorama Nord",
+      "typ": "wohnheim",
+      "bezirk": "Mitte (Ortsteil Gesundbrunnen / Soldiner Kiez)",
+      "adresse": "Osloer Straße 80, 13359 Berlin",
+      "lat": 52.5565184,
+      "lng": 13.3701489,
+      "betreiber": "Unionhilfswerk Soziale Dienste gGmbH",
+      "kapazitaet": 75,
+      "kostenProNacht": null,
+      "seit": "Spätestens seit 2018 als ASOG-Unterkunft dokumentiert (Senatsantwort Drs. 18/13635); genaues Eröffnungsdatum nicht ermittelbar",
+      "nutzendeBezirke": [
+        "alle Berliner Bezirke (Zuweisung ueber Leitstelle fuer Wohnungslose oder direkt durch Bezirksaemter)"
+      ],
+      "probleme": "Keine spezifisch fuer \"Panorama Nord\"/Osloer Str. 80 dokumentierten Missstaende oder Beschwerden gefunden. Historisch relevant: 2016 kuendigte ein neuer Immobilieneigentuemer (Kauf aus der Insolvenzmasse der \"Alten Treberhilfe\") dem Vorbetreiber milaa gGmbH die damals seit acht Jahren bestehende ASOG-Einrichtung an dieser Adresse; die Unterkunft wurde danach an einen anderen Traeger (u.a. in der Folge Unionhilfswerk) weitervermietet. Kapazitaetsangaben schwanken je nach Quelle und Zeitpunkt (2018 amtlich: 98 Plaetze gesamt am Standort Osloer Str.; Traegerangabe aktuell: 48 Haupthaus + 27 Gartenhaus = 75); dies deutet auf Umbauten/Reduzierung oder unterschiedliche Zaehlweisen (Betten vs. Einheiten) hin und sollte bei Bedarf weiter gegengeprueft werden.",
+      "beschreibung": "\"Panorama Nord\" ist ein Wohnheim fuer wohnungslose Menschen in der Osloer Straße 80 (Ortsteil Gesundbrunnen, Bezirk Mitte), betrieben von der Unionhilfswerk Soziale Dienste gGmbH. Die Unterbringung erfolgt auf ordnungsrechtlicher Grundlage (ASOG); eine Senatsantwort von 2018 (Drs. 18/13635) fuehrt den Standort Osloer Straße/Mitte unter Unionhilfswerk mit 98 Plaetzen als ASOG-Unterkunft, waehrend der Traeger aktuell 48 Plaetze im Haupthaus (6 Etagen à 8 Zweier-Wohneinheiten) plus 27 Apartments im angegliederten \"Gartenhaus\" (u. a. fuer Menschen mit psychischen Auffaelligkeiten) angibt. Die Einrichtung ist rund um die Uhr mit Sozialdienst besetzt, Apartments verfuegen ueber eigenes Bad, Kueche und Balkon; Aufnahme erfolgt fuer Betroffene aus allen Berliner Bezirken, Kostenuebernahme durch das jeweils zustaendige Jobcenter nach Zuweisung. Zur genauen Hoehe des Tagessatzes liegen keine oeffentlichen Angaben vor.",
+      "quellen": [
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/S18-13635.pdf",
+          "titel": "Abgeordnetenhaus Berlin, Schriftliche Anfrage Drucksache 18/13635 'Obdachlosenunterkünfte' (2018) – listet Osloer Straße/Mitte/Unionhilfswerk als ASOG-Unterkunft mit 98 Plätzen"
+        },
+        {
+          "url": "https://www.unionhilfswerk.de/angebote/wohnungslosenhilfe/wohnheime-fuer-wohnungslose/",
+          "titel": "Unionhilfswerk – Wohnheime für Wohnungslose (Trägerangabe zu Panorama Nord, Osloer Str. 80)"
+        },
+        {
+          "url": "https://sozialatlas-pankow.de/index.php/component/content/article/unionhilfswerk?catid=306&Itemid=245",
+          "titel": "Sozialatlas Pankow – Wohnheim für Wohnungslose Haus 'Panorama Nord'"
+        },
+        {
+          "url": "https://www.diakonie-portal.de/nachricht/neuer-hausbesitzer-kuendigt-der-milaa-ggmbh-eine-seit-acht-jahren-bestehende-asog",
+          "titel": "Diakonisches Werk Berlin-Brandenburg: Neuer Hausbesitzer kündigt ASOG-Einrichtung mit 96 Plätzen in Wedding (Osloer Str., Vorgeschichte des Standorts)"
+        },
+        {
+          "url": "https://www.dasoertliche.de/Themen/Panorama-Nord-Wohnheim-f%C3%BCr-Wohnungslose-Unionhilfswerk-Berlin-Gesundbrunnen-Osloer-Stra%C3%9Fe?niceidSimilar=true",
+          "titel": "Das Örtliche – Branchenbucheintrag Panorama Nord, Unionhilfswerk, Gesundbrunnen"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Wohnheim Marchwitzastraße",
+      "typ": "wohnheim",
+      "bezirk": "Marzahn-Hellersdorf",
+      "adresse": "Marchwitzastraße 33, 12681 Berlin",
+      "lat": 52.52385,
+      "lng": 13.5445902,
+      "betreiber": "Unionhilfswerk Soziale Dienste gGmbH",
+      "kapazitaet": 161,
+      "kostenProNacht": null,
+      "seit": "Mai 2023",
+      "nutzendeBezirke": [
+        "Marzahn-Hellersdorf"
+      ],
+      "probleme": "Presseberichte (Juli 2023) beschreiben eine bereits fast vollständige Belegung kurz nach Eröffnung sowie besondere Belastungen für Familien mit vielen Kindern und geringen Deutschkenntnissen; der Einrichtungsleiter bezeichnete den Berliner Wohnungsmarkt als \"Katastrophe\". Konkrete Kosten- oder Qualitätskritik zur Einrichtung selbst liegt aus den gesichteten Quellen nicht vor.",
+      "beschreibung": "Das achtstöckige Wohnhaus in der Marchwitzastraße 33 in Berlin-Marzahn wurde im Mai 2023 vom landeseigenen Unternehmen berlinovo an die Unionhilfswerk Soziale Dienste gGmbH übergeben und bietet 87 barrierearme Apartments mit rund 161 Plätzen für wohnungslose Menschen, von Wohnungslosigkeit Bedrohte, Alleinerziehende mit Kindern sowie schutzbedürftige Frauen. Zwei obere Etagen sind speziell für gefährdete Frauen reserviert, männliche Besucher haben dort keinen Zutritt; die Einrichtung ist rund um die Uhr besetzt. Eine schriftliche Senatsanfrage (Drucksache 19/20814) listet die Marchwitzastraße unter den vertraglich gebundenen Einrichtungen mit vereinbarter sozialpädagogischer Betreuung im Rahmen der ordnungsrechtlichen Unterbringung nach ASOG; mehrere unabhängige Presse- und Verbandsquellen (u.a. nd-aktuell, Verband der Paritätischen Wohlfahrtspflege Berlin, berlinovo) bestätigen Betrieb, Kapazität und Trägerschaft.",
+      "quellen": [
+        {
+          "url": "https://www.unionhilfswerk.de/angebote/wohnungslosenhilfe/wohnheime-fuer-wohnungslose/",
+          "titel": "Unterkünfte für wohnungslose Menschen – Unionhilfswerk"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1172777.wohnungslosenhilfe-marzahn-hellersdorf-rueckzugsort-im-plattenbauformat.html",
+          "titel": "Wohnungslosenhilfe – Marzahn-Hellersdorf: Rückzugsort im Plattenbauformat (nd-aktuell)"
+        },
+        {
+          "url": "https://www.paritaet-berlin.de/aktuelles/detail/wohnhaus-mit-87-apartments-fuer-wohnungslose-von-wohnungslosigkeit-bedrohten-alleinerziehenden-mit-kindern-und-schutzbeduerftigen-frauen-in-berlin-marzahn-eroeffnet",
+          "titel": "Wohnhaus mit 87 Apartments für Wohnungslose eröffnet – Parität Berlin"
+        },
+        {
+          "url": "http://www.berlinovo.de/de/presse/berlinovo-uebergibt-den-schluessel-unionhilfswerk-soziale-dienste-ggmbh",
+          "titel": "berlinovo übergibt den Schlüssel an Unionhilfswerk Soziale Dienste gGmbH"
+        },
+        {
+          "url": "https://www.die-hellersdorfer.berlin/2023/07/28/gebaut-f%C3%BCr-menschen-die-kein-zuhause-haben/",
+          "titel": "Gebaut für Menschen, die kein Zuhause haben – Die Hellersdorfer"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-20814.pdf",
+          "titel": "Drucksache 19/20814 – Schriftliche Anfrage (Senat Berlin)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Wohnheim Rahnsdorf (Fürstenwalder Allee)",
+      "typ": "wohnheim",
+      "bezirk": "Treptow-Köpenick",
+      "adresse": "Fürstenwalder Allee 364, 12589 Berlin",
+      "lat": 52.4285725,
+      "lng": 13.7315342,
+      "betreiber": "Unionhilfswerk soziale Dienste gGmbH",
+      "kapazitaet": 48,
+      "kostenProNacht": 34.1,
+      "seit": "Spätestens 2018 (Nennung in Drucksache 18/13635); als Pilotprojekt für wohnungslose Familien ausgeweitet ab Februar 2021",
+      "nutzendeBezirke": [
+        "Treptow-Köpenick"
+      ],
+      "probleme": "Keine dokumentierten strukturellen Mängel oder Kostenkritik gefunden. Die Einrichtung ist Teil der größeren Gemeinschaftsunterkunft Fürstenwalder Allee (bis zu 149 Plätze, primär für Geflüchtete des LAF), innerhalb derer ein Kontingent für wohnungslose Menschen reserviert ist – Mischnutzung könnte Abgrenzungsfragen zwischen LAF- und ASOG-Zuständigkeit aufwerfen, dazu liegen aber keine konkreten Beschwerden vor.",
+      "beschreibung": "Das Wohnheim Rahnsdorf u.G. an der Fürstenwalder Allee 364 wird vom Unionhilfswerk soziale Dienste gGmbH betrieben und ist Teil der größeren, modernisierten Gemeinschaftsunterkunft Fürstenwalder Allee in Berlin-Rahnsdorf (Treptow-Köpenick). Laut einer Schriftlichen Anfrage (Drucksache 18/13635) an das Berliner Abgeordnetenhaus ist die Einrichtung mit 48 Plätzen als ASOG-Obdachlosenunterkunft des Bezirks Treptow-Köpenick gelistet, mit Kosten zwischen 16,50 Euro (Mehrbettzimmer) und 34,10 Euro (Einzelzimmer) pro Person und Tag. Seit Februar 2021 läuft zusätzlich ein Pilotprojekt der sozialen Wohnhilfe Treptow-Köpenick, bei dem ein Kontingent von bis zu 30 Plätzen innerhalb der Gesamtunterkunft (bis zu 149 Plätze, sonst überwiegend für Geflüchtete des Landesamts für Flüchtlingsangelegenheiten) für wohnungslose Familien ohne Fluchthintergrund reserviert wird. Die Aufnahme erfolgt laut Betreiberangaben auf Grundlage des Allgemeinen Sicherheits- und Ordnungsgesetzes (ASOG) nach Zustimmung der zuständigen Sozialen Wohnhilfe bzw. des Sozialamts; die Kostenübernahme erfolgt bei entsprechender Zuweisung über das Jobcenter.",
+      "quellen": [
+        {
+          "url": "https://www.unionhilfswerk.de/angebote/wohnungslosenhilfe/wohnheime-fuer-wohnungslose/",
+          "titel": "Unionhilfswerk – Wohnheime für Wohnungslose (Betreiberangaben zu ASOG-Aufnahme und Kostenübernahme)"
+        },
+        {
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-13635.pdf",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 18/13635 – Schriftliche Anfrage zu Obdachlosenunterkünften (listet Fürstenwalder Allee/Wohnheim Rahnsdorf u.G., 48 Plätze)"
+        },
+        {
+          "url": "https://www.berlin.de/laf/ueber-uns/pressemitteilungen/2021/pressemitteilung.1051363.php",
+          "titel": "LAF Berlin – Pressemitteilung: Pilotprojekt Fürstenwalder Allee für wohnungslose Familien (Feb. 2021)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "BB Hotel (Sozialhotel) in der Fuggerstraße",
+      "typ": "hotel",
+      "bezirk": "Tempelhof-Schöneberg",
+      "adresse": "Fuggerstraße 13, 10777 Berlin-Schöneberg",
+      "lat": 52.4988119,
+      "lng": 13.3467497,
+      "betreiber": "Nicht öffentlich dokumentiert (keine der ausgewerteten Quellen nennt den Betreiber namentlich)",
+      "kapazitaet": null,
+      "kostenProNacht": null,
+      "seit": "2020 (laut Tagesspiegel Unterbringung von Roma aus Südosteuropa; andere Quellen sprechen von \"rund 10 Jahren\" ASOG-Nutzung insgesamt, ab 2015 zunächst als Unterkunft für geflüchtete Syrer)",
+      "nutzendeBezirke": [
+        "nahezu alle Berliner Bezirke (gesamtstädtische/citywide koordinierte Belegung bis September 2025)",
+        "Tempelhof-Schöneberg (letzte Einzelfälle bis Oktober 2025)"
+      ],
+      "probleme": "August 2025 Belegungsstopp wegen erheblicher Hygienemängel (u.a. Verdacht auf Ungezieferbefall); 102 Polizeieinsätze innerhalb eines Jahres (Juli 2024–Juni 2025); Anwohnerbeschwerden über Müll, Lärm, aggressives Verhalten und Straßenhandel; Oktober 2025 Razzia wegen Verdachts auf Menschenhandel/Zwangsprostitution; Sozialleistungsbetrugsverdacht (Jobcenter-Kontrolle, ca. 70 gemeldete, nur 19 vor Ort angetroffene Personen). 18. September 2025 Anweisung zum vollständigen Leerzug; Dezember 2025 nur noch 28 Selbstzahler verblieben; April 2026 Senat widerrief die Unterbringungsempfehlung endgültig, laut Senatsantwort auf Drs. 19/25587 (Katharina Senge) zum Stichtag noch 4 Personen mit alleinigem Wohnsitz gemeldet.",
+      "beschreibung": "Das BB Hotel (auch als \"Sozialhotel\" bezeichnet) in der Fuggerstraße 13 in Berlin-Schöneberg wurde rund zehn Jahre lang als vertragsfreie ASOG-Unterkunft genutzt, zuletzt vorrangig für Sinti und Roma aus Südosteuropa. Nach einem im August 2025 verhängten Belegungsstopp wegen erheblicher Hygienemängel und wiederholten Polizeieinsätzen stellten die Berliner Bezirke die ASOG-Unterbringung dort bis Dezember 2025 vollständig ein. Im April 2026 widerrief der Senat die Unterbringungsempfehlung endgültig, wie aus der Antwort auf die Schriftliche Anfrage Drs. 19/25587 der Abgeordneten Katharina Senge hervorgeht; zu diesem Zeitpunkt waren noch vier Personen mit alleinigem Wohnsitz gemeldet. Betreiber und genaue Belegungskapazität/Tagessätze sind in den öffentlich zugänglichen Quellen nicht dokumentiert.",
+      "quellen": [
+        {
+          "url": "https://www.berliner-zeitung.de/article/sozialhotel-in-der-fuggerstrasse-keine-unterbringung-von-obdachlosen-mehr-10009320",
+          "titel": "Sozialhotel in der Fuggerstraße: Keine Unterbringung von Obdachlosen mehr (Berliner Zeitung, 9.12.2025)"
+        },
+        {
+          "url": "https://www.berliner-kurier.de/news/berlin-sperrt-obdachlosen-hotel-in-der-fuggerstrasse-li.10009321",
+          "titel": "Berlin sperrt Obdachlosen-Hotel in der Fuggerstraße (Berliner Kurier)"
+        },
+        {
+          "url": "https://lsu-berlin.de/news/lokal/349/Ausgecheckt-BB-Hotel-in-der-Fuggerstrasse-keine-ASOG-Unterkunft-.html",
+          "titel": "Ausgecheckt! BB Hotel in der Fuggerstraße keine ASOG-Unterkunft (LSU Berlin, 15.4.2026, Bezug auf Senatsantwort Drs. 19/25587)"
+        },
+        {
+          "url": "https://www.tagesspiegel.de/berlin/immer-wieder-beschwerden-und-razzien-berlin-sperrt-wohnungslosenunterkunft-in-berlin-schoneberg-15032759.html",
+          "titel": "Immer wieder Beschwerden und Razzien: Berlin sperrt Wohnungslosenunterkunft in Berlin-Schöneberg (Tagesspiegel)"
+        },
+        {
+          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1606291.php",
+          "titel": "Maßnahmen für ein friedliches Miteinander rund um das BB-Hotel im Fuggerkiez (Bezirksamt Tempelhof-Schöneberg, Pressemitteilung 2025)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "hoch"
+    },
+    {
+      "name": "Unterkunft \"Saale\" (Sunshinehouse)",
+      "typ": "hostel",
+      "bezirk": "Neukölln",
+      "adresse": "Saalestraße, Berlin-Neukölln (genaue Hausnummer öffentlich nicht dokumentiert)",
+      "lat": 52.4724684,
+      "lng": 13.4547495,
+      "betreiber": "Sunshinehouse Beherbergungsbetriebs GmbH (Prokurist/Vertreter: Zachi Wainstejn), privatwirtschaftlicher Betreiber",
+      "kapazitaet": 55,
+      "kostenProNacht": null,
+      "seit": "Nicht öffentlich dokumentiert; laut Berichterstattung langjährige Nutzung, Sozialarbeit vor Ort fiel bereits Anfang 2022 weg",
+      "nutzendeBezirke": [
+        "Neukölln"
+      ],
+      "probleme": "Seit Anfang 2022 keine Sozialarbeit mehr vor Ort. Betreiber beklagt seit Jahren nicht erhöhten Tagessatz pro Bewohner:in (konkrete Summe nicht öffentlich benannt). 2025/26 Konflikt: Bezirksamt Neukölln (Sozialstadtrat Hannes Rehfeldt, CDU) beendete die Zusammenarbeit und ließ Bewohner:innen ohne ausreichende Alternativangebote kündigen bzw. in andere, teils ungeeignete Unterkünfte (u.a. Wannsee) verlegen – laut Berichten u.a. ohne durchgängige Berücksichtigung von Haustieren, Mobilitätseinschränkungen oder Betreuungsbedarf. Presseberichte dokumentieren psychosoziale Folgen des Umzugsdrucks bei einzelnen Bewohnern. Betreiber kündigte rechtliche Schritte gegen das Bezirksamt an; Unterstützung der Bewohner:innen durch Union für Obdachlosenrechte (UfO) und die Linksfraktion in der BVV Neukölln.",
+      "beschreibung": "Das privatwirtschaftlich betriebene Hostel \"Saale\" der Sunshinehouse Beherbergungsbetriebs GmbH in der Saalestraße (Berlin-Neukölln) beherbergt bei Vollbelegung bis zu 55 wohnungslose Menschen im Rahmen der ordnungsrechtlichen Unterbringung durch das Bezirksamt Neukölln, darunter Personen mit Haustieren, Mobilitätseinschränkungen und gesetzlicher Betreuung. Seit Anfang 2022 fehlt Sozialarbeit vor Ort; 2025/26 eskalierte ein Konflikt, da das Bezirksamt (Sozialstadtrat Hannes Rehfeldt, CDU) die Belegung beenden und Bewohner:innen u.a. nach Wannsee verlegen wollte, während der Betreiber rechtliche Schritte ankündigte. Genaue Hausnummer, exakter Tagessatz und Beginn der ASOG-Nutzung sind öffentlich nicht dokumentiert.",
+      "quellen": [
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1194913.wohnungslosigkeit-wohnungsnot-in-berlin-neukoelln-kampf-um-die-saale.html",
+          "titel": "Wohnungsnot in Berlin-Neukölln: Kampf um die Saale (nd, 21.10.2025)"
+        },
+        {
+          "url": "https://www.nd-aktuell.de/artikel/1195764.wohnungsnot-in-berlin-wie-weiter-mit-der-saalestrasse.html",
+          "titel": "Wohnungsnot in Berlin: Wie weiter mit der Saalestraße? (nd, 26.11.2025)"
+        }
+      ],
+      "verifiziert": true,
+      "konfidenz": "niedrig"
+    }
+  ],
+  "aussortiert": [
+    {
+      "name": "Ehemaliges Vier-Sterne-Hotel Kopernikusstraße 36",
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "grund": "Das ehemalige Vier-Sterne-Hotel in der Kopernikusstraße 36 in Berlin-Friedrichshain mit rund 300 Zimmern wurde nach eigenen Presseberichten bereits ab 2022 zur Unterbringung Geflüchteter genutzt und dient seit März 2025 der Unterbringung wohnungsloser Menschen. Anwohnende berichten laut Tagesspiegel von Gewalt- und Raubvorfällen sowie Müll- und Lärmproblemen im Kiez und haben eine Petition gestartet. Betreiber, konkrete Kapazitätsauslastung, Tagessatz/Kosten pro Nacht sowie ein etwaiger ASOG-rechtlicher Status sind öffentlich nicht dokumentiert bzw. konnten in der Recherche nicht verifiziert werden."
+    },
+    {
+      "name": "Unterkunft der Unternehmensgruppe Matthias Große",
+      "bezirk": "Berlin (Bezirk in Quelle nicht spezifiziert)",
+      "grund": "Die Unternehmensgruppe Matthias Große betreibt laut einem Bericht von nd-aktuell (2026) eine Notunterkunft, die im Rahmen der ASOG-Unterbringung in Berlin genutzt wird. Leiterin Stefanie Fuchs berichtete darin von offenen Rechnungen in Höhe von einer Million Euro gegenüber Bezirken und Jobcentern sowie von bürokratischen Verzögerungen bei der Kostenübernahme, etwa wegen fehlender Dokumente (z. B. Geburtsurkunden). Konkrete Angaben zu Adresse, Bezirk, Kapazität, Tagessatz oder Nutzungsbeginn werden im Artikel nicht gemacht. Die Einrichtung dient im Quellenartikel als Beispielfall für strukturelle Zahlungsprobleme im ASOG-System, nicht als eigenständig belegter Einzelstandort."
+    },
+    {
+      "name": "Pfefferbett Hostel",
+      "bezirk": "Pankow",
+      "grund": "Das Pfefferbett Hostel in Prenzlauer Berg (Bezirk Pankow) stellte ab Herbst 2020 rund 90 Plätze im Rahmen der Berliner Kältehilfe zur Verfügung, betrieben in Kooperation mit dem Internationaler Bund (IB) Berlin-Brandenburg und VIA Blumenfisch gGmbH. Hintergrund war die Corona-bedingte Auslastungskrise des Hostels: durch den Ausfall von Touristen drohte Insolvenz, die Belegung mit wohnungslosen Menschen im Rahmen der winterlichen Kälteschutzprogramme sicherte den Betrieb und die Arbeitsplätze. Es handelt sich hierbei jedoch nachweislich um eine saisonale Kältehilfe-Notunterkunft (freiwilliges Winterprogramm der Senatsverwaltung), nicht um eine ordnungsrechtliche ASOG-Pflichtunterbringung durch einen Bezirk. Für eine ASOG-Nutzung dieses Standorts liegen keine Belege vor."
+    },
+    {
+      "name": "IB-Aufnahmewohnheim Bundesallee",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "grund": "Das IB-Aufnahmewohnheim Bundesallee ist eine vom Internationalen Bund (IB Berlin-Brandenburg gGmbH) betriebene Gemeinschaftsunterkunft fuer knapp 220 wohnungslos gewordene deutsche und auslaendische Familien mit Migrationserfahrung. Laut Traegerangabe erfolgt die Unterbringung auf Grundlage des ASOG, die Zuweisung ueber die Sozialen Wohnhilfen der Bezirksaemter. Vor Ort gibt es einen Sozialdienst mit psychosozialer Beratung und einem Kinderbereich. Eine von der Traegerdarstellung unabhaengige zweite Quelle oder ein offizielles Senats-/Bezirksdokument, das die ASOG-Nutzung dieser konkreten Adresse belegt, konnte nicht ermittelt werden; eine gefundene Senatsdrucksache (18/14870) zur Bundesallee 33 betrifft eine andere Einrichtung (ein Pflegeheim) an derselben Adresse."
+    },
+    {
+      "name": "Aufnahmewohnheim Rankestraße",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "grund": "Das ehemalige Hotel Berolina in der Rankestraße 35 wurde ab Oktober 2015 als Flüchtlingsunterkunft genutzt und ab 2016 mit 90 Plätzen als Übergangswohnheim für Geflüchtete betrieben (bis 30. Juni 2021). Laut Angabe des Betreibers Internationaler Bund (IB Berlin-Brandenburg gGmbH) dient das Haus seither als Aufnahmewohnheim mit 91 Plätzen in möblierten Einzel- und Mehrbettzimmern auf fünf Etagen für wohnungslose Alleinstehende, Paare und Familien, mit Schwerpunkt auf Personen mit Migrationshintergrund und kultursensibler Sozialarbeit. Aufnahme setzt einen gültigen Kostenübernahmeschein des Jobcenters oder des zuständigen Bezirksamtes voraus, was auf eine ordnungsrechtliche (ASOG-) Unterbringung hindeutet. Diese Einordnung stützt sich jedoch bislang ausschließlich auf Angaben des Betreibers selbst (identischer Inhalt auf ib-berlin.de und internationaler-bund.de); eine zweite unabhängige Quelle (Presse, Senats- oder BVV-Dokument) oder ein offizielles Dokument, das die ASOG-Nutzung dieser konkreten Adresse bestätigt, konnte trotz gezielter Recherche (Senatsdrucksachen, BVV-Anfragen der Linksfraktion Charlottenburg-Wilmersdorf) nicht gefunden werden."
+    },
+    {
+      "name": "FrauenbeDacht",
+      "bezirk": "Mitte",
+      "grund": "FrauenbeDacht ist ein Modellprojekt für wohnungslose Frauen in Berlin-Gesundbrunnen (Bezirk Mitte), das niedrigschwellige ordnungsrechtliche Unterbringung nach ASOG mit betreutem Wohnen im Übergangshaus nach §§ 67, 68 ff. SGB XII unter einem Dach kombiniert. Von insgesamt 43 Plätzen entfallen laut Betreiberangabe 23 auf den ASOG-Bereich, 20 auf den Übergangshausbereich nach SGB XII. Aufnahme in den ASOG-Bereich setzt eine gültige Zuweisung durch die Wohnungslosenhilfe voraus; die Unterbringungskosten werden vom jeweiligen Leistungsträger (Jobcenter, Sozialamt) übernommen. Der Kandidaten-Datensatz nannte fälschlich den Bezirk Reinickendorf; die Adresse liegt tatsächlich im Bezirk Mitte, Ortsteil Gesundbrunnen."
+    },
+    {
+      "name": "Heim im Kiez",
+      "bezirk": "Treptow-Köpenick",
+      "grund": "Das \"Heim im Kiez\" in der Dahmestraße 33 (Ortsteil Bohnsdorf/Falkenberg, Treptow-Köpenick) wird vom Unionhilfswerk betrieben und bietet nach Betreiberangabe mehr als 80 Plaetze in Einzel-, Doppel- und Familienzimmern. Die Einrichtung wird auf der Betreiber-Website explizit als \"ASOG-Wohnungslosenunterkunft\" bezeichnet; die Aufnahme erfolgt ueber die zustaendige Fachstelle Soziale Wohnhilfe bzw. den sozialpsychiatrischen Dienst der Bezirke, die Kostenuebernahme durch das Jobcenter bei entsprechender Zuweisung. Laut Betreiber steht das Haus Ratsuchenden aus allen Berliner Bezirken offen; ein rund-um-die-Uhr besetzter sozialpaedagogischer und hauswirtschaftlicher Dienst wird angegeben. Eine unabhaengige zweite Quelle oder ein offizielles Senats-/BVV-Dokument zur ASOG-Nutzung konnte nicht ermittelt werden, ebenso wenig konkrete Tagessaetze oder dokumentierte Missstaende."
+    },
+    {
+      "name": "PRISOD Wohnheimbetriebs GmbH",
+      "bezirk": "mehrere Berliner Bezirke (u.a. Spandau, Lichtenberg, Pankow, Kreuzberg, Tempelhof-Schöneberg — Einzelstandorte laut Recherche primär Geflüchteten-, nicht eindeutig belegte ASOG-Unterkünfte)",
+      "grund": "PRISOD Wohnheimbetriebs GmbH betreibt seit 2002 mehrere Gemeinschaftsunterkünfte in Berlin (u.a. nachweislich in Spandau/Pichelswerderstraße mit 550 Plätzen, Lichtenberg, Pankow, Kreuzberg und seit September 2025 Schöneberg/Potsdamer Straße mit 270 Plätzen), überwiegend im Auftrag des Landesamts für Flüchtlingsangelegenheiten (LAF) für Asylsuchende und Geflüchtete. Die Unternehmenswebsite nennt zusätzlich \"Wohnungslose\" als Zielgruppe, doch eine konkrete ASOG-Nutzung (ordnungsrechtliche Unterbringung durch Bezirke) einzelner Standorte ließ sich mit den verfügbaren Quellen nicht durch zwei unabhängige Belege oder ein eindeutiges offizielles Dokument bestätigen. Die im Kandidaten angegebene \"Zentrale\" Charlottenstraße 79-80 ist der Verwaltungssitz, keine Unterkunftsadresse. Vor Aufnahme in den Tracker sollten Einzelstandorte einschließlich ASOG-Bezug gesondert bei den zuständigen Bezirksämtern verifiziert werden."
+    }
+  ],
+  "statistik": [
+    {
+      "bezirk": "Berlin",
+      "jahr": 2022,
+      "kennzahl": "wohnungslose_untergebrachte_personen_31_01",
+      "wert": 25975,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, Zeitreihe 'Untergebrachte wohnungslose Personen', https://www.statistik-berlin-brandenburg.de/gesellschaft/soziales/untergebrachte-wohnungslose/ (wohnungslose-zeitreihe-2025.xlsx)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2023,
+      "kennzahl": "wohnungslose_untergebrachte_personen_31_01",
+      "wert": 39375,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, Zeitreihe 'Untergebrachte wohnungslose Personen', https://www.statistik-berlin-brandenburg.de/gesellschaft/soziales/untergebrachte-wohnungslose/ (wohnungslose-zeitreihe-2025.xlsx)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2024,
+      "kennzahl": "wohnungslose_untergebrachte_personen_31_01",
+      "wert": 47260,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, Zeitreihe 'Untergebrachte wohnungslose Personen', https://www.statistik-berlin-brandenburg.de/gesellschaft/soziales/untergebrachte-wohnungslose/ (wohnungslose-zeitreihe-2025.xlsx)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "wohnungslose_untergebrachte_personen_31_01",
+      "wert": 53610,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, Zeitreihe 'Untergebrachte wohnungslose Personen', https://www.statistik-berlin-brandenburg.de/gesellschaft/soziales/untergebrachte-wohnungslose/ (wohnungslose-zeitreihe-2025.xlsx); auch bestätigt durch Schriftliche Anfrage Drs. 19/24130 (31.01.2025: 53.610 Personen)"
+    },
+    {
+      "bezirk": "Berlin und Brandenburg",
+      "jahr": 2022,
+      "kennzahl": "wohnungslose_untergebrachte_personen_31_01",
+      "wert": 27270,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-zeitreihe-2025.xlsx"
+    },
+    {
+      "bezirk": "Berlin und Brandenburg",
+      "jahr": 2023,
+      "kennzahl": "wohnungslose_untergebrachte_personen_31_01",
+      "wert": 42665,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-zeitreihe-2025.xlsx"
+    },
+    {
+      "bezirk": "Berlin und Brandenburg",
+      "jahr": 2024,
+      "kennzahl": "wohnungslose_untergebrachte_personen_31_01",
+      "wert": 51355,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-zeitreihe-2025.xlsx"
+    },
+    {
+      "bezirk": "Berlin und Brandenburg",
+      "jahr": 2025,
+      "kennzahl": "wohnungslose_untergebrachte_personen_31_01",
+      "wert": 58470,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-zeitreihe-2025.xlsx"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2022,
+      "kennzahl": "wohnungslose_maennlich_31_01",
+      "wert": 15675,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-lange-reihe-2025.xlsx (Sheet Berlin)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "wohnungslose_maennlich_31_01",
+      "wert": 30735,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-lange-reihe-2025.xlsx (Sheet Berlin)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2022,
+      "kennzahl": "wohnungslose_weiblich_31_01",
+      "wert": 8475,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-lange-reihe-2025.xlsx (Sheet Berlin)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "wohnungslose_weiblich_31_01",
+      "wert": 21465,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-lange-reihe-2025.xlsx (Sheet Berlin)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2022,
+      "kennzahl": "wohnungslose_nicht_deutsch_31_01",
+      "wert": 18775,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-lange-reihe-2025.xlsx (Sheet Berlin)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "wohnungslose_nicht_deutsch_31_01",
+      "wert": 44665,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-lange-reihe-2025.xlsx (Sheet Berlin)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2022,
+      "kennzahl": "wohnungslose_deutsch_31_01",
+      "wert": 7200,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-lange-reihe-2025.xlsx (Sheet Berlin)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "wohnungslose_deutsch_31_01",
+      "wert": 8945,
+      "quelle": "Amt für Statistik Berlin-Brandenburg, wohnungslose-lange-reihe-2025.xlsx (Sheet Berlin)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2015,
+      "kennzahl": "kosten_asog_unterbringung_euro",
+      "wert": 66500000,
+      "quelle": "Schriftliche Anfrage Berlin Abgeordnetenhaus, zitiert via kleineanfragen.de 18/13269 'Unterbringung nach ASOG'"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2016,
+      "kennzahl": "kosten_asog_unterbringung_euro",
+      "wert": 111000000,
+      "quelle": "Schriftliche Anfrage Berlin Abgeordnetenhaus, zitiert via kleineanfragen.de 18/13269 'Unterbringung nach ASOG'"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2017,
+      "kennzahl": "kosten_asog_unterbringung_euro",
+      "wert": 162000000,
+      "quelle": "Schriftliche Anfrage Berlin Abgeordnetenhaus, zitiert via kleineanfragen.de 18/13269 'Unterbringung nach ASOG'"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2023,
+      "kennzahl": "kosten_unterkunft_wohnungslose_gesamt_euro",
+      "wert": 352800000,
+      "quelle": "Tagesspiegel, '364 Millionen Euro: Kosten für die Unterbringung Wohnungsloser steigen in Berlin', https://www.tagesspiegel.de/berlin/364-millionen-euro-berlin-verzeichnet-steigende-kosten-fur-die-unterbringung-wohnungsloser-menschen-14049953.html"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2024,
+      "kennzahl": "kosten_unterkunft_wohnungslose_gesamt_euro",
+      "wert": 364850000,
+      "quelle": "Tagesspiegel, '364 Millionen Euro: Kosten für die Unterbringung Wohnungsloser steigen in Berlin', https://www.tagesspiegel.de/berlin/364-millionen-euro-berlin-verzeichnet-steigende-kosten-fur-die-unterbringung-wohnungsloser-menschen-14049953.html; Hinweis: laut Artikel davon 362,8 Mio Euro 'Kosten der Unterkunft' (KdU) und nur 2 Mio Euro 'ordnungsrechtliche Unterbringung (ASOG)' - diese Aufteilung wirkt im Vergleich zu historischen ASOG-Werten (2017: 162 Mio) unplausibel niedrig und sollte gegen Primärquelle (Senatsantwort) geprüft werden"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 30718,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 'Unterbringung nach ASOG' (Stand 31.12.2016), https://kleineanfragen.de/berlin/18/13269-unterbringung-nach-asog.txt"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2016,
+      "kennzahl": "asog_haushalte",
+      "wert": 18045,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 7360,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 2475,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Pankow",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 2152,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 2483,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Spandau",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 2020,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Steglitz-Zehlendorf",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 1738,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 2670,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 3897,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Treptow-Köpenick",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 1476,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Marzahn-Hellersdorf",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 1668,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Lichtenberg",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 1324,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Reinickendorf",
+      "jahr": 2016,
+      "kennzahl": "asog_untergebrachte_personen",
+      "wert": 1455,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13269 (Stand 31.12.2016)"
+    },
+    {
+      "bezirk": "Neukölln",
+      "jahr": 2017,
+      "kennzahl": "asog_unterkunft_plaetze",
+      "wert": 1018,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13635 'Obdachlosenunterkünfte' (Stand 2017)"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2017,
+      "kennzahl": "asog_unterkunft_plaetze",
+      "wert": 1079,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13635 'Obdachlosenunterkünfte' (Stand 2017)"
+    },
+    {
+      "bezirk": "Pankow",
+      "jahr": 2017,
+      "kennzahl": "asog_unterkunft_plaetze",
+      "wert": 827,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13635 'Obdachlosenunterkünfte' (Stand 2017)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2017,
+      "kennzahl": "asog_unterkunft_plaetze_gesamt",
+      "wert": 7723,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13635 'Obdachlosenunterkünfte' (Stand 2017)"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2010,
+      "kennzahl": "asog_unterkunft_plaetze",
+      "wert": 362,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13635 'Obdachlosenunterkünfte'"
+    },
+    {
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "jahr": 2017,
+      "kennzahl": "asog_unterkunft_plaetze",
+      "wert": 634,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13635 'Obdachlosenunterkünfte'"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "wohnheimplaetze_regulaer_gesamt",
+      "wert": 20000,
+      "quelle": "Tagesspiegel, '20.000 Wohnheimplätze für Wohnungslose in Berlin: Kältehilfe-Einrichtungen könnten Angebot ausweiten', https://www.tagesspiegel.de/berlin/20000-wohnheimplatze-fur-wohnungslose-in-berlin-kaltehilfe-einrichtungen-konnten-angebot-ausweiten-15210840.html"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "wohnheime_anzahl",
+      "wert": 440,
+      "quelle": "Tagesspiegel, '20.000 Wohnheimplätze für Wohnungslose in Berlin', https://www.tagesspiegel.de/berlin/20000-wohnheimplatze-fur-wohnungslose-in-berlin-kaltehilfe-einrichtungen-konnten-angebot-ausweiten-15210840.html"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "notuebernachtungsplaetze",
+      "wert": 1200,
+      "quelle": "Tagesspiegel, '20.000 Wohnheimplätze für Wohnungslose in Berlin'"
+    },
+    {
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "jahr": 2025,
+      "kennzahl": "wohnheimplaetze",
+      "wert": 3600,
+      "quelle": "Tagesspiegel, '20.000 Wohnheimplätze für Wohnungslose in Berlin'"
+    },
+    {
+      "bezirk": "Spandau",
+      "jahr": 2025,
+      "kennzahl": "wohnheimplaetze",
+      "wert": 775,
+      "quelle": "Tagesspiegel, '20.000 Wohnheimplätze für Wohnungslose in Berlin'"
+    },
+    {
+      "bezirk": "Mitte",
+      "jahr": 2025,
+      "kennzahl": "wohnheime_anzahl",
+      "wert": 77,
+      "quelle": "Tagesspiegel, '20.000 Wohnheimplätze für Wohnungslose in Berlin'"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2025,
+      "kennzahl": "wohnheime_anzahl",
+      "wert": 3,
+      "quelle": "Tagesspiegel, '20.000 Wohnheimplätze für Wohnungslose in Berlin'"
+    },
+    {
+      "bezirk": "Tempelhof-Schöneberg",
+      "jahr": 2025,
+      "kennzahl": "wohnheimplaetze",
+      "wert": 75,
+      "quelle": "Tagesspiegel, '20.000 Wohnheimplätze für Wohnungslose in Berlin'; davon 52 Plaetze fuer wohnungslose Frauen"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "asog_vertragsfreie_unterkuenfte_anzahl",
+      "wert": 28,
+      "quelle": "Gesetzentwurf GStU-Umsetzungsgesetz / Senatsvorlage, zitiert nach Websuche zu berlin.de GStU-Umsetzungsgesetz (https://www.berlin.de/sen/soziales/besondere-lebenssituationen/wohnungslose/unterbringung/gstu/gstu-umsetzungsgesetz-1606644.php) - 28 vertragsfreie ASOG-Unterkuenfte, davon 26 privat und 2 bezirkseigen"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "asog_vertragsfreie_unterkuenfte_plaetze",
+      "wert": 987,
+      "quelle": "Gesetzentwurf GStU-Umsetzungsgesetz, https://www.berlin.de/sen/soziales/besondere-lebenssituationen/wohnungslose/unterbringung/gstu/gstu-umsetzungsgesetz-1606644.php"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "unterbringungsgebuehr_regelsatz_monatlich_euro",
+      "wert": 855,
+      "quelle": "Berlin.de, Gebührenordnung für die öffentlich-rechtliche Unterbringung (gültig seit 1.1.2025), https://www.berlin.de/sen/soziales/besondere-lebenssituationen/wohnungslose/unterbringung/untgebo-1464244.php"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2025,
+      "kennzahl": "unterbringungsgebuehr_ermaessigt_monatlich_euro",
+      "wert": 342,
+      "quelle": "Berlin.de, Gebührenordnung für die öffentlich-rechtliche Unterbringung (gültig seit 1.1.2025)"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2024,
+      "kennzahl": "wohnungslose_ohne_unterkunft_stand_januar",
+      "wert": 47000,
+      "quelle": "Tagesspiegel, '364 Millionen Euro...' Artikel: 'Ende Januar 2024 über 47.000 Personen wohnungslos'"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2018,
+      "kennzahl": "asog_tagessatz_mehrbettzimmer_mitte_euro",
+      "wert": 12.78,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13635 (Stand März 2018), Bezirk Mitte Mehrbettzimmer"
+    },
+    {
+      "bezirk": "Berlin",
+      "jahr": 2018,
+      "kennzahl": "asog_tagessatz_einzelzimmer_mitte_euro",
+      "wert": 35,
+      "quelle": "kleineanfragen.de Berlin 18. WP, Drs. 18/13635 (Stand März 2018), Bezirk Mitte Einzelzimmer"
+    }
+  ]
+}

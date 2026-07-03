@@ -1,0 +1,158 @@
+import { createFileRoute, Outlet } from '@tanstack/react-router'
+import { useState, useRef } from 'react'
+import { checkPassword } from '../../server/auth'
+import { exportDb, importDb } from '../../server/db-transfer'
+import { AMBER, DEEP, FONT_LINKS, NIGHT, PETROL, body, display } from '../../lib/campaign'
+
+export const Route = createFileRoute('/admin')({
+  head: () => ({
+    meta: [{ title: 'Admin — ASOG-Unterbringungs-Tracker Berlin' }],
+    links: FONT_LINKS,
+  }),
+  component: AdminLayout,
+})
+
+function AdminLayout() {
+  const [authed, setAuthed] = useState(false)
+  const [password, setPassword] = useState('')
+  const [error, setError] = useState('')
+  const [dbStatus, setDbStatus] = useState('')
+  const fileInputRef = useRef<HTMLInputElement>(null)
+
+  const handleLogin = async (e: React.FormEvent) => {
+    e.preventDefault()
+    const result = await checkPassword({ data: password })
+    if (result.valid) {
+      setAuthed(true)
+      setError('')
+    } else {
+      setError('Falsches Passwort')
+    }
+  }
+
+  const handleExport = async () => {
+    setDbStatus('Exportiere…')
+    try {
+      const result = await exportDb()
+      const bytes = Uint8Array.from(atob(result.data), (c) => c.charCodeAt(0))
+      const blob = new Blob([bytes], { type: 'application/x-sqlite3' })
+      const url = URL.createObjectURL(blob)
+      const a = document.createElement('a')
+      a.href = url
+      a.download = `sqlite-${new Date().toISOString().slice(0, 10)}.db`
+      a.click()
+      URL.revokeObjectURL(url)
+      setDbStatus(`Export fertig (${(result.size / 1024).toFixed(0)} KB)`)
+    } catch (err) {
+      setDbStatus('Export fehlgeschlagen')
+    }
+    setTimeout(() => setDbStatus(''), 3000)
+  }
+
+  const handleImport = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0]
+    if (!file) return
+    if (!confirm(`DB ersetzen mit "${file.name}" (${(file.size / 1024).toFixed(0)} KB)? Alle aktuellen Daten werden überschrieben!`)) {
+      e.target.value = ''
+      return
+    }
+    setDbStatus('Importiere…')
+    try {
+      const buffer = await file.arrayBuffer()
+      // Chunkweise kodieren: String.fromCharCode(...bytes) sprengt bei großen
+      // Dateien (>~100 KB) das Argument-Limit der Engine (RangeError).
+      const bytes = new Uint8Array(buffer)
+      const CHUNK = 0x8000
+      let binary = ''
+      for (let i = 0; i < bytes.length; i += CHUNK) {
+        binary += String.fromCharCode(...bytes.subarray(i, i + CHUNK))
+      }
+      const base64 = btoa(binary)
+      const result = await importDb({ data: base64 })
+      setDbStatus(`Import fertig (${(result.size / 1024).toFixed(0)} KB) — Seite wird neu geladen…`)
+      setTimeout(() => window.location.reload(), 1000)
+    } catch (err) {
+      setDbStatus(`Import fehlgeschlagen: ${err instanceof Error ? err.message : String(err)}`)
+    }
+    e.target.value = ''
+  }
+
+  if (!authed) {
+    return (
+      <main
+        className="flex min-h-screen flex-col items-center justify-center px-6"
+        style={{ ...body, background: `linear-gradient(180deg, ${DEEP} 0%, ${NIGHT} 70%, ${PETROL} 100%)` }}
+      >
+        <div className="w-full max-w-sm">
+          <div className="h-2 w-32" style={{ backgroundColor: AMBER }} />
+          <h1 className="mt-5 text-white" style={{ ...display, fontSize: '1.9rem', lineHeight: 1.1 }}>
+            Redaktionszugang.
+          </h1>
+          <p className="mt-3 text-sm font-semibold text-white/60">
+            Admin-Bereich des ASOG-Unterbringungs-Trackers.
+          </p>
+          <form onSubmit={handleLogin} className="mt-8">
+            <label className="mb-2 block text-[11px] font-extrabold uppercase tracking-[0.2em] text-white/50">
+              Passwort
+            </label>
+            <input
+              type="password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              className="w-full border-2 border-white/20 bg-white/10 px-4 py-3 text-sm font-semibold text-white placeholder-white/30 focus:border-[#D9A441] focus:outline-none"
+              placeholder="••••••••"
+              autoFocus
+            />
+            {error && (
+              <p className="mt-3 px-2 py-1 text-sm font-bold" style={{ backgroundColor: AMBER, color: DEEP, display: 'inline-block' }}>
+                {error}
+              </p>
+            )}
+            <button
+              type="submit"
+              className="mt-5 w-full rounded-full px-4 py-3 text-sm font-extrabold uppercase tracking-[0.15em] transition-transform hover:scale-[1.02]"
+              style={{ backgroundColor: AMBER, color: DEEP }}
+            >
+              Anmelden
+            </button>
+          </form>
+        </div>
+      </main>
+    )
+  }
+
+  return (
+    <div style={body} className="min-h-screen bg-[#F4F5F3]">
+      <div className="border-b border-black/5 bg-white px-5 py-2.5">
+        <div className="mx-auto flex max-w-6xl items-center justify-between">
+          <span className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-black/40">
+            Datenbank
+          </span>
+          <div className="flex items-center gap-2">
+            {dbStatus && <span className="text-xs font-bold" style={{ color: PETROL }}>{dbStatus}</span>}
+            <button
+              onClick={handleExport}
+              className="rounded-full border-2 border-[#0E2A32] px-4 py-1 text-[11px] font-extrabold uppercase tracking-[0.1em] text-[#0E2A32] transition-colors hover:bg-[#0E2A32] hover:text-white"
+            >
+              Export
+            </button>
+            <button
+              onClick={() => fileInputRef.current?.click()}
+              className="rounded-full border-2 border-[#0E2A32] px-4 py-1 text-[11px] font-extrabold uppercase tracking-[0.1em] text-[#0E2A32] transition-colors hover:bg-[#0E2A32] hover:text-white"
+            >
+              Import
+            </button>
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept=".db,.sqlite,.sqlite3"
+              onChange={handleImport}
+              className="hidden"
+            />
+          </div>
+        </div>
+      </div>
+      <Outlet />
+    </div>
+  )
+}
